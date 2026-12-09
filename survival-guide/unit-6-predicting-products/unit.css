@@ -1,0 +1,56 @@
+/* Unit 6 styles; all overrides are confined to this page. */
+.u6-route { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; list-style: none; padding: 0; margin: 0 0 24px; }
+.u6-route li { display: flex; flex-direction: column; gap: 6px; padding: 18px; border: 1px solid var(--line-strong); border-top: 3px solid var(--u); border-radius: var(--radius-sm); background: var(--u-soft); }
+.u6-route strong { color: var(--u); font-size: 1.1rem; }
+.u6-route span { color: var(--muted); }
+.u6-type-card { overflow: hidden; }
+.u6-pattern { display: block; width: 100%; height: auto; margin: 12px 0; border-radius: var(--radius-sm); background: rgba(0,0,0,.24); }
+.u6-pattern .u6-dot-a { fill: #7dd3fc; }
+.u6-pattern .u6-dot-b { fill: #fbbf24; }
+.u6-pattern .u6-dot-c { fill: #c4b5fd; }
+.u6-pattern .u6-dot-d { fill: #f9a8d4; }
+.u6-dot-label { fill: #070a13; font: 800 23px system-ui, sans-serif; text-anchor: middle; }
+.u6-symbol { fill: var(--text); font: 700 26px system-ui, sans-serif; text-anchor: middle; }
+.u6-bond { fill: none; stroke: #aeb3bb; stroke-width: 5; }
+.u6-highlight { border: 2px solid var(--u); background: var(--u-soft); max-width: 620px; }
+.u6-general { font-weight: 800; font-size: 1.15rem; color: var(--u); }
+.u6-space { margin-top: 20px; }
+.u6-stack { display: grid; gap: 20px; }
+.u6-series-text { line-height: 2; }
+.u6-buttons { display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0; }
+.u6-buttons [aria-pressed="true"] { color: var(--on-accent); background: var(--u); border-color: var(--u); }
+.u6-result:not(:empty) { border-left: 3px solid var(--u); padding: 8px 0 8px 18px; margin: 20px 0; }
+.u6-result h4 { margin: 18px 0 8px; font-size: 1.1rem; }
+.u6-explain { padding-left: 20px; }
+.u6-explain li + li { margin-top: 12px; }
+.u6-activity-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(210px, .65fr); gap: 24px; }
+.u6-activity-grid .tool-field { margin-bottom: 16px; }
+.u6-ladder { display: grid; gap: 3px; list-style: none; padding: 0; margin: 0; }
+.u6-ladder li { min-height: 28px; border-left: 3px solid var(--line-strong); padding: 2px 12px; background: var(--glass); font-size: .9rem; }
+.u6-ladder .u6-lone { border-color: var(--u); background: var(--u-soft); color: var(--text); font-weight: 800; }
+.u6-ladder .u6-target { border-color: var(--amber); background: var(--amber-soft); color: var(--text); font-weight: 800; }
+.u6-ladder-label { color: var(--muted); font-size: .85rem; margin: 8px 0; }
+.u6-equation-check { display: flex; align-items: flex-start; flex-wrap: wrap; gap: 10px; }
+.u6-equation-check label, .u6-equation-check .msg { flex: 1 0 100%; }
+.u6-equation-check label { font-weight: 600; }
+.u6-equation-check input { flex: 1 1 260px; width: 100%; }
+body[data-unit="6"] .tool-field { min-width: 0; flex: 1 1 200px; }
+body[data-unit="6"] .tool input, body[data-unit="6"] .tool select { width: 100%; max-width: 100%; min-width: 0; }
+body[data-unit="6"] select option { background: #111418; color: #f7f6f3; }
+body[data-unit="6"] .panel { min-width: 0; }
+body[data-unit="6"] .equation, body[data-unit="6"] .formula-box, body[data-unit="6"] .msg { overflow-wrap: anywhere; }
+body[data-unit="6"] .btn, body[data-unit="6"] summary { min-height: 44px; }
+body[data-unit="6"] .btn { white-space: normal; }
+body[data-unit="6"] .check[data-text] input { width: min(100%, 620px); }
+body[data-unit="6"] .check input { min-width: 0; }
+@media (max-width: 600px) {
+  .u6-route, .u6-activity-grid { grid-template-columns: minmax(0, 1fr); }
+  .u6-route li { padding: 14px 16px; }
+  .u6-type-grid { grid-template-columns: minmax(0, 1fr); }
+  .u6-buttons .btn { flex: 1 1 140px; }
+  body[data-unit="6"] .tool, body[data-unit="6"] .panel-pad { padding: 18px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  body[data-unit="6"] *, body[data-unit="6"] *::before { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+@media print { .u6-route { grid-template-columns: repeat(3, 1fr); } #try-it { display: none; } .u6-equation-check { display: none; } .u6-pattern { break-inside: avoid; } }

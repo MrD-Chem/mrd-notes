@@ -1,0 +1,849 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'none'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Unit 2: The Mole — Survival Guide — Mr. D Chemistry</title>
+  <meta name="description" content="Unit 2 study guide: molar mass, mole conversions between grams, moles and particles, and percent composition, with step-by-step examples and practice.">
+  <meta name="theme-color" content="#08090b">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/site.css?v=20261208">
+  <link rel="stylesheet" href="../../assets/site-bar.css?v=20261115b">
+  <link rel="stylesheet" href="../assets/guide.css?v=20261209c">
+  <link rel="stylesheet" href="unit.css?v=20261209c">
+  <script src="../assets/chem.js?v=20261209c" defer></script>
+  <script src="../assets/guide.js?v=20261209c" defer></script>
+  <script src="unit.js?v=20261209c" defer></script>
+</head>
+<body class="has-site-bar" data-unit="2" data-page="unit-2">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-bar-wrap">
+    <div class="wrap">
+      <div class="site-bar">
+        <a class="site-bar-brand" href="https://mrdchemistry.com/">
+          <img src="../../assets/favicon.svg" alt="" width="40" height="40">
+          <span>Mr. D Chemistry</span>
+        </a>
+        <nav class="site-bar-nav" aria-label="Site">
+          <a class="nav-games" href="https://games.mrdchemistry.com/">Games</a>
+          <a class="nav-pathways" href="https://mrdchemistry.com/pathways/">Pathways</a>
+          <a class="nav-notes" href="https://notes.mrdchemistry.com/" aria-current="page">Notes</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="wrap sg-main">
+    <a class="back-link" href="../">← Survival Guide</a>
+
+    <section class="sg-hero" aria-labelledby="title">
+      <p class="eyebrow">Unit 2 · Survival Guide</p>
+      <p class="exam-flag">★ Big on the exam</p>
+      <h1 id="title">The Mole</h1>
+      <p class="lead">A mole is just a counting number for very tiny things. In this unit you learn to find the molar mass of any compound, to move between grams, moles and particles with dimensional analysis, and to find percent composition.</p>
+      <ul class="u2-hero-map" aria-label="The three stops on the mole road map">
+        <li><span class="u2-hero-stop">Particles</span></li>
+        <li class="u2-hero-link" aria-hidden="true">⇄</li>
+        <li><span class="u2-hero-stop is-mid">Moles</span></li>
+        <li class="u2-hero-link" aria-hidden="true">⇄</li>
+        <li><span class="u2-hero-stop">Grams</span></li>
+      </ul>
+    </section>
+
+    <nav aria-label="On this page">
+      <ul class="toc">
+        <li><a href="#key-ideas">Key ideas</a></li>
+        <li><a href="#how-to">How to…</a></li>
+        <li><a href="#try-it">Try it</a></li>
+        <li><a href="#practice">Practice</a></li>
+        <li><a href="#mistakes">Common mistakes</a></li>
+        <li><a href="#targets">Checklist</a></li>
+      </ul>
+    </nav>
+
+    <!-- 1. KEY IDEAS -->
+    <section class="sg-section" id="key-ideas" aria-labelledby="key-ideas-title">
+      <h2 id="key-ideas-title">Key ideas</h2>
+
+      <div class="grid-2">
+        <div class="panel panel-pad">
+          <h3>1. The mole is a counting number</h3>
+          <p>You already use words that mean "a certain number of things". A <strong>mole</strong> is the same idea. It is just a much bigger number, because atoms are very small.</p>
+          <ul class="u2-count-grid">
+            <li><strong>1 pair</strong><span>2</span></li>
+            <li><strong>1 dozen</strong><span>12</span></li>
+            <li><strong>1 score</strong><span>20</span></li>
+            <li><strong>1 gross</strong><span>144</span></li>
+            <li class="is-mole"><strong>1 mole</strong><span>6.02 × 10<sup>23</sup></span></li>
+          </ul>
+          <p class="formula-box">1 mol = 6.02 × 10<sup>23</sup> representative particles <span class="muted">This is Avogadro's number.</span></p>
+          <p class="small muted">6.02 × 10<sup>23</sup> is 602,000,000,000,000,000,000,000. A dozen eggs is 12 eggs; a mole of water is 6.02 × 10<sup>23</sup> molecules of water.</p>
+        </div>
+
+        <div class="panel panel-pad">
+          <h3>2. Representative particles</h3>
+          <p>The "things" you count depend on the kind of substance. Use the right word.</p>
+          <div class="table-scroll">
+            <table class="sg-table">
+              <thead><tr><th>Substance</th><th>Particle word</th><th>Examples</th></tr></thead>
+              <tbody>
+                <tr><td>Element</td><td><strong>atoms</strong></td><td>Al, Cu, Fe, He</td></tr>
+                <tr><td>Covalent compound<br><span class="muted small">(nonmetals only)</span></td><td><strong>molecules</strong></td><td><span data-f="H2O">H2O</span>, <span data-f="CH4">CH4</span>, <span data-f="N2">N2</span></td></tr>
+                <tr><td>Ionic compound<br><span class="muted small">(metal + nonmetal, or NH₄⁺)</span></td><td><strong>formula units</strong></td><td>NaCl, <span data-f="CuSO4">CuSO4</span>, <span data-f="(NH4)3PO4">(NH4)3PO4</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="small muted">Diatomic elements like <span data-f="N2">N2</span> and <span data-f="O2">O2</span> are counted as molecules.</p>
+        </div>
+      </div>
+
+      <div class="grid-2 u2-gap-top">
+        <div class="panel panel-pad">
+          <h3>3. Molar mass</h3>
+          <p><strong>Molar mass</strong> is the mass of 1 mole of a substance. Its unit is always <strong>g/mol</strong>.</p>
+          <p>For an element, the atomic mass on the periodic table <em>is</em> the molar mass: carbon is 12.01, so <strong>C = 12.01 g/mol</strong>.</p>
+          <p>For a compound, add up <strong>(number of atoms × atomic mass)</strong> for every element.</p>
+          <ul class="u2-rules">
+            <li>A subscript multiplies only the atom right before it. In <span data-f="H2O">H2O</span>, the 2 belongs to H.</li>
+            <li>A subscript after a <strong>)</strong> multiplies <em>everything</em> inside the parentheses.</li>
+          </ul>
+          <div class="u2-expand" aria-label="Ca(NO3)2 expanded: Ca 1, N 1 times 2 equals 2, O 3 times 2 equals 6">
+            <p class="u2-expand-f">Ca(NO<sub>3</sub>)<sub>2</sub></p>
+            <ul>
+              <li><span>Ca</span> 1</li>
+              <li><span>N</span> 1 × 2 = 2</li>
+              <li><span>O</span> 3 × 2 = 6</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="panel panel-pad">
+          <h3>4. The mole road map</h3>
+          <p>Every Unit 2 conversion lives on one row. <strong>Moles are always the middle stop.</strong></p>
+          <figure class="u2-map-fig">
+            <svg class="u2-map" viewBox="0 0 560 200" role="img" aria-label="Mole road map. Particles, Moles and Grams in a row. Step A between particles and moles: divide by 6.02 times 10 to the 23 going to moles, multiply going to particles. Step B between moles and grams: multiply by molar mass going to grams, divide going to moles.">
+              <defs>
+                <marker id="u2-km-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="u2-head" d="M0,0 L10,5 L0,10 z"/></marker>
+              </defs>
+              <g class="u2-box"><rect x="6" y="60" width="130" height="80" rx="14"/><text x="71" y="96" class="u2-box-t">Particles</text><text x="71" y="120" class="u2-box-s">atoms · molecules · f.u.</text></g>
+              <g class="u2-box is-mid"><rect x="215" y="60" width="130" height="80" rx="14"/><text x="280" y="96" class="u2-box-t">Moles</text><text x="280" y="120" class="u2-box-s">mol</text></g>
+              <g class="u2-box"><rect x="424" y="60" width="130" height="80" rx="14"/><text x="489" y="96" class="u2-box-t">Grams</text><text x="489" y="120" class="u2-box-s">g</text></g>
+              <line class="u2-arrow" x1="142" y1="84" x2="208" y2="84" marker-end="url(#u2-km-head)"/>
+              <line class="u2-arrow" x1="208" y1="116" x2="142" y2="116" marker-end="url(#u2-km-head)"/>
+              <line class="u2-arrow" x1="351" y1="84" x2="417" y2="84" marker-end="url(#u2-km-head)"/>
+              <line class="u2-arrow" x1="417" y1="116" x2="351" y2="116" marker-end="url(#u2-km-head)"/>
+              <circle class="u2-letter-c" cx="175.5" cy="100" r="11"/><text class="u2-letter-t" x="175.5" y="104.5">A</text>
+              <circle class="u2-letter-c" cx="384.5" cy="100" r="11"/><text class="u2-letter-t" x="384.5" y="104.5">B</text>
+              <text class="u2-lab" x="175.5" y="44">÷ 6.02 × 10²³</text>
+              <text class="u2-lab" x="175.5" y="172">× 6.02 × 10²³</text>
+              <text class="u2-lab" x="384.5" y="44">× molar mass</text>
+              <text class="u2-lab" x="384.5" y="172">÷ molar mass</text>
+            </svg>
+            <figcaption class="small muted">Top arrows go right, bottom arrows go left. The letters match the top row of the Unit 3 Mole Map: <strong>A</strong> = 6.02 × 10<sup>23</sup>, <strong>B</strong> = molar mass.</figcaption>
+          </figure>
+          <ul class="u2-rules">
+            <li>Grams ⇄ moles: use the <strong>molar mass</strong> (step B).</li>
+            <li>Particles ⇄ moles: use <strong>6.02 × 10<sup>23</sup></strong> (step A).</li>
+            <li>Grams ⇄ particles: <strong>two steps</strong>. You must stop at moles first.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="panel panel-pad u2-gap-top">
+        <h3>5. Dimensional analysis: let the units guide you</h3>
+        <p>Every conversion factor is a fraction that equals 1, because the top and the bottom are the same amount. You can flip it either way.</p>
+        <div class="u2-factor-pairs">
+          <p class="formula-box"><span class="frac"><span>1 mol KCl</span><span>74.55 g KCl</span></span> <span class="muted">or</span> <span class="frac"><span>74.55 g KCl</span><span>1 mol KCl</span></span></p>
+          <p class="formula-box"><span class="frac"><span>1 mol H<sub>2</sub>O</span><span>6.02 × 10<sup>23</sup> molecules H<sub>2</sub>O</span></span> <span class="muted">or</span> <span class="frac"><span>6.02 × 10<sup>23</sup> molecules H<sub>2</sub>O</span><span>1 mol H<sub>2</sub>O</span></span></p>
+        </div>
+        <p><strong>The rule:</strong> put the unit you want to get rid of on the <strong>bottom</strong>, so it cancels. The unit you want goes on the <strong>top</strong>.</p>
+      </div>
+
+      <div class="panel panel-pad u2-gap-top">
+        <h3>6. Percent composition, three ways</h3>
+        <p><strong>Percent composition</strong> is the percent by mass of each element in a compound. All the percents must add up to <strong>100%</strong>.</p>
+        <div class="grid-3">
+          <div class="u2-way"><p class="u2-way-n">From a graph</p><p>Read each slice of the pie chart. Check that the slices add to 100%.</p></div>
+          <div class="u2-way"><p class="u2-way-n">From mass data</p><p class="formula-box u2-formula-sm">% = <span class="frac"><span>mass of element</span><span>mass of compound</span></span> × 100</p></div>
+          <div class="u2-way"><p class="u2-way-n">From the formula</p><p class="formula-box u2-formula-sm">% = <span class="frac"><span>mass of element in 1 mol</span><span>molar mass</span></span> × 100</p></div>
+        </div>
+        <p><strong>Going backwards:</strong> mass of element = % (as a decimal) × mass of sample.</p>
+      </div>
+
+      <h3 class="u2-sub-h">Vocabulary</h3>
+      <div class="flip-grid">
+        <details class="flip"><summary>Mole (mol) <small>tap to flip</small></summary><div><p>A counting number: 6.02 × 10<sup>23</sup> representative particles of anything.</p></div></details>
+        <details class="flip"><summary>Avogadro's number <small>tap to flip</small></summary><div><p>6.02 × 10<sup>23</sup>, the number of particles in 1 mole.</p></div></details>
+        <details class="flip"><summary>Representative particle <small>tap to flip</small></summary><div><p>What you count: atoms (elements), molecules (covalent), formula units (ionic).</p></div></details>
+        <details class="flip"><summary>Molar mass <small>tap to flip</small></summary><div><p>The mass in grams of 1 mole of a substance. Unit: g/mol.</p></div></details>
+        <details class="flip"><summary>Dimensional analysis <small>tap to flip</small></summary><div><p>Multiplying by conversion factors so the units cancel and leave the unit you want.</p></div></details>
+        <details class="flip"><summary>Percent composition <small>tap to flip</small></summary><div><p>The percent by mass of each element in a compound. Adds up to 100%.</p></div></details>
+      </div>
+
+      <div class="panel panel-pad u2-gap-top">
+        <h3>Quick check: which particle word?</h3>
+        <p class="muted small">Tap A for atoms, M for molecules, F for formula units.</p>
+        <ul class="sort" data-choices="A,M,F" data-labels="Atoms,Molecules,Formula units">
+          <li data-answer="F" data-why="K is a metal and Br is a nonmetal, so KBr is ionic.">KBr</li>
+          <li data-answer="M" data-why="C and O are both nonmetals, so CO₂ is covalent.">CO₂</li>
+          <li data-answer="A" data-why="Ag is an element.">Ag</li>
+          <li data-answer="M" data-why="Cl₂ is a diatomic element. It is made of molecules.">Cl₂</li>
+          <li data-answer="F" data-why="It has the ammonium ion, NH₄⁺, so it is ionic.">(NH₄)₂SO₄</li>
+          <li data-answer="M" data-why="Glucose has only C, H and O, all nonmetals.">C₆H₁₂O₆</li>
+        </ul>
+      </div>
+
+      <p class="tip"><strong>Mr. D's tip:</strong> Use the atomic masses on your periodic table with 2 decimal places, and do not round the molar mass until the very end. Your answer may differ slightly in the last digit if your periodic table rounds differently. That is OK.</p>
+      <p class="tip exam"><strong>On the exam:</strong> You will find molar masses, do mole conversions (grams → moles, grams → particles, particles → moles, particles → grams) and find percent composition. Show all work with dimensional analysis: every number needs a unit and a formula.</p>
+    </section>
+
+    <!-- 2. HOW TO -->
+    <section class="sg-section" id="how-to" aria-labelledby="how-to-title">
+      <h2 id="how-to-title">How to…</h2>
+      <p class="section-intro">Try each step yourself first, then press <em>Show next step</em>. Keep all the digits in your calculator and round only the final answer to 3 significant figures.</p>
+
+      <h3 class="u2-sub-h">A. Molar mass</h3>
+      <div class="u2-examples">
+        <article class="panel panel-pad">
+          <p class="eyebrow">Worked example 1</p>
+          <h3>Find the molar mass of NaCl and of <span data-f="FeCl2">FeCl2</span></h3>
+          <div class="steps" data-steps>
+            <ol>
+              <li><span class="step-title">Count the atoms of each element.</span> NaCl: 1 Na, 1 Cl. <span data-f="FeCl2">FeCl2</span>: 1 Fe, 2 Cl (the 2 belongs to Cl).</li>
+              <li><span class="step-title">Look up each atomic mass.</span> Na 22.99, Cl 35.45, Fe 55.85 g/mol.</li>
+              <li><span class="step-title">Multiply atoms × atomic mass, one line per element, then add.</span>
+                <div class="u2-stack-grid">
+                  <div class="u2-stack">
+                    <p>(1 atom × 22.99 g/mol Na) = 22.99 g/mol</p>
+                    <p>+ (1 atom × 35.45 g/mol Cl) = 35.45 g/mol</p>
+                    <p class="u2-stack-total">= 58.44 g/mol NaCl</p>
+                  </div>
+                  <div class="u2-stack">
+                    <p>(1 atom × 55.85 g/mol Fe) = 55.85 g/mol</p>
+                    <p>+ (2 atoms × 35.45 g/mol Cl) = 70.90 g/mol</p>
+                    <p class="u2-stack-total">= 126.75 g/mol FeCl<sub>2</sub></p>
+                  </div>
+                </div>
+              </li>
+              <li><span class="step-title">Write the unit.</span> Molar mass is always in <strong>g/mol</strong>: NaCl = <strong>58.44 g/mol</strong>, <span data-f="FeCl2">FeCl2</span> = <strong>126.75 g/mol</strong>.</li>
+            </ol>
+          </div>
+        </article>
+
+        <article class="panel panel-pad">
+          <p class="eyebrow">Worked example 2 · parentheses</p>
+          <h3>Find the molar mass of <span data-f="Ca(NO3)2">Ca(NO3)2</span></h3>
+          <div class="steps" data-steps>
+            <ol>
+              <li><span class="step-title">Spot the parentheses.</span> The 2 after the ) multiplies everything inside (NO<sub>3</sub>). You have two nitrate groups.</li>
+              <li><span class="step-title">Count the atoms.</span> Ca: 1. N: 1 × 2 = 2. O: 3 × 2 = 6.</li>
+              <li><span class="step-title">Multiply and add.</span>
+                <div class="u2-stack">
+                  <p>(1 atom × 40.08 g/mol Ca) = 40.08 g/mol</p>
+                  <p>+ (2 atoms × 14.01 g/mol N) = 28.02 g/mol</p>
+                  <p>+ (6 atoms × 16.00 g/mol O) = 96.00 g/mol</p>
+                  <p class="u2-stack-total">= 164.10 g/mol Ca(NO<sub>3</sub>)<sub>2</sub></p>
+                </div>
+              </li>
+              <li><span class="step-title">Check yourself.</span> If you got 102.09 g/mol, you forgot to multiply the N and O by 2.</li>
+            </ol>
+          </div>
+        </article>
+
+        <article class="panel panel-pad">
+          <p class="eyebrow">Worked example 3 · repeated element</p>
+          <h3>Find the molar mass of <span data-f="CH3COOH">CH3COOH</span> (acetic acid)</h3>
+          <div class="steps" data-steps>
+            <ol>
+              <li><span class="step-title">Some elements show up more than once. Add them all.</span> C: 1 + 1 = 2. H: 3 + 1 = 4. O: 1 + 1 = 2.</li>
+              <li><span class="step-title">Multiply and add.</span>
+                <div class="u2-stack">
+                  <p>(2 atoms × 12.01 g/mol C) = 24.02 g/mol</p>
+                  <p>+ (4 atoms × 1.01 g/mol H) = 4.04 g/mol</p>
+                  <p>+ (2 atoms × 16.00 g/mol O) = 32.00 g/mol</p>
+                  <p class="u2-stack-total">= 60.06 g/mol CH<sub>3</sub>COOH</p>
+                </div>
+              </li>
+              <li><span class="step-title">Answer.</span> <span data-f="CH3COOH">CH3COOH</span> = <strong>60.06 g/mol</strong>. (You can also write it as <span data-f="C2H4O2">C2H4O2</span>; the molar mass is the same.)</li>
+            </ol>
+          </div>
+        </article>
+      </div>
+
+      <h3 class="u2-sub-h">B. Mole conversions</h3>
+      <div class="panel panel-pad u2-method">
+        <h3>The method for every conversion</h3>
+        <ol class="u2-method-list">
+          <li><strong>Where am I starting?</strong> Find the unit you are given (g, mol, or particles) on the road map.</li>
+          <li><strong>Where am I going?</strong> Find the unit the question asks for.</li>
+          <li><strong>Which factor?</strong> Grams ⇄ moles uses molar mass (B). Particles ⇄ moles uses 6.02 × 10<sup>23</sup> (A). Grams ⇄ particles uses both, through moles.</li>
+          <li><strong>Set it up.</strong> Write what you are given. Put its unit on the bottom of the next fraction so it cancels.</li>
+          <li><strong>Calculate.</strong> Multiply the tops, divide by the bottoms. Round to 3 significant figures and write the unit and formula.</li>
+        </ol>
+      </div>
+
+      <div class="grid-2 u2-gap-top">
+        <article class="panel panel-pad">
+          <p class="eyebrow">Moles → grams · 1 step (B)</p>
+          <h3>How many grams are there in 2.75 moles of KCl?</h3>
+          <div class="steps" data-steps>
+            <ol>
+              <li><span class="step-title">Map it.</span> Start at <strong>Moles</strong>, go to <strong>Grams</strong>. One step: × molar mass.</li>
+              <li><span class="step-title">Find the molar mass.</span> KCl = 39.10 + 35.45 = 74.55 g/mol.</li>
+              <li><span class="step-title">Set up so mol cancels.</span>
+                <div class="u2-chain-slot" data-chain="KCl|2.75|mol|g"><p>2.75 mol KCl × (74.55 g KCl / 1 mol KCl) = 205 g KCl</p></div>
+              </li>
+              <li><span class="step-title">Answer.</span> <strong>205 g KCl</strong>. More than 1 mole, so more than 74.55 g. It makes sense.</li>
+            </ol>
+          </div>
+        </article>
+
+        <article class="panel panel-pad">
+          <p class="eyebrow">Grams → moles · 1 step (B)</p>
+          <h3>How many moles are in a sample of <span data-f="H2CO3">H2CO3</span> that has a mass of 25.0 g?</h3>
+          <div class="steps" data-steps>
+            <ol>
+              <li><span class="step-title">Map it.</span> Start at <strong>Grams</strong>, go to <strong>Moles</strong>. One step: ÷ molar mass.</li>
+              <li><span class="step-title">Find the molar mass.</span> <span data-f="H2CO3">H2CO3</span> = (2 × 1.01) + 12.01 + (3 × 16.00) = 62.03 g/mol.</li>
+              <li><span class="step-title">Set up so g cancels.</span> Grams go on the bottom.
+                <div class="u2-chain-slot" data-chain="H2CO3|25.0|g|mol"><p>25.0 g H₂CO₃ × (1 mol H₂CO₃ / 62.03 g H₂CO₃) = 0.403 mol H₂CO₃</p></div>
+              </li>
+              <li><span class="step-title">Answer.</span> <strong>0.403 mol <span data-f="H2CO3">H2CO3</span></strong>. Less than 62.03 g, so less than 1 mole.</li>
+            </ol>
+          </div>
+        </article>
+
+        <article class="panel panel-pad">
+          <p class="eyebrow">Moles → particles · 1 step (A)</p>
+          <h3>How many atoms are in 5.75 moles of aluminum (Al)?</h3>
+          <div class="steps" data-steps>
+            <ol>
+              <li><span class="step-title">Map it.</span> Start at <strong>Moles</strong>, go to <strong>Particles</strong>. One step: × 6.02 × 10<sup>23</sup>.</li>
+              <li><span class="step-title">Pick the particle word.</span> Al is an element, so you count <strong>atoms</strong>.</li>
+              <li><span class="step-title">Set up so mol cancels.</span>
+                <div class="u2-chain-slot" data-chain="Al|5.75|mol|particles"><p>5.75 mol Al × (6.02 × 10²³ atoms Al / 1 mol Al) = 3.46 × 10²⁴ atoms Al</p></div>
+              </li>
+              <li><span class="step-title">Answer.</span> <strong>3.46 × 10<sup>24</sup> atoms Al</strong>. On a calculator type <kbd>5.75</kbd> <kbd>×</kbd> <kbd>6.02</kbd> <kbd>EE</kbd> <kbd>23</kbd>.</li>
+            </ol>
+          </div>
+        </article>
+
+        <article class="panel panel-pad">
+          <p class="eyebrow">Particles → moles · 1 step (A)</p>
+          <h3>How many moles are in 4.96 × 10<sup>24</sup> molecules of glucose (<span data-f="C6H12O6">C6H12O6</span>)?</h3>
+          <div class="steps" data-steps>
+            <ol>
+              <li><span class="step-title">Map it.</span> Start at <strong>Particles</strong>, go to <strong>Moles</strong>. One step: ÷ 6.02 × 10<sup>23</sup>.</li>
+              <li><span class="step-title">Set up so molecules cancel.</span> Molecules go on the bottom.
+                <div class="u2-chain-slot" data-chain="C6H12O6|4.96e24|particles|mol"><p>4.96 × 10²⁴ molecules C₆H₁₂O₆ × (1 mol C₆H₁₂O₆ / 6.02 × 10²³ molecules C₆H₁₂O₆) = 8.24 mol C₆H₁₂O₆</p></div>
+              </li>
+              <li><span class="step-title">Answer.</span> <strong>8.24 mol <span data-f="C6H12O6">C6H12O6</span></strong>. Calculator: <kbd>4.96</kbd> <kbd>EE</kbd> <kbd>24</kbd> <kbd>÷</kbd> <kbd>6.02</kbd> <kbd>EE</kbd> <kbd>23</kbd>.</li>
+            </ol>
+          </div>
+        </article>
+
+        <article class="panel panel-pad">
+          <p class="eyebrow">Particles → grams · 2 steps (A then B)</p>
+          <h3>What is the mass of 2.30 × 10<sup>23</sup> atoms of gold (Au)?</h3>
+          <div class="steps" data-steps>
+            <ol>
+              <li><span class="step-title">Map it.</span> Particles → <strong>Moles</strong> → Grams. You cannot jump from particles straight to grams.</li>
+              <li><span class="step-title">Step A: particles to moles.</span> 2.30 × 10<sup>23</sup> atoms Au ÷ 6.02 × 10<sup>23</sup> = 0.38206 mol Au (keep all the digits).</li>
+              <li><span class="step-title">Step B: moles to grams.</span> Molar mass of Au = 196.97 g/mol. 0.38206 mol Au × 196.97 g/mol = 75.25 g Au.</li>
+              <li><span class="step-title">All in one line.</span>
+                <div class="u2-chain-slot" data-chain="Au|2.30e23|particles|g"><p>2.30 × 10²³ atoms Au × (1 mol Au / 6.02 × 10²³ atoms Au) × (196.97 g Au / 1 mol Au) = 75.3 g Au</p></div>
+                <p>Answer: <strong>75.3 g Au</strong>.</p>
+              </li>
+            </ol>
+          </div>
+        </article>
+
+        <article class="panel panel-pad">
+          <p class="eyebrow">Grams → particles · 2 steps (B then A)</p>
+          <h3>How many formula units would there be in 55.0 g of KI?</h3>
+          <div class="steps" data-steps>
+            <ol>
+              <li><span class="step-title">Map it.</span> Grams → <strong>Moles</strong> → Particles. KI is ionic, so count <strong>formula units</strong>.</li>
+              <li><span class="step-title">Step B: grams to moles.</span> Molar mass of KI = 39.10 + 126.90 = 166.00 g/mol. 55.0 g KI ÷ 166.00 g/mol = 0.33133 mol KI.</li>
+              <li><span class="step-title">Step A: moles to particles.</span> 0.33133 mol KI × 6.02 × 10<sup>23</sup> = 1.99 × 10<sup>23</sup> formula units KI.</li>
+              <li><span class="step-title">All in one line.</span>
+                <div class="u2-chain-slot" data-chain="KI|55.0|g|particles"><p>55.0 g KI × (1 mol KI / 166.00 g KI) × (6.02 × 10²³ formula units KI / 1 mol KI) = 1.99 × 10²³ formula units KI</p></div>
+                <p>Answer: <strong>1.99 × 10<sup>23</sup> formula units KI</strong>.</p>
+              </li>
+            </ol>
+          </div>
+        </article>
+      </div>
+
+      <h3 class="u2-sub-h">C. Percent composition</h3>
+      <div class="grid-2">
+        <article class="panel panel-pad">
+          <p class="eyebrow">From a graph</p>
+          <h3>Read the pie chart for <span data-f="K2CrO4">K2CrO4</span></h3>
+          <div class="u2-pie-wrap">
+            <svg class="u2-pie" viewBox="0 0 42 42" role="img" aria-label="Pie chart of potassium chromate by mass: potassium 40.27 percent, chromium 26.78 percent, oxygen 32.96 percent.">
+              <circle class="u2-pie-bg" cx="21" cy="21" r="15.9155"/>
+              <circle class="u2-slice u2-c1" cx="21" cy="21" r="15.9155" stroke-dasharray="40.27 59.73" stroke-dashoffset="25"/>
+              <circle class="u2-slice u2-c2" cx="21" cy="21" r="15.9155" stroke-dasharray="26.78 73.22" stroke-dashoffset="-15.27"/>
+              <circle class="u2-slice u2-c3" cx="21" cy="21" r="15.9155" stroke-dasharray="32.95 67.05" stroke-dashoffset="-42.05"/>
+              <text class="u2-pie-center" x="21" y="22.6">K₂CrO₄</text>
+            </svg>
+            <ul class="u2-legend">
+              <li><i class="u2-c1"></i>K 40.27%</li>
+              <li><i class="u2-c2"></i>Cr 26.78%</li>
+              <li><i class="u2-c3"></i>O 32.96%</li>
+            </ul>
+          </div>
+          <div class="steps" data-steps>
+            <ol>
+              <li><span class="step-title">Read each slice.</span> K = 40.27%, Cr = 26.78%, O = 32.96%.</li>
+              <li><span class="step-title">Check the total.</span> 40.27% + 26.78% + 32.96% = 100.01% ≈ 100%. (A tiny 0.01 extra is just rounding.)</li>
+              <li><span class="step-title">Use it.</span> How many grams of K are in 50.0 g of <span data-f="K2CrO4">K2CrO4</span>? 0.4027 × 50.0 g = <strong>20.1 g K</strong>.</li>
+            </ol>
+          </div>
+        </article>
+
+        <article class="panel panel-pad">
+          <p class="eyebrow">From mass data</p>
+          <h3>A 13.60 g sample of a compound of Mg and O contains 5.40 g of O. Find the percent composition.</h3>
+          <div class="steps" data-steps>
+            <ol>
+              <li><span class="step-title">Find the mass of the other element.</span> Mg = 13.60 g − 5.40 g = 8.20 g Mg.</li>
+              <li><span class="step-title">% Mg.</span> <span class="frac"><span>8.20 g Mg</span><span>13.60 g compound</span></span> × 100 = <strong>60.29% Mg</strong></li>
+              <li><span class="step-title">% O.</span> <span class="frac"><span>5.40 g O</span><span>13.60 g compound</span></span> × 100 = <strong>39.71% O</strong></li>
+              <li><span class="step-title">Check.</span> 60.29% + 39.71% = 100.00%. ✓</li>
+            </ol>
+          </div>
+        </article>
+
+        <article class="panel panel-pad">
+          <p class="eyebrow">From the formula · 4 steps</p>
+          <h3>Find the percent composition of glucose, <span data-f="C6H12O6">C6H12O6</span></h3>
+          <div class="steps" data-steps>
+            <ol>
+              <li><span class="step-title">Count the atoms.</span> C: 6, H: 12, O: 6.</li>
+              <li><span class="step-title">Find the molar mass.</span>
+                <div class="u2-stack">
+                  <p>(6 atoms × 12.01 g/mol C) = 72.06 g/mol</p>
+                  <p>+ (12 atoms × 1.01 g/mol H) = 12.12 g/mol</p>
+                  <p>+ (6 atoms × 16.00 g/mol O) = 96.00 g/mol</p>
+                  <p class="u2-stack-total">= 180.18 g/mol C<sub>6</sub>H<sub>12</sub>O<sub>6</sub></p>
+                </div>
+              </li>
+              <li><span class="step-title">Find the % of each element.</span>
+                <ul class="u2-pct-lines">
+                  <li>% C = <span class="frac"><span>72.06 g</span><span>180.18 g</span></span> × 100 = <strong>39.99%</strong></li>
+                  <li>% H = <span class="frac"><span>12.12 g</span><span>180.18 g</span></span> × 100 = <strong>6.73%</strong></li>
+                  <li>% O = <span class="frac"><span>96.00 g</span><span>180.18 g</span></span> × 100 = <strong>53.28%</strong></li>
+                </ul>
+              </li>
+              <li><span class="step-title">Check the total = 100%.</span> 39.99% + 6.73% + 53.28% = 100.00%. ✓</li>
+            </ol>
+          </div>
+        </article>
+
+        <article class="panel panel-pad">
+          <p class="eyebrow">Going backwards</p>
+          <h3>A 0.847 g sample of iron fluoride is 50.51% F and 49.49% Fe. How many grams of each element?</h3>
+          <div class="steps" data-steps>
+            <ol>
+              <li><span class="step-title">Change each percent to a decimal.</span> 50.51% → 0.5051. 49.49% → 0.4949.</li>
+              <li><span class="step-title">Multiply by the sample mass.</span> F: 0.5051 × 0.847 g = <strong>0.428 g F</strong>.</li>
+              <li><span class="step-title">Do the other element.</span> Fe: 0.4949 × 0.847 g = <strong>0.419 g Fe</strong>.</li>
+              <li><span class="step-title">Check.</span> 0.428 g + 0.419 g = 0.847 g. The parts add up to the whole sample. ✓</li>
+            </ol>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. TRY IT -->
+    <section class="sg-section" id="try-it" aria-labelledby="try-it-title">
+      <h2 id="try-it-title">Try it</h2>
+      <p class="section-intro">Four tools. Use them to check your homework or to drill until conversions feel easy.</p>
+
+      <!-- Tool 1: Molar mass builder -->
+      <div class="panel tool" id="mm-tool">
+        <div class="tool-head"><h3>1. Molar mass builder</h3><span class="muted small">Type a formula or tap one</span></div>
+        <div class="tool-row">
+          <div class="tool-field u2-grow">
+            <label for="mm-input">Chemical formula</label>
+            <input id="mm-input" type="text" value="Ca(NO3)2" autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="mm-help">
+          </div>
+          <button class="btn btn-primary" type="button" id="mm-go">Build it</button>
+        </div>
+        <p class="small muted" id="mm-help">Capital letter to start each symbol: NaCl, not nacl. Type subscripts as plain numbers: H2O.</p>
+        <div class="chip-row" id="mm-chips" role="group" aria-label="Example formulas">
+          <button class="chip" type="button" data-f-chip="H2O">H₂O</button>
+          <button class="chip" type="button" data-f-chip="NaCl">NaCl</button>
+          <button class="chip" type="button" data-f-chip="Mg(OH)2">Mg(OH)₂</button>
+          <button class="chip" type="button" data-f-chip="(NH4)2SO4">(NH₄)₂SO₄</button>
+          <button class="chip" type="button" data-f-chip="Ca(NO3)2">Ca(NO₃)₂</button>
+          <button class="chip" type="button" data-f-chip="Al2(SO4)3">Al₂(SO₄)₃</button>
+          <button class="chip" type="button" data-f-chip="CH3COOH">CH₃COOH</button>
+          <button class="chip" type="button" data-f-chip="Pb(NO3)2">Pb(NO₃)₂</button>
+          <button class="chip" type="button" data-f-chip="Na3PO4">Na₃PO₄</button>
+          <button class="chip" type="button" data-f-chip="C6H12O6">C₆H₁₂O₆</button>
+        </div>
+        <div class="tool-out" id="mm-out"></div>
+      </div>
+
+      <!-- Tool 2: Mole Map navigator -->
+      <div class="panel tool u2-gap-top" id="nav-tool">
+        <div class="tool-head"><h3>2. Mole Map navigator</h3><span class="muted small">Pick a start and an end, then step through</span></div>
+        <div class="tool-row">
+          <div class="tool-field">
+            <label for="nav-sub">Substance</label>
+            <select id="nav-sub"></select>
+          </div>
+          <div class="tool-field">
+            <label for="nav-amt">Amount you have</label>
+            <input id="nav-amt" type="text" inputmode="decimal" value="50.0" autocomplete="off" spellcheck="false">
+          </div>
+        </div>
+        <div class="u2-pickers">
+          <div class="u2-picker">
+            <p class="label u2-picker-l" id="nav-from-l">Start at</p>
+            <div class="u2-seg" role="group" aria-labelledby="nav-from-l" id="nav-from">
+              <button type="button" data-box="particles" aria-pressed="false">Particles</button>
+              <button type="button" data-box="mol" aria-pressed="false">Moles</button>
+              <button type="button" data-box="g" aria-pressed="true">Grams</button>
+            </div>
+          </div>
+          <div class="u2-picker">
+            <p class="label u2-picker-l" id="nav-to-l">End at</p>
+            <div class="u2-seg" role="group" aria-labelledby="nav-to-l" id="nav-to">
+              <button type="button" data-box="particles" aria-pressed="true">Particles</button>
+              <button type="button" data-box="mol" aria-pressed="false">Moles</button>
+              <button type="button" data-box="g" aria-pressed="false">Grams</button>
+            </div>
+          </div>
+        </div>
+        <svg class="u2-map u2-nav-map" id="nav-svg" viewBox="0 0 560 200" role="img" aria-labelledby="nav-path-text">
+          <defs>
+            <marker id="u2-nav-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="u2-head" d="M0,0 L10,5 L0,10 z"/></marker>
+            <marker id="u2-nav-head-on" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="u2-head-on" d="M0,0 L10,5 L0,10 z"/></marker>
+          </defs>
+          <g class="u2-box" data-node="particles"><rect x="6" y="60" width="130" height="80" rx="14"/><text x="71" y="96" class="u2-box-t">Particles</text><text x="71" y="120" class="u2-box-s" id="nav-pword">particles</text></g>
+          <g class="u2-box" data-node="mol"><rect x="215" y="60" width="130" height="80" rx="14"/><text x="280" y="96" class="u2-box-t">Moles</text><text x="280" y="120" class="u2-box-s">mol</text></g>
+          <g class="u2-box" data-node="g"><rect x="424" y="60" width="130" height="80" rx="14"/><text x="489" y="96" class="u2-box-t">Grams</text><text x="489" y="120" class="u2-box-s">g</text></g>
+          <line class="u2-arrow" data-edge="particles-mol" x1="142" y1="84" x2="208" y2="84" marker-end="url(#u2-nav-head)"/>
+          <line class="u2-arrow" data-edge="mol-particles" x1="208" y1="116" x2="142" y2="116" marker-end="url(#u2-nav-head)"/>
+          <line class="u2-arrow" data-edge="mol-g" x1="351" y1="84" x2="417" y2="84" marker-end="url(#u2-nav-head)"/>
+          <line class="u2-arrow" data-edge="g-mol" x1="417" y1="116" x2="351" y2="116" marker-end="url(#u2-nav-head)"/>
+          <circle class="u2-letter-c" cx="175.5" cy="100" r="11"/><text class="u2-letter-t" x="175.5" y="104.5">A</text>
+          <circle class="u2-letter-c" cx="384.5" cy="100" r="11"/><text class="u2-letter-t" x="384.5" y="104.5">B</text>
+          <text class="u2-lab" data-lab="particles-mol" x="175.5" y="44">÷ 6.02 × 10²³</text>
+          <text class="u2-lab" data-lab="mol-particles" x="175.5" y="172">× 6.02 × 10²³</text>
+          <text class="u2-lab" data-lab="mol-g" x="384.5" y="44" id="nav-lab-mg">× molar mass</text>
+          <text class="u2-lab" data-lab="g-mol" x="384.5" y="172" id="nav-lab-gm">÷ molar mass</text>
+        </svg>
+        <p class="u2-path-text" id="nav-path-text" aria-live="polite"></p>
+        <div class="tool-out" id="nav-out"></div>
+        <p class="u2-why" id="nav-why" aria-live="polite"></p>
+        <div class="step-controls">
+          <button class="btn btn-primary btn-sm" type="button" id="nav-next">Next step</button>
+          <button class="btn btn-ghost btn-sm" type="button" id="nav-all">Show all</button>
+          <button class="btn btn-ghost btn-sm" type="button" id="nav-reset">Start over</button>
+        </div>
+      </div>
+
+      <!-- Tool 3: Mole Gym -->
+      <div class="panel tool u2-gap-top" id="gym-tool">
+        <div class="tool-head"><h3>3. Mole Gym</h3><span class="u2-streak" id="gym-streak" aria-live="polite">Streak: 0</span></div>
+        <p class="label u2-picker-l" id="gym-type-l">What do you want to drill?</p>
+        <div class="u2-seg u2-seg-wrap" role="group" aria-labelledby="gym-type-l" id="gym-types">
+          <button type="button" data-type="mix" aria-pressed="true">Mixed</button>
+          <button type="button" data-type="mol-g" aria-pressed="false">mol → g</button>
+          <button type="button" data-type="g-mol" aria-pressed="false">g → mol</button>
+          <button type="button" data-type="mol-p" aria-pressed="false">mol → particles</button>
+          <button type="button" data-type="p-mol" aria-pressed="false">particles → mol</button>
+          <button type="button" data-type="p-g" aria-pressed="false">particles → g</button>
+          <button type="button" data-type="g-p" aria-pressed="false">g → particles</button>
+        </div>
+        <div class="u2-gym-card">
+          <p class="u2-gym-tag" id="gym-tag"></p>
+          <p class="u2-gym-q" id="gym-q">Loading a problem…</p>
+          <form class="u2-gym-form" id="gym-form" novalidate>
+            <label for="gym-input">Your answer</label>
+            <div class="u2-gym-row">
+              <input id="gym-input" type="text" inputmode="text" autocomplete="off" spellcheck="false" aria-describedby="gym-fmt">
+              <span class="unit-label" id="gym-unit"></span>
+              <button class="btn btn-primary" type="submit">Check</button>
+            </div>
+            <p class="small muted" id="gym-fmt">Big numbers: type 1.99e23 or 1.99 x 10^23.</p>
+          </form>
+          <p class="msg" id="gym-msg" aria-live="polite"></p>
+          <div class="step-controls">
+            <button class="btn btn-ghost btn-sm" type="button" id="gym-show">Show steps</button>
+            <button class="btn btn-primary btn-sm" type="button" id="gym-next">New problem</button>
+          </div>
+          <div class="tool-out" id="gym-steps"></div>
+        </div>
+        <p class="small muted" id="gym-best"></p>
+      </div>
+
+      <!-- Tool 4: Percent composition walkthrough -->
+      <div class="panel tool u2-gap-top" id="pc-tool">
+        <div class="tool-head"><h3>4. Percent composition walkthrough</h3><span class="muted small">4 steps, one at a time</span></div>
+        <div class="tool-row">
+          <div class="tool-field u2-grow">
+            <label for="pc-input">Chemical formula</label>
+            <input id="pc-input" type="text" value="Ca3(PO4)2" autocomplete="off" autocapitalize="off" spellcheck="false">
+          </div>
+          <button class="btn btn-primary" type="button" id="pc-go">Start</button>
+        </div>
+        <div class="chip-row" id="pc-chips" role="group" aria-label="Example formulas">
+          <button class="chip" type="button" data-f-chip="Ca3(PO4)2">Ca₃(PO₄)₂</button>
+          <button class="chip" type="button" data-f-chip="MgCl2">MgCl₂</button>
+          <button class="chip" type="button" data-f-chip="Fe(NO3)2">Fe(NO₃)₂</button>
+          <button class="chip" type="button" data-f-chip="KClO3">KClO₃</button>
+          <button class="chip" type="button" data-f-chip="C6H12O6">C₆H₁₂O₆</button>
+          <button class="chip" type="button" data-f-chip="H2O">H₂O</button>
+        </div>
+        <div class="u2-pc-layout">
+          <div class="u2-pc-steps" id="pc-steps" aria-live="polite"></div>
+          <div class="u2-pc-side">
+            <svg class="u2-pie u2-pie-lg" id="pc-pie" viewBox="0 0 42 42" role="img" aria-label="Pie chart of percent composition. It fills in at step 3.">
+              <circle class="u2-pie-bg" cx="21" cy="21" r="15.9155"/>
+              <g id="pc-slices"></g>
+              <text class="u2-pie-center" id="pc-center" x="21" y="22.6"></text>
+            </svg>
+            <ul class="u2-legend" id="pc-legend"></ul>
+          </div>
+        </div>
+        <div class="step-controls">
+          <button class="btn btn-primary btn-sm" type="button" id="pc-next">Next step</button>
+          <button class="btn btn-ghost btn-sm" type="button" id="pc-all">Show all</button>
+          <button class="btn btn-ghost btn-sm" type="button" id="pc-reset">Start over</button>
+          <span class="step-count" id="pc-count"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PRACTICE -->
+    <section class="sg-section" id="practice" aria-labelledby="practice-title">
+      <h2 id="practice-title">Practice</h2>
+      <p class="section-intro">Exam-style problems. Show all work with dimensional analysis on paper, then check your answer. Answers within 2% count as correct.</p>
+      <div class="problem-list">
+        <article class="panel panel-pad problem">
+          <h3>Molar mass</h3>
+          <p>Find the molar mass of phosphoric acid, <span data-f="H3PO4">H3PO4</span>.</p>
+          <form class="check" data-answer="98.00" data-tol="0.01" data-hint="(3 × 1.01) + (1 × 30.97) + (4 × 16.00)" data-show="98.00 g/mol H3PO4">
+            <label>Your answer</label>
+            <input type="text" inputmode="decimal"> <span class="unit-label">g/mol</span>
+          </form>
+          <details class="reveal"><summary>See the worked answer</summary><div class="reveal-body">
+            <p>(3 atoms × 1.01 g/mol H) + (1 atom × 30.97 g/mol P) + (4 atoms × 16.00 g/mol O)<br>= 3.03 + 30.97 + 64.00 = <strong>98.00 g/mol <span data-f="H3PO4">H3PO4</span></strong></p>
+          </div></details>
+        </article>
+
+        <article class="panel panel-pad problem">
+          <h3>Molar mass with parentheses</h3>
+          <p>Find the molar mass of gallium sulfite, <span data-f="Ga2(SO3)3">Ga2(SO3)3</span>.</p>
+          <form class="check" data-answer="379.65" data-tol="0.01" data-hint="The 3 after the ) multiplies S and O: S = 3, O = 3 × 3 = 9." data-show="379.65 g/mol Ga2(SO3)3">
+            <label>Your answer</label>
+            <input type="text" inputmode="decimal"> <span class="unit-label">g/mol</span>
+          </form>
+          <details class="reveal"><summary>See the worked answer</summary><div class="reveal-body">
+            <p>Count: Ga = 2, S = 1 × 3 = 3, O = 3 × 3 = 9.</p>
+            <p>(2 atoms × 69.72 g/mol Ga) + (3 atoms × 32.07 g/mol S) + (9 atoms × 16.00 g/mol O)<br>= 139.44 + 96.21 + 144.00 = <strong>379.65 g/mol <span data-f="Ga2(SO3)3">Ga2(SO3)3</span></strong></p>
+          </div></details>
+        </article>
+
+        <article class="panel panel-pad problem">
+          <h3>Molar mass</h3>
+          <p>Find the molar mass of Freon-12, <span data-f="CCl2F2">CCl2F2</span>.</p>
+          <form class="check" data-answer="120.91" data-tol="0.01" data-hint="1 C, 2 Cl, 2 F. Cl = 35.45, F = 19.00." data-show="120.91 g/mol CCl2F2">
+            <label>Your answer</label>
+            <input type="text" inputmode="decimal"> <span class="unit-label">g/mol</span>
+          </form>
+          <details class="reveal"><summary>See the worked answer</summary><div class="reveal-body">
+            <p>(1 atom × 12.01 g/mol C) + (2 atoms × 35.45 g/mol Cl) + (2 atoms × 19.00 g/mol F)<br>= 12.01 + 70.90 + 38.00 = <strong>120.91 g/mol <span data-f="CCl2F2">CCl2F2</span></strong></p>
+          </div></details>
+        </article>
+
+        <article class="panel panel-pad problem">
+          <h3>Moles → grams</h3>
+          <p>How many grams are there in 0.550 moles of <span data-f="K2SO4">K2SO4</span>?</p>
+          <form class="check" data-answer="95.8485" data-hint="Multiply by the molar mass of K₂SO₄ (174.27 g/mol)." data-show="95.8 g K2SO4">
+            <label>Your answer</label>
+            <input type="text" inputmode="decimal"> <span class="unit-label">g</span>
+          </form>
+          <details class="reveal"><summary>See the worked answer</summary><div class="reveal-body">
+            <p>Molar mass of <span data-f="K2SO4">K2SO4</span> = (2 × 39.10) + 32.07 + (4 × 16.00) = 174.27 g/mol</p>
+            <div class="u2-chain-slot" data-chain="K2SO4|0.550|mol|g"><p>0.550 mol K₂SO₄ × (174.27 g K₂SO₄ / 1 mol K₂SO₄) = 95.8 g K₂SO₄</p></div>
+            <p>Answer: <strong>95.8 g <span data-f="K2SO4">K2SO4</span></strong></p>
+          </div></details>
+        </article>
+
+        <article class="panel panel-pad problem">
+          <h3>Grams → moles</h3>
+          <p>How many moles are in a sample of oxygen gas (<span data-f="O2">O2</span>) that has a mass of 72.0 grams?</p>
+          <form class="check" data-answer="2.25" data-hint="Oxygen gas is diatomic: O₂ = 2 × 16.00 = 32.00 g/mol. Divide." data-show="2.25 mol O2">
+            <label>Your answer</label>
+            <input type="text" inputmode="decimal"> <span class="unit-label">mol</span>
+          </form>
+          <details class="reveal"><summary>See the worked answer</summary><div class="reveal-body">
+            <p>Molar mass of <span data-f="O2">O2</span> = 2 × 16.00 = 32.00 g/mol (not 16.00: oxygen gas is diatomic).</p>
+            <div class="u2-chain-slot" data-chain="O2|72.0|g|mol"><p>72.0 g O₂ × (1 mol O₂ / 32.00 g O₂) = 2.25 mol O₂</p></div>
+            <p>Answer: <strong>2.25 mol <span data-f="O2">O2</span></strong></p>
+          </div></details>
+        </article>
+
+        <article class="panel panel-pad problem">
+          <h3>Grams → particles</h3>
+          <p>How many molecules would there be in 88.0 g of carbon dioxide (<span data-f="CO2">CO2</span>)?</p>
+          <form class="check" data-answer="1.2037e24" data-hint="Two steps: ÷ 44.01 g/mol to get moles, then × 6.02 × 10²³." data-show="1.20 × 10^24 molecules CO2">
+            <label>Your answer</label>
+            <input type="text" inputmode="text"> <span class="unit-label">molecules</span>
+          </form>
+          <details class="reveal"><summary>See the worked answer</summary><div class="reveal-body">
+            <p>Molar mass of <span data-f="CO2">CO2</span> = 12.01 + (2 × 16.00) = 44.01 g/mol</p>
+            <div class="u2-chain-slot" data-chain="CO2|88.0|g|particles"><p>88.0 g CO₂ × (1 mol CO₂ / 44.01 g CO₂) × (6.02 × 10²³ molecules CO₂ / 1 mol CO₂) = 1.20 × 10²⁴ molecules CO₂</p></div>
+            <p>Answer: <strong>1.20 × 10<sup>24</sup> molecules <span data-f="CO2">CO2</span></strong></p>
+          </div></details>
+        </article>
+
+        <article class="panel panel-pad problem">
+          <h3>Particles → moles</h3>
+          <p>How many moles of iron are in 3.01 × 10<sup>24</sup> atoms of Fe?</p>
+          <form class="check" data-answer="5.00" data-hint="Divide by 6.02 × 10²³ atoms per mole." data-show="5.00 mol Fe">
+            <label>Your answer</label>
+            <input type="text" inputmode="decimal"> <span class="unit-label">mol</span>
+          </form>
+          <details class="reveal"><summary>See the worked answer</summary><div class="reveal-body">
+            <div class="u2-chain-slot" data-chain="Fe|3.01e24|particles|mol"><p>3.01 × 10²⁴ atoms Fe × (1 mol Fe / 6.02 × 10²³ atoms Fe) = 5.00 mol Fe</p></div>
+            <p>Answer: <strong>5.00 mol Fe</strong></p>
+          </div></details>
+        </article>
+
+        <article class="panel panel-pad problem">
+          <h3>Moles → particles</h3>
+          <p>How many molecules are in 0.250 moles of ammonia (<span data-f="NH3">NH3</span>)?</p>
+          <form class="check" data-answer="1.505e23" data-hint="Multiply by 6.02 × 10²³ molecules per mole." data-show="1.51 × 10^23 molecules NH3">
+            <label>Your answer</label>
+            <input type="text" inputmode="text"> <span class="unit-label">molecules</span>
+          </form>
+          <details class="reveal"><summary>See the worked answer</summary><div class="reveal-body">
+            <div class="u2-chain-slot" data-chain="NH3|0.250|mol|particles"><p>0.250 mol NH₃ × (6.02 × 10²³ molecules NH₃ / 1 mol NH₃) = 1.51 × 10²³ molecules NH₃</p></div>
+            <p>Answer: <strong>1.51 × 10<sup>23</sup> molecules <span data-f="NH3">NH3</span></strong></p>
+          </div></details>
+        </article>
+
+        <article class="panel panel-pad problem">
+          <h3>Particles → grams</h3>
+          <p>What is the mass of 1.50 × 10<sup>23</sup> formula units of calcium chloride (<span data-f="CaCl2">CaCl2</span>)?</p>
+          <form class="check" data-answer="27.6528" data-hint="Two steps: ÷ 6.02 × 10²³ to get moles, then × 110.98 g/mol." data-show="27.7 g CaCl2">
+            <label>Your answer</label>
+            <input type="text" inputmode="decimal"> <span class="unit-label">g</span>
+          </form>
+          <details class="reveal"><summary>See the worked answer</summary><div class="reveal-body">
+            <p>Molar mass of <span data-f="CaCl2">CaCl2</span> = 40.08 + (2 × 35.45) = 110.98 g/mol</p>
+            <div class="u2-chain-slot" data-chain="CaCl2|1.50e23|particles|g"><p>1.50 × 10²³ formula units CaCl₂ × (1 mol CaCl₂ / 6.02 × 10²³ formula units CaCl₂) × (110.98 g CaCl₂ / 1 mol CaCl₂) = 27.7 g CaCl₂</p></div>
+            <p>Answer: <strong>27.7 g <span data-f="CaCl2">CaCl2</span></strong></p>
+          </div></details>
+        </article>
+
+        <article class="panel panel-pad problem">
+          <h3>Percent composition from the formula</h3>
+          <p>What is the percent by mass of nitrogen in ammonium nitrate, <span data-f="NH4NO3">NH4NO3</span>?</p>
+          <form class="check" data-answer="35.00" data-tol="0.01" data-hint="Count all the N atoms: there is one in NH₄ and one in NO₃. Molar mass = 80.06 g/mol." data-show="35.00% N">
+            <label>Your answer</label>
+            <input type="text" inputmode="decimal"> <span class="unit-label">% N</span>
+          </form>
+          <details class="reveal"><summary>See the worked answer</summary><div class="reveal-body">
+            <p>1. Count: N = 1 + 1 = 2, H = 4, O = 3.</p>
+            <p>2. Molar mass: (2 × 14.01) + (4 × 1.01) + (3 × 16.00) = 28.02 + 4.04 + 48.00 = 80.06 g/mol</p>
+            <p>3. % N = <span class="frac"><span>28.02 g N</span><span>80.06 g NH<sub>4</sub>NO<sub>3</sub></span></span> × 100 = <strong>35.00% N</strong></p>
+            <p>4. Check: % H = 5.05%, % O = 59.96%. 35.00 + 5.05 + 59.96 = 100.01% ≈ 100% ✓</p>
+          </div></details>
+        </article>
+
+        <article class="panel panel-pad problem">
+          <h3>Percent composition from mass data</h3>
+          <p>A 25.0 g sample of a compound made of calcium and oxygen contains 17.9 g of calcium. What is the percent calcium?</p>
+          <form class="check" data-answer="71.6" data-tol="0.01" data-hint="% = mass of element ÷ mass of compound × 100." data-show="71.6% Ca">
+            <label>Your answer</label>
+            <input type="text" inputmode="decimal"> <span class="unit-label">% Ca</span>
+          </form>
+          <details class="reveal"><summary>See the worked answer</summary><div class="reveal-body">
+            <p>% Ca = <span class="frac"><span>17.9 g Ca</span><span>25.0 g compound</span></span> × 100 = <strong>71.6% Ca</strong></p>
+            <p>Bonus: % O = 100% − 71.6% = 28.4% O (O is 25.0 g − 17.9 g = 7.1 g).</p>
+          </div></details>
+        </article>
+
+        <article class="panel panel-pad problem">
+          <h3>Going backwards</h3>
+          <p>Iron (III) oxide, <span data-f="Fe2O3">Fe2O3</span>, is 69.94% iron by mass. How many grams of iron are in a 75.0 g sample of <span data-f="Fe2O3">Fe2O3</span>?</p>
+          <form class="check" data-answer="52.455" data-hint="Change 69.94% to a decimal (0.6994) and multiply by the sample mass." data-show="52.5 g Fe">
+            <label>Your answer</label>
+            <input type="text" inputmode="decimal"> <span class="unit-label">g Fe</span>
+          </form>
+          <details class="reveal"><summary>See the worked answer</summary><div class="reveal-body">
+            <p>Where 69.94% comes from: (2 × 55.85 g Fe) ÷ 159.70 g/mol <span data-f="Fe2O3">Fe2O3</span> × 100 = 69.94%.</p>
+            <p>Mass of Fe = 0.6994 × 75.0 g = <strong>52.5 g Fe</strong></p>
+          </div></details>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. COMMON MISTAKES -->
+    <section class="sg-section" id="mistakes" aria-labelledby="mistakes-title">
+      <h2 id="mistakes-title">Common mistakes</h2>
+      <ul class="mistakes">
+        <li>Forgetting the parentheses multiplier: counting <span data-f="Ca(NO3)2">Ca(NO3)2</span> as 1 N and 3 O.
+          <span class="fix">Fix: the 2 after the ) multiplies everything inside. N = 1 × 2 = 2 and O = 3 × 2 = 6.</span></li>
+        <li>Multiplying by the molar mass when you should divide (or the other way around).
+          <span class="fix">Fix: write the units. The unit you start with must be on the bottom of the fraction so it cancels. If you end with g²/mol, flip the fraction.</span></li>
+        <li>Using 6.02 × 10<sup>23</sup> to change grams into moles.
+          <span class="fix">Fix: 6.02 × 10<sup>23</sup> is only for particles ⇄ moles. Grams ⇄ moles always uses the molar mass.</span></li>
+        <li>Going from grams straight to particles in one step.
+          <span class="fix">Fix: you must stop at moles. Grams → moles → particles is two fractions.</span></li>
+        <li>Typing 6.02 × 10<sup>23</sup> wrong on the calculator. If you type ÷ 6.02 × 10 ^ 23, the calculator divides by 6.02 and then <em>multiplies</em> by 10<sup>23</sup>.
+          <span class="fix">Fix: use the EE (or E) key: type 6.02 EE 23. On the screen it looks like 6.02E23.</span></li>
+        <li>Rounding the molar mass or the middle answer too early.
+          <span class="fix">Fix: keep every digit in your calculator until the last step. Round only the final answer to 3 significant figures.</span></li>
+        <li>Mixing up atoms, molecules and formula units.
+          <span class="fix">Fix: element → atoms, nonmetals only → molecules, metal (or NH₄⁺) with nonmetals → formula units.</span></li>
+        <li>Using 16.00 g/mol for oxygen gas.
+          <span class="fix">Fix: H, N, O, F, Cl, Br and I are diatomic elements: on their own they come in pairs. <span data-f="O2">O2</span> = 32.00 g/mol.</span></li>
+        <li>Percent composition that does not add up to 100%.
+          <span class="fix">Fix: always add your percents. 99.99% or 100.01% is just rounding; 85% means you missed an element or a subscript.</span></li>
+      </ul>
+    </section>
+
+    <!-- 6. CHECKLIST -->
+    <section class="sg-section" id="targets" aria-labelledby="targets-title">
+      <h2 id="targets-title">Am I ready?</h2>
+      <p class="target-meter" data-for="unit-2"></p>
+      <ul class="targets" data-store="unit-2">
+        <li><label><input type="checkbox" data-key="avogadro"><span>I can explain that a mole is a counting number: 1 mol = 6.02 × 10<sup>23</sup> representative particles.</span></label></li>
+        <li><label><input type="checkbox" data-key="particles"><span>I can say if a substance is made of atoms, molecules or formula units.</span></label></li>
+        <li><label><input type="checkbox" data-key="molar-mass-el"><span>I can find the molar mass of an element from the periodic table.</span></label></li>
+        <li><label><input type="checkbox" data-key="molar-mass-cpd"><span>I can calculate the molar mass of any compound, including ones with parentheses.</span></label></li>
+        <li><label><input type="checkbox" data-key="mol-g"><span>I can convert moles to grams and grams to moles.</span></label></li>
+        <li><label><input type="checkbox" data-key="mol-p"><span>I can convert moles to particles and particles to moles.</span></label></li>
+        <li><label><input type="checkbox" data-key="g-p"><span>I can convert grams to particles and particles to grams in two steps.</span></label></li>
+        <li><label><input type="checkbox" data-key="pc-graph"><span>I can read percent composition from a graph and check that it adds to 100%.</span></label></li>
+        <li><label><input type="checkbox" data-key="pc-mass"><span>I can find percent composition from mass data.</span></label></li>
+        <li><label><input type="checkbox" data-key="pc-formula"><span>I can find percent composition from a formula, and use a percent to find the mass of an element.</span></label></li>
+      </ul>
+      <h3 class="u2-sub-h">More practice</h3>
+      <ul class="link-cards">
+        <li><a class="link-card" href="https://games.mrdchemistry.com/games/mole-rush/"><span class="kind">Game</span><strong>Mole Rush</strong><span>Fast mole conversions against the clock.</span></a></li>
+        <li><a class="link-card" href="../unit-3-reactions/"><span class="kind">Next unit</span><strong>Unit 3: Chemical Reactions 1</strong><span>Stoichiometry uses everything on this page.</span></a></li>
+      </ul>
+    </section>
+
+    <nav class="unit-nav" aria-label="Other units">
+      <a class="link-card prev" href="../unit-1-matter/"><span class="kind">← Previous</span><strong>Unit 1: Matter</strong></a>
+      <a class="link-card next" href="../unit-3-reactions/"><span class="kind">Next →</span><strong>Unit 3: Chemical Reactions 1</strong></a>
+    </nav>
+  </main>
+
+  <footer class="site-foot"><div class="wrap"><p>© 2026 Mr. D Chemistry · No accounts, no ads, no tracking</p></div></footer>
+</body>
+</html>

@@ -1,0 +1,124 @@
+/* Unit 4: The Atom — styles for this unit's tools. All classes start with u4-. */
+
+.u4-split { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); align-items: start; }
+.u4-line { margin: 10px 0; }
+.u4-note { padding: 14px; border: 1px dashed var(--line-strong); border-radius: var(--radius-sm); color: var(--muted); }
+
+/* ---------- Bohr model SVG ---------- */
+.u4-bohr-svg, .u4-lev-svg, .u4-wave-svg { display: block; width: 100%; height: auto; margin: 0 auto; color: var(--text); }
+.u4-bohr-svg { max-width: 340px; }
+.u4-bohr-static { max-width: 300px; margin: 8px auto; }
+.u4-ring { fill: none; stroke: rgba(255, 255, 255, 0.28); stroke-width: 1.5; }
+.u4-nuc { fill: var(--pink-soft); stroke: var(--pink); stroke-width: 2.5; }
+.u4-nuc-text { fill: var(--text); font-weight: 800; }
+.u4-el { fill: var(--sky); stroke: #0b2a3a; stroke-width: 1; }
+.u4-bohr-box { padding: 8px 0; }
+
+/* ---------- Isotope notation ---------- */
+.u4-notation { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin: 10px 0 14px; }
+.u4-iso { display: inline-flex; align-items: center; gap: 6px; font-size: 2.6rem; font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums; }
+.u4-iso-l { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; font-size: 0.5em; line-height: 1; color: var(--pink); }
+.u4-iso-c { align-self: flex-start; font-size: 0.5em; color: var(--sky); }
+.u4-kind { font-weight: 700; color: var(--muted); }
+.u4-bigname { font-size: 1.5rem; font-weight: 800; }
+.u4-sym { display: inline-grid; place-items: center; min-width: 2.2em; height: 1.7em; padding: 0 6px; border-radius: 10px; background: var(--u-soft); border: 1px solid var(--u); }
+
+/* stat tiles */
+.u4-stats { display: grid; gap: 8px; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); margin: 10px 0; }
+.u4-stat { padding: 10px 12px; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--glass); text-align: center; }
+.u4-stat span { display: block; font-size: 0.8rem; font-weight: 700; color: var(--muted); }
+.u4-stat b { display: block; margin-top: 2px; font-size: 1.3rem; overflow-wrap: anywhere; }
+
+.u4-field-row { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; margin-bottom: 12px; }
+.u4-challenge { margin-top: 18px; padding: 16px; border: 1px dashed var(--u); border-radius: var(--radius-sm); background: rgba(0, 0, 0, 0.18); }
+.u4-challenge h4 { margin: 0 0 6px; font-size: 1.05rem; }
+.u4-challenge-text { font-size: 1.1rem; font-weight: 700; margin: 6px 0 10px; }
+.u4-btnrow { gap: 8px; }
+.tool select { max-width: 100%; }
+
+/* ---------- AAM calculator ---------- */
+.u4-arow { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 10px; margin-bottom: 10px; padding: 10px 12px; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--glass); }
+.u4-arow-n { flex: 1 0 100%; font-weight: 800; color: var(--u); }
+.u4-arow-f { display: flex; flex-direction: column; gap: 4px; }
+.u4-arow-f .label { font-size: 0.85rem; font-weight: 700; color: var(--muted); }
+.u4-arow-f input { width: 9.5em; max-width: 100%; }
+.u4-rm { min-height: 44px; }
+
+/* ---------- Transition explorer ---------- */
+.u4-lvls { display: flex; flex-wrap: wrap; gap: 6px; }
+.u4-lvl { min-width: 44px; min-height: 44px; border: 1px solid var(--line-strong); border-radius: 999px; background: transparent; color: var(--text); font: inherit; font-weight: 800; cursor: pointer; }
+.u4-lvl:hover { border-color: var(--u); }
+.u4-lvl[aria-pressed="true"] { background: var(--u); color: var(--on-accent); border-color: var(--u); }
+.u4-lvl:focus-visible, .u4-try:focus-visible, .chip:focus-visible, .btn:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.u4-lev-svg { max-width: 460px; }
+.u4-lev { stroke: rgba(255, 255, 255, 0.35); stroke-width: 3; }
+.u4-lev.on { stroke: var(--u); stroke-width: 4; }
+.u4-svg-t { fill: var(--text); font-size: 13px; font-weight: 700; }
+.u4-svg-t.on { fill: var(--u); }
+.u4-svg-s { fill: var(--muted); font-size: 11px; }
+.u4-dot { fill: var(--sky); stroke: #0b2a3a; stroke-width: 1.5; }
+.u4-dot-ghost { fill: none; stroke: var(--sky); stroke-width: 2; stroke-dasharray: 3 3; }
+.u4-jump { stroke: currentColor; stroke-width: 3; }
+.u4-trans-title { font-size: 1.15rem; margin: 0 0 6px; }
+.u4-explain { margin: 0 0 8px; padding-left: 1.2em; }
+.u4-explain li { margin-bottom: 8px; }
+.u4-swatch { display: inline-block; width: 26px; height: 16px; margin: 0 4px; border-radius: 4px; border: 1px solid var(--line-strong); vertical-align: middle; background: #444; }
+.u4-swatch-off { background: repeating-linear-gradient(45deg, #444, #444 4px, #222 4px, #222 8px); }
+.u4-gapbar { display: inline-block; width: 120px; height: 10px; margin-left: 8px; border-radius: 999px; background: rgba(255, 255, 255, 0.12); vertical-align: middle; overflow: hidden; }
+.u4-gapbar i { display: block; height: 100%; width: 0; background: var(--u); }
+.u4-try { min-height: 44px; padding: 0 14px; border: 1px solid var(--line-strong); border-radius: 999px; background: transparent; color: var(--text); font: inherit; font-weight: 700; cursor: pointer; }
+.u4-try:hover { border-color: var(--u); background: var(--u-soft); }
+.u4-dotcell { display: inline-block; width: 14px; height: 14px; margin-right: 6px; border-radius: 50%; vertical-align: middle; border: 1px solid var(--line-strong); }
+.u4-c410 { background: #8b5cf6; } .u4-c434 { background: #6366f1; } .u4-c486 { background: #22d3ee; } .u4-c656 { background: #ef4444; }
+
+/* ---------- Wave slider ---------- */
+.u4-wave-svg { max-width: 680px; }
+.u4-mid { stroke: rgba(255, 255, 255, 0.3); stroke-width: 1.5; stroke-dasharray: 5 5; }
+.u4-dim { stroke: var(--muted); stroke-width: 1.5; }
+.u4-range { width: 100%; min-height: 44px; accent-color: var(--u); }
+.tool input[type="range"] { padding: 0; border: 0; background: transparent; }
+.u4-w-read { font-weight: 800; font-size: 1.15rem; }
+.u4-bar-vis { position: relative; height: 22px; margin: 18px 0 30px; border-radius: 999px; background: linear-gradient(90deg, #8b2be2 0%, #3b3bff 14%, #00c8ff 26%, #00e060 40%, #ffee00 52%, #ff9900 66%, #ff2200 84%, #a00000 100%); }
+.u4-mark { position: absolute; top: -8px; width: 4px; height: 38px; margin-left: -2px; border-radius: 2px; background: #fff; box-shadow: 0 0 0 2px #000; }
+.u4-bar-ends { position: absolute; left: 0; right: 0; top: 30px; display: flex; justify-content: space-between; font-size: 0.8rem; color: var(--muted); }
+.u4-bar-em { display: flex; gap: 4px; margin: 14px 0; }
+.u4-bar-em[hidden], .u4-bar-vis[hidden] { display: none; }
+.u4-seg { flex: 1 1 0; min-width: 0; padding: 10px 2px; border: 1px solid var(--line); border-radius: 8px; background: var(--glass); text-align: center; font-size: 0.72rem; font-weight: 700; color: var(--muted); overflow-wrap: anywhere; }
+.u4-seg.on { background: var(--u); color: var(--on-accent); border-color: var(--u); }
+@media (min-width: 720px) { .u4-seg { font-size: 0.85rem; } }
+.u4-modes { display: flex; flex-wrap: wrap; gap: 8px; }
+
+/* ---------- Practice widgets ---------- */
+.u4-ptable td, .u4-ptable th { padding: 8px 8px; white-space: nowrap; }
+.u4-ptable th[scope="row"] { text-transform: none; letter-spacing: 0; font-size: 0.95rem; color: var(--text); }
+.u4-in { width: 6.5em; max-width: 100%; }
+.u4-given { display: inline-block; padding: 8px 10px; border-radius: var(--radius-sm); background: var(--u-soft); font-weight: 800; }
+.u4-pgrid { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); margin: 10px 0; }
+.u4-pf { display: flex; flex-direction: column; gap: 4px; }
+.u4-pf label { font-size: 0.85rem; font-weight: 700; color: var(--muted); }
+.u4-pf .u4-in { width: 100%; }
+.u4-sel { appearance: auto; }
+select.input.is-good, select.input.is-bad { border-width: 1px; }
+select.input.is-good { border-color: var(--good); box-shadow: 0 0 0 1px var(--good); }
+select.input.is-bad { border-color: var(--bad); box-shadow: 0 0 0 1px var(--bad); }
+.input:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+
+/* ---------- Key ideas visuals ---------- */
+.u4-spec { display: block; width: 100%; height: auto; border-radius: var(--radius-sm); border: 1px solid var(--line); }
+.u4-diagram { display: block; width: 100%; max-width: 380px; height: auto; margin: 8px auto; color: var(--text); }
+.u4-dtext { fill: var(--text); font-size: 13px; font-weight: 700; }
+.u4-dsmall { fill: var(--muted); font-size: 11px; }
+.u4-lvline { stroke: rgba(255, 255, 255, 0.4); stroke-width: 3; }
+.u4-lbl { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 0.8rem; font-weight: 800; background: var(--u-soft); border: 1px solid var(--u); }
+.u4-ion-yes { color: var(--bad); font-weight: 800; }
+.u4-ion-no { color: var(--good); font-weight: 800; }
+.u4-ol { margin: 8px 0 0; padding-left: 1.3em; }
+.u4-ol li { margin-bottom: 8px; }
+.u4-compare { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); }
+
+@media (prefers-reduced-motion: reduce) {
+  .u4-gapbar i { transition: none; }
+}
+
+.u4-grow { flex: 1 1 240px; min-width: 0; }
+.u4-iso-sym { letter-spacing: 0.01em; }

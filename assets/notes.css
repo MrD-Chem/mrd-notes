@@ -1,24 +1,46 @@
-/* Coming-soon page — layered on top of the shared site.css */
-.soon {
-  max-width: 640px;
-  margin: 48px auto;
-  padding: 32px 24px;
-  text-align: center;
-  background: var(--glass);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
+/* Notes landing page — layered on top of the shared site.css and site-bar.css */
+.notes-intro { padding: 32px 0 24px; max-width: 42rem; }
+.notes-intro h1 { font-size: clamp(2rem, 1.4rem + 3vw, 3rem); margin: 4px 0 12px; }
+.notes-intro .eyebrow { color: var(--violet); }
+
+.feature {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 760px;
+  padding: 28px 24px;
+  color: var(--text);
+  text-decoration: none;
+  overflow: hidden;
+  background:
+    radial-gradient(90% 80% at 100% 0%, rgba(167, 139, 250, 0.22), transparent 70%),
+    radial-gradient(80% 70% at 0% 100%, rgba(251, 191, 36, 0.12), transparent 70%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.015));
+  transition: border-color 0.2s ease, transform 0.2s ease;
 }
-.soon h1 {
-  font-size: clamp(1.6rem, 5vw, 2.2rem);
-  margin: 8px 0 12px;
+.feature:hover { color: var(--text); border-color: var(--violet); }
+@media (hover: hover) { .feature:hover { transform: translateY(-2px); } }
+.feature:focus-visible { outline: 3px solid var(--focus); outline-offset: 4px; }
+.feature-tag {
+  align-self: flex-start;
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--amber);
+  background: var(--amber-soft);
+  font-size: 0.85rem;
+  font-weight: 700;
 }
-.soon p { color: var(--muted); line-height: 1.6; margin: 0 0 24px; }
-.soon-links { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
-.soon-links a {
-  display: inline-flex; align-items: center; justify-content: center;
-  min-height: 44px; padding: 0 20px; border-radius: 999px;
-  font-weight: 600; text-decoration: none;
-  border: 1px solid var(--line-strong); color: var(--text);
+.feature-title { font-size: clamp(1.6rem, 1.2rem + 2vw, 2.25rem); font-weight: 800; letter-spacing: -0.02em; line-height: 1.15; }
+.feature-blurb { color: var(--muted); max-width: 40rem; }
+.feature-units { display: flex; flex-wrap: wrap; gap: 6px; }
+.feature-units span {
+  padding: 4px 10px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
 }
-.soon-links a.primary { background: var(--teal); border-color: var(--teal); color: var(--on-accent); }
-.soon-links a:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+.feature-go { align-self: flex-start; margin-top: 4px; }
+.notes-more { margin: 28px 0 0; color: var(--muted); }
+
+@media (prefers-reduced-motion: reduce) { .feature { transition: none; } .feature:hover { transform: none; } }

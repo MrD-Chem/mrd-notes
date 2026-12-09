@@ -1,0 +1,960 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'none'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Unit 3: Chemical Reactions 1 — Survival Guide — Mr. D Chemistry</title>
+  <meta name="description" content="Counting atoms, balancing equations, mole ratios, stoichiometry with the Mole Map, limiting reactant and percent yield, with step-by-step examples, tools and practice.">
+  <meta name="theme-color" content="#08090b">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/site.css?v=20261208">
+  <link rel="stylesheet" href="../../assets/site-bar.css?v=20261115b">
+  <link rel="stylesheet" href="../assets/guide.css?v=20261209c">
+  <link rel="stylesheet" href="unit.css?v=20261208">
+  <script src="../assets/chem.js?v=20261208" defer></script>
+  <script src="../assets/guide.js?v=20261209c" defer></script>
+  <script src="unit.js?v=20261209c" defer></script>
+  <script src="unit-map.js?v=20261209c" defer></script>
+  <script src="unit-lr.js?v=20261209c" defer></script>
+</head>
+<body class="has-site-bar" data-unit="3" data-page="unit-3">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-bar-wrap">
+    <div class="wrap">
+      <div class="site-bar">
+        <a class="site-bar-brand" href="https://mrdchemistry.com/">
+          <img src="../../assets/favicon.svg" alt="" width="40" height="40">
+          <span>Mr. D Chemistry</span>
+        </a>
+        <nav class="site-bar-nav" aria-label="Site">
+          <a class="nav-games" href="https://games.mrdchemistry.com/">Games</a>
+          <a class="nav-pathways" href="https://mrdchemistry.com/pathways/">Pathways</a>
+          <a class="nav-notes" href="https://notes.mrdchemistry.com/" aria-current="page">Notes</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="wrap sg-main">
+    <a class="back-link" href="../">← Survival Guide</a>
+
+    <section class="sg-hero" aria-labelledby="title">
+      <p class="eyebrow">Unit 3 · Survival Guide</p>
+      <p class="exam-flag">★ Big on the exam</p>
+      <h1 id="title">Chemical Reactions 1</h1>
+      <p class="lead">A balanced equation is a recipe. In this unit you learn to balance it, read its mole ratios, and use it to work out how much product you can make: stoichiometry, limiting reactant and percent yield.</p>
+      <p class="small muted u3-hero-note">Each skill builds on the one before it. Every section has short notes, a worked example you reveal one step at a time, and a tool to try.</p>
+    </section>
+
+    <nav aria-label="On this page">
+      <ul class="toc">
+        <li><a href="#counting">Counting atoms</a></li>
+        <li><a href="#balancing">Balancing</a></li>
+        <li><a href="#mole-ratios">Mole ratios</a></li>
+        <li><a href="#stoichiometry">Stoichiometry &amp; the Mole Map</a></li>
+        <li><a href="#limiting">Limiting reactant</a></li>
+        <li><a href="#yield">Percent yield</a></li>
+        <li><a href="#practice">Practice</a></li>
+        <li><a href="#mistakes">Common mistakes</a></li>
+        <li><a href="#targets">Checklist</a></li>
+      </ul>
+    </nav>
+
+    <!-- ============ 1. COUNTING ATOMS ============ -->
+    <section class="sg-section u3-skill" id="counting" aria-labelledby="counting-title">
+      <h2 id="counting-title"><span class="u3-skill-n">Skill 1</span> Counting atoms</h2>
+      <p class="section-intro">Before you can balance an equation, you have to count the atoms in each formula. There are three rules.</p>
+
+      <div class="u3-anatomy panel panel-pad" role="img" aria-label="Parts of 3 Ca(NO3)2: the 3 in front is the coefficient, the small 3 after O is a subscript, and the small 2 after the parentheses is the parentheses subscript.">
+        <p class="u3-anatomy-term" aria-hidden="true"><span class="u3-k-coef">3</span> Ca<span class="u3-k-paren">(</span>NO<sub class="u3-k-sub">3</sub><span class="u3-k-paren">)</span><sub class="u3-k-paren">2</sub></p>
+        <ul class="u3-anatomy-key" aria-hidden="true">
+          <li><span class="u3-k-coef">3</span> coefficient (big number in front)</li>
+          <li><span class="u3-k-sub">₃</span> subscript (small number behind an atom)</li>
+          <li><span class="u3-k-paren">( )₂</span> subscript behind parentheses</li>
+        </ul>
+      </div>
+
+      <div class="grid-3 u3-rules">
+        <div class="panel panel-pad u3-rule">
+          <p class="u3-rule-n">Rule 1</p>
+          <h3>Subscripts only refer to the atom they are <em>behind</em>.</h3>
+          <p><span data-f="H2S">H2S</span>: H = 2, S = 1.</p>
+          <p class="small muted">No subscript means 1 atom.</p>
+        </div>
+        <div class="panel panel-pad u3-rule">
+          <p class="u3-rule-n">Rule 2</p>
+          <h3>COEFFICIENTS apply to the entire compound.</h3>
+          <p>MULTIPLY the coefficient and the SUBSCRIPT. <span data-f="2 H2S">2 H2S</span>: H = 2 × 2 = 4, S = 2 × 1 = 2.</p>
+        </div>
+        <div class="panel panel-pad u3-rule">
+          <p class="u3-rule-n">Rule 3</p>
+          <h3>A subscript behind PARENTHESES applies to everything inside.</h3>
+          <p><span data-f="Ba(OH)2">Ba(OH)2</span>: Ba = 1, O = 1 × 2 = 2, H = 1 × 2 = 2.</p>
+        </div>
+      </div>
+
+      <article class="panel panel-pad u3-worked">
+        <p class="eyebrow">Worked example</p>
+        <h3>How many atoms of each element are in <span data-f="3 Ca(NO3)2">3 Ca(NO3)2</span>?</h3>
+        <p class="muted small">Try each step yourself first, then press <em>Show next step</em>.</p>
+        <div class="steps" data-steps>
+          <ol>
+            <li><span class="step-title">Find the coefficient.</span> The big 3 in front multiplies the whole compound (Rule 2).</li>
+            <li><span class="step-title">Look for parentheses.</span> The 2 behind <span data-f="(NO3)2">(NO3)2</span> doubles everything inside: N and O (Rule 3). Ca is outside the parentheses, so the 2 does not touch it.</li>
+            <li><span class="step-title">Count each element: coefficient × parentheses × subscript.</span>
+              <div class="table-scroll"><table class="sg-table">
+                <thead><tr><th scope="col">Element</th><th scope="col">Math</th><th scope="col">Atoms</th></tr></thead>
+                <tbody>
+                  <tr><td>Ca</td><td>3 × 1</td><td>3</td></tr>
+                  <tr><td>N</td><td>3 × 2 × 1</td><td>6</td></tr>
+                  <tr><td>O</td><td>3 × 2 × 3</td><td>18</td></tr>
+                </tbody>
+                <tfoot><tr><td colspan="2">Total atoms</td><td>27</td></tr></tfoot>
+              </table></div>
+            </li>
+            <li><span class="step-title">Check with the tool below.</span> Type <code>3 Ca(NO3)2</code> into the atom counter. It shows which rule each number comes from.</li>
+          </ol>
+        </div>
+      </article>
+
+      <div class="panel tool" id="tool-counter">
+        <div class="tool-head"><h3>Try it: Atom counter</h3><span class="muted small">Type a formula with or without a coefficient</span></div>
+        <div class="u3-rule-lights" aria-label="Rules used">
+          <span class="u3-light" data-rule="sub"><span class="u3-k-sub">Rule 1</span> subscripts</span>
+          <span class="u3-light" data-rule="coef"><span class="u3-k-coef">Rule 2</span> coefficient</span>
+          <span class="u3-light" data-rule="paren"><span class="u3-k-paren">Rule 3</span> parentheses</span>
+        </div>
+        <div class="tool-row">
+          <div class="tool-field u3-grow"><label for="ac-input">Formula (like <code>2 Sr3(PO4)2</code>)</label><input id="ac-input" type="text" value="2 Sr3(PO4)2" autocomplete="off" spellcheck="false" autocapitalize="off"></div>
+          <button class="btn btn-primary" type="button" id="ac-go">Count atoms</button>
+        </div>
+        <p class="small muted u3-chips-label">Packet practice:</p>
+        <div class="chip-row" id="ac-chips">
+          <button type="button" class="chip u3-chip" data-term="CaF2" aria-pressed="false">CaF₂</button>
+          <button type="button" class="chip u3-chip" data-term="Be(OH)2" aria-pressed="false">Be(OH)₂</button>
+          <button type="button" class="chip u3-chip" data-term="Al2(SO4)3" aria-pressed="false">Al₂(SO₄)₃</button>
+          <button type="button" class="chip u3-chip" data-term="NH4NO3" aria-pressed="false">NH₄NO₃</button>
+          <button type="button" class="chip u3-chip" data-term="4 K2CO3" aria-pressed="false">4 K₂CO₃</button>
+          <button type="button" class="chip u3-chip" data-term="2 Sr3(PO4)2" aria-pressed="true">2 Sr₃(PO₄)₂</button>
+          <button type="button" class="chip u3-chip" data-term="2 (NH4)3N" aria-pressed="false">2 (NH₄)₃N</button>
+          <button type="button" class="chip u3-chip" data-term="Ca(C2H3O2)2" aria-pressed="false">Ca(C₂H₃O₂)₂</button>
+          <button type="button" class="chip u3-chip" data-term="4 Al(OH)3" aria-pressed="false">4 Al(OH)₃</button>
+        </div>
+        <div class="tool-out" id="ac-out" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ============ 2. BALANCING ============ -->
+    <section class="sg-section u3-skill" id="balancing" aria-labelledby="balancing-title">
+      <h2 id="balancing-title"><span class="u3-skill-n">Skill 2</span> Balancing equations</h2>
+      <p class="section-intro">A chemical equation shows reactants (what you start with) turning into products (what you make). The arrow means "yields".</p>
+
+      <div class="grid-2">
+        <div class="panel panel-pad">
+          <h3>The law of conservation of mass</h3>
+          <p>Atoms are <strong>not created or destroyed</strong> in a chemical reaction. They only rearrange. So:</p>
+          <p class="formula-box">atoms in = atoms out</p>
+          <p>That means the mass of the reactants equals the mass of the products. A <strong>balanced</strong> equation has the same number of each kind of atom on both sides of the arrow.</p>
+        </div>
+        <div class="panel panel-pad">
+          <h3>Change COEFFICIENTS, never SUBSCRIPTS</h3>
+          <p>Changing a subscript changes the substance. Add more molecules instead, with a coefficient in front.</p>
+          <div class="u3-compare">
+            <figure>
+              <svg viewBox="0 0 120 80" role="img" aria-label="A water molecule: one oxygen atom with two hydrogen atoms">
+                <circle cx="38" cy="52" r="13" fill="#eef2f7" class="u3-atom"></circle><circle cx="82" cy="52" r="13" fill="#eef2f7" class="u3-atom"></circle><circle cx="60" cy="36" r="20" fill="#f87171" class="u3-atom"></circle>
+              </svg>
+              <figcaption><span data-f="H2O">H2O</span> — water</figcaption>
+            </figure>
+            <figure class="u3-compare-bad">
+              <svg viewBox="0 0 120 80" role="img" aria-label="A hydrogen peroxide molecule: two oxygen atoms and two hydrogen atoms">
+                <circle cx="20" cy="52" r="13" fill="#eef2f7" class="u3-atom"></circle><circle cx="100" cy="52" r="13" fill="#eef2f7" class="u3-atom"></circle><circle cx="44" cy="38" r="18" fill="#f87171" class="u3-atom"></circle><circle cx="76" cy="38" r="18" fill="#f87171" class="u3-atom"></circle>
+              </svg>
+              <figcaption><span data-f="H2O2">H2O2</span> — hydrogen peroxide. A different substance!</figcaption>
+            </figure>
+          </div>
+          <p class="small">Need more O? Write <span data-f="2 H2O">2 H2O</span> (two water molecules), not <span data-f="H2O2">H2O2</span>.</p>
+        </div>
+      </div>
+
+      <div class="panel panel-pad u3-four">
+        <h3>The 4 steps for balancing</h3>
+        <ol class="u3-numbered">
+          <li><strong>Write the correct formulas</strong> for the reactants and products.</li>
+          <li><strong>Count the atoms</strong> of each element on each side.</li>
+          <li><strong>Place coefficients</strong> in front of formulas so each element has the same number on both sides.</li>
+          <li><strong>Check</strong> that it is balanced and that the coefficients are the <strong>lowest whole-number ratio</strong>.</li>
+        </ol>
+      </div>
+      <p class="tip"><strong>Helpful hint:</strong> "Save H for next to last and O for last." Balance the other elements first.</p>
+      <p class="tip warn"><strong>Lowest ratio:</strong> <span data-eq="4 H2 + 2 O2 -> 4 H2O">4 H2 + 2 O2 → 4 H2O</span> is balanced, but every coefficient can be divided by 2. The answer is <span data-eq="2 H2 + O2 -> 2 H2O">2 H2 + O2 → 2 H2O</span>. A coefficient of 1 is not written.</p>
+
+      <article class="panel panel-pad u3-worked">
+        <p class="eyebrow">Worked example</p>
+        <h3>Balance <span class="equation" data-eq="C3H8 + O2 -> CO2 + H2O">C3H8 + O2 → CO2 + H2O</span></h3>
+        <p class="muted small">Propane burning. Try each step yourself first.</p>
+        <div class="steps" data-steps>
+          <ol>
+            <li><span class="step-title">Step 1: Write the correct formulas.</span> They are already given. From now on, do not touch any subscript.</li>
+            <li><span class="step-title">Step 2: Count the atoms on each side.</span>
+              <div class="table-scroll"><table class="sg-table u3-tally-table">
+                <thead><tr><th scope="col">Element</th><th scope="col">Reactants</th><th scope="col">Products</th></tr></thead>
+                <tbody><tr><td>C</td><td>3</td><td>1</td></tr><tr><td>H</td><td>8</td><td>2</td></tr><tr><td>O</td><td>2</td><td>2 + 1 = 3</td></tr></tbody>
+              </table></div>
+            </li>
+            <li><span class="step-title">Step 3a: Balance C first (not H, not O).</span> There are 3 C on the left, so put a 3 in front of <span data-f="CO2">CO2</span>. Now C: 3 = 3.
+              <p class="u3-eq-line"><span data-eq="C3H8 + O2 -> 3 CO2 + H2O">C3H8 + O2 → 3CO2 + H2O</span> <span class="muted small u3-partial">not balanced yet: H and O still to do</span></p></li>
+            <li><span class="step-title">Step 3b: H is next to last.</span> There are 8 H on the left. Each <span data-f="H2O">H2O</span> has 2 H, so put a 4 in front of <span data-f="H2O">H2O</span>: 4 × 2 = 8. Now H: 8 = 8.
+              <p class="u3-eq-line"><span data-eq="C3H8 + O2 -> 3 CO2 + 4 H2O">C3H8 + O2 → 3CO2 + 4H2O</span> <span class="muted small u3-partial">not balanced yet: O still to do</span></p></li>
+            <li><span class="step-title">Step 3c: O is last.</span> Count O on the right: 3 × 2 = 6 in <span data-f="CO2">CO2</span>, plus 4 × 1 = 4 in <span data-f="H2O">H2O</span>, so 10 O. Each <span data-f="O2">O2</span> has 2 O, so put a 5 in front of <span data-f="O2">O2</span>: 5 × 2 = 10.
+              <p class="u3-eq-line" data-eq="C3H8 + 5 O2 -> 3 CO2 + 4 H2O">C3H8 + 5O2 → 3CO2 + 4H2O</p></li>
+            <li><span class="step-title">Step 4: Check.</span> C 3 = 3, H 8 = 8, O 10 = 10. ✓ The coefficients 1, 5, 3, 4 can't all be divided by the same number, so this is the lowest whole-number ratio.</li>
+          </ol>
+        </div>
+      </article>
+
+      <div class="panel tool" id="tool-balance">
+        <div class="tool-head"><h3>Try it: Balancing lab</h3><span class="muted small">Change the coefficients until every bar matches</span></div>
+        <div class="tool-row">
+          <div class="tool-field u3-grow"><label for="bl-select">Equation</label><select id="bl-select"></select></div>
+          <button class="btn btn-ghost" type="button" id="bl-random">Random equation</button>
+        </div>
+        <div class="tool-row" id="bl-own-wrap" hidden>
+          <div class="tool-field u3-grow"><label for="bl-own">Your equation (use -&gt; for the arrow)</label><input id="bl-own" type="text" placeholder="Fe + Cl2 -> FeCl3" autocomplete="off" spellcheck="false" autocapitalize="off"></div>
+          <button class="btn btn-primary" type="button" id="bl-own-go">Load</button>
+        </div>
+        <p class="tool-error" id="bl-error" hidden></p>
+        <div class="u3-eq-builder" id="bl-eq"></div>
+        <p class="u3-status msg" id="bl-status" aria-live="polite"></p>
+        <div class="u3-bars" id="bl-bars"></div>
+        <div class="tool-row u3-btns">
+          <button class="btn btn-primary" type="button" id="bl-hint">Hint</button>
+          <button class="btn btn-ghost" type="button" id="bl-answer">Show answer</button>
+          <button class="btn btn-ghost" type="button" id="bl-reset">All back to 1</button>
+        </div>
+        <div class="u3-hint" id="bl-hint-out" aria-live="polite"></div>
+        <details class="reveal u3-pics-wrap" open>
+          <summary>Particle picture</summary>
+          <div class="reveal-body"><div class="u3-pics" id="bl-pics"></div></div>
+        </details>
+      </div>
+    </section>
+
+    <!-- ============ 3. MOLE RATIOS ============ -->
+    <section class="sg-section u3-skill" id="mole-ratios" aria-labelledby="ratios-title">
+      <h2 id="ratios-title"><span class="u3-skill-n">Skill 3</span> Mole ratios</h2>
+      <p class="section-intro">The coefficients in a balanced equation tell you how many <strong>moles</strong> of each chemical react and form. A mole ratio is a conversion factor made from those coefficients.</p>
+
+      <div class="grid-2">
+        <div class="panel panel-pad">
+          <h3>Reading an equation in moles</h3>
+          <p class="u3-eq-show" data-eq="N2 + 3 H2 -> 2 NH3">N2 + 3H2 → 2NH3</p>
+          <p>"1 mole of N₂ reacts with 3 moles of H₂ to make 2 moles of NH₃." So:</p>
+          <ul class="u3-ratio-list">
+            <li>1 mol <span data-f="N2">N2</span> = 3 mol <span data-f="H2">H2</span></li>
+            <li>1 mol <span data-f="N2">N2</span> = 2 mol <span data-f="NH3">NH3</span></li>
+            <li>3 mol <span data-f="H2">H2</span> = 2 mol <span data-f="NH3">NH3</span></li>
+          </ul>
+        </div>
+        <div class="panel panel-pad">
+          <h3>Writing it as a fraction</h3>
+          <p>Put what you <strong>want</strong> on top and what you are <strong>given</strong> on the bottom.</p>
+          <p class="formula-box"><span class="frac"><span>mol wanted</span><span>mol given</span></span></p>
+          <p>Given <span data-f="N2">N2</span>, want <span data-f="NH3">NH3</span>: <span class="frac"><span>2 mol <span data-f="NH3">NH3</span></span><span>1 mol <span data-f="N2">N2</span></span></span></p>
+          <p class="small muted">The equation must be balanced first. Coefficients count moles (and molecules), not grams.</p>
+        </div>
+      </div>
+
+      <article class="panel panel-pad u3-worked">
+        <p class="eyebrow">Worked example</p>
+        <h3>In <span class="equation" data-eq="2 C4H10 + 13 O2 -> 8 CO2 + 10 H2O">2 C4H10 + 13 O2 → 8 CO2 + 10 H2O</span>, how many moles of H₂O form from 3.25 mol O₂?</h3>
+        <div class="steps" data-steps>
+          <ol>
+            <li><span class="step-title">Check that the equation is balanced.</span> C 8 = 8, H 20 = 20, O 26 = 16 + 10 = 26. ✓</li>
+            <li><span class="step-title">Find the two coefficients.</span> Given: <span data-f="O2">O2</span> has 13. Wanted: <span data-f="H2O">H2O</span> has 10. So 13 mol <span data-f="O2">O2</span> = 10 mol <span data-f="H2O">H2O</span>.</li>
+            <li><span class="step-title">Write the ratio: wanted over given.</span> <span class="frac"><span>10 mol <span data-f="H2O">H2O</span></span><span>13 mol <span data-f="O2">O2</span></span></span></li>
+            <li><span class="step-title">Multiply. mol O₂ cancels.</span>
+              <div class="chain" role="group" aria-label="Conversion chain"><span class="chain-start">3.25 <span class="cancel">mol O<sub>2</sub></span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step C">C</span><span class="frac"><span>10 <span class="">mol H<sub>2</sub>O</span></span><span>13 <span class="cancel">mol O<sub>2</sub></span></span></span></span><span class="chain-op" aria-hidden="true">=</span><span class="chain-answer">2.50 mol H<sub>2</sub>O</span></div>
+            </li>
+          </ol>
+        </div>
+      </article>
+
+      <div class="panel tool" id="tool-ratio">
+        <div class="tool-head"><h3>Try it: Mole ratio builder</h3><span class="muted small">Pick an equation and two chemicals</span></div>
+        <div class="tool-row">
+          <div class="tool-field u3-grow"><label for="mr-eq">Balanced equation</label><select id="mr-eq"></select></div>
+        </div>
+        <div class="tool-row" id="mr-own-wrap" hidden>
+          <div class="tool-field u3-grow"><label for="mr-own">Your equation (we balance it if needed)</label><input id="mr-own" type="text" placeholder="Fe + O2 -> Fe2O3" autocomplete="off" spellcheck="false" autocapitalize="off"></div>
+          <button class="btn btn-primary" type="button" id="mr-own-go">Use it</button>
+        </div>
+        <p class="tool-error" id="mr-error" hidden></p>
+        <div class="tool-row">
+          <div class="tool-field"><label for="mr-given">Given</label><select id="mr-given"></select></div>
+          <button class="btn btn-ghost" type="button" id="mr-swap" aria-label="Swap given and wanted">⇄ Swap</button>
+          <div class="tool-field"><label for="mr-want">Wanted</label><select id="mr-want"></select></div>
+        </div>
+        <div class="tool-out" id="mr-out" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ============ 4. STOICHIOMETRY ============ -->
+    <section class="sg-section u3-skill" id="stoichiometry" aria-labelledby="stoich-title">
+      <h2 id="stoich-title"><span class="u3-skill-n">Skill 4</span> Stoichiometry &amp; the Mole Map</h2>
+      <p class="section-intro">Stoichiometry uses a balanced equation to find how much of one chemical (B) you can make, or need, from an amount of another chemical (A). You already know every piece: molar mass and Avogadro's number from Unit 2, and the mole ratio.</p>
+
+      <div class="panel panel-pad">
+        <p class="eyebrow">THE MOLE MAP</p>
+        <h3>Your handy guide when traveling the stoichiometry express</h3>
+        <div class="u3-map u3-map-static" role="img" aria-label="The Mole Map. Top row, chemical A (given): Particles A, connected by A (6.02 times 10 to the 23rd) to Moles A, connected by B (molar mass) to Grams A. Bottom row, chemical B (wanted): Particles B, connected by D (6.02 times 10 to the 23rd) to Moles B, connected by E (molar mass) to Grams B. Moles A and Moles B are connected by C, the mole ratio.">
+          <p class="u3-map-label u3-map-label-a" aria-hidden="true">Chemical A <span>(given)</span></p>
+          <div class="u3-map-grid" aria-hidden="true">
+            <div class="u3-node" data-node="pA"><span class="u3-node-k">Particles</span><span class="u3-node-f">A</span></div>
+            <div class="u3-link" data-link="A"><span class="u3-badge">A</span><span class="u3-link-what">6.02 × 10<sup>23</sup></span></div>
+            <div class="u3-node u3-node-mol" data-node="mA"><span class="u3-node-k">Moles</span><span class="u3-node-f">A</span></div>
+            <div class="u3-link" data-link="B"><span class="u3-badge">B</span><span class="u3-link-what">molar mass</span></div>
+            <div class="u3-node" data-node="gA"><span class="u3-node-k">Grams</span><span class="u3-node-f">A</span></div>
+            <div class="u3-vlink" data-link="C"><span class="u3-badge">C</span><span class="u3-link-what">mole ratio</span></div>
+            <div class="u3-node" data-node="pB"><span class="u3-node-k">Particles</span><span class="u3-node-f">B</span></div>
+            <div class="u3-link" data-link="D"><span class="u3-badge">D</span><span class="u3-link-what">6.02 × 10<sup>23</sup></span></div>
+            <div class="u3-node u3-node-mol" data-node="mB"><span class="u3-node-k">Moles</span><span class="u3-node-f">B</span></div>
+            <div class="u3-link" data-link="E"><span class="u3-badge">E</span><span class="u3-link-what">molar mass</span></div>
+            <div class="u3-node" data-node="gB"><span class="u3-node-k">Grams</span><span class="u3-node-f">B</span></div>
+          </div>
+          <p class="u3-map-label u3-map-label-b" aria-hidden="true">Chemical B <span>(wanted)</span></p>
+        </div>
+        <div class="grid-3 u3-map-keys">
+          <p><span class="u3-badge">A</span> <span class="u3-badge">D</span> 1 mol = <strong>6.02 × 10<sup>23</sup></strong> particles (atoms, molecules or formula units)</p>
+          <p><span class="u3-badge">B</span> <span class="u3-badge">E</span> 1 mol = <strong>molar mass</strong> in grams (from the periodic table)</p>
+          <p><span class="u3-badge">C</span> <strong>mole ratio</strong> from the coefficients of the balanced equation</p>
+        </div>
+        <p class="tip"><strong>The golden rule:</strong> you can only cross from chemical A to chemical B at <strong>moles</strong>. Grams of A never turn straight into grams of B.</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="panel panel-pad">
+          <h3>How to set up the chain</h3>
+          <ol class="u3-numbered">
+            <li>Balance the equation.</li>
+            <li>Write down what you are <strong>given</strong>: number, unit and formula (like 56.0 g <span data-f="N2">N2</span>).</li>
+            <li>Plan your path on the Mole Map.</li>
+            <li>Each conversion factor: the unit you <strong>want</strong> goes on top, the unit you want to <strong>cancel</strong> goes on the bottom.</li>
+            <li>Multiply across the top, divide by the bottom. Round to 3 significant figures at the <strong>end</strong>.</li>
+          </ol>
+        </div>
+        <div class="panel panel-pad">
+          <h3>The four kinds of problems</h3>
+          <div class="table-scroll"><table class="sg-table">
+            <thead><tr><th scope="col">Part</th><th scope="col">Trip</th><th scope="col">Letters</th></tr></thead>
+            <tbody>
+              <tr><td>1</td><td>moles A → moles B</td><td>C</td></tr>
+              <tr><td>2</td><td>grams A → moles B, or moles A → grams B</td><td>B, C · or C, E</td></tr>
+              <tr><td>3</td><td>grams A → grams B</td><td>B, C, E</td></tr>
+              <tr><td>4</td><td>mixed: particles are involved</td><td>A or D appear</td></tr>
+            </tbody>
+          </table></div>
+          <p class="small muted">Molar masses here use the 2-decimal atomic masses (H 1.01, N 14.01, O 16.00 …). Your answer may differ slightly in the last digit if your periodic table rounds differently.</p>
+        </div>
+      </div>
+
+      <article class="panel panel-pad u3-worked">
+        <p class="eyebrow">Worked example · Part 3: mass → mass</p>
+        <h3>In <span class="equation" data-eq="N2 + 3 H2 -> 2 NH3">N2 + 3H2 → 2NH3</span>, how many grams of NH₃ can 56.0 g of N₂ make?</h3>
+        <div class="steps" data-steps>
+          <ol>
+            <li><span class="step-title">Balance and label.</span> The equation is balanced. Chemical A (given) = <span data-f="N2">N2</span>, 56.0 g. Chemical B (wanted) = <span data-f="NH3">NH3</span>, in grams.</li>
+            <li><span class="step-title">Plan the trip on the Mole Map.</span> Grams A → Moles A (B) → Moles B (C) → Grams B (E). Three conversion factors.</li>
+            <li><span class="step-title">B: grams of N₂ → moles of N₂.</span> The molar mass of <span data-f="N2">N2</span> is 2 × 14.01 = 28.02 g/mol. Grams go on the bottom so they cancel.
+              <div class="chain" role="group" aria-label="Conversion chain"><span class="chain-start">56.0 <span class="cancel">g N<sub>2</sub></span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step B">B</span><span class="frac"><span>1 <span class="">mol N<sub>2</sub></span></span><span>28.02 <span class="cancel">g N<sub>2</sub></span></span></span></span></div>
+              <p class="small muted">That's about 2.00 mol N₂ so far.</p></li>
+            <li><span class="step-title">C: moles of N₂ → moles of NH₃.</span> Mole ratio from the coefficients: 2 mol <span data-f="NH3">NH3</span> for every 1 mol <span data-f="N2">N2</span>. Wanted on top.
+              <div class="chain" role="group" aria-label="Conversion chain"><span class="chain-start">56.0 <span class="cancel">g N<sub>2</sub></span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step B">B</span><span class="frac"><span>1 <span class="cancel">mol N<sub>2</sub></span></span><span>28.02 <span class="cancel">g N<sub>2</sub></span></span></span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step C">C</span><span class="frac"><span>2 <span class="">mol NH<sub>3</sub></span></span><span>1 <span class="cancel">mol N<sub>2</sub></span></span></span></span></div>
+              <p class="small muted">That's about 4.00 mol NH₃ so far.</p></li>
+            <li><span class="step-title">E: moles of NH₃ → grams of NH₃.</span> The molar mass of <span data-f="NH3">NH3</span> is 14.01 + 3 × 1.01 = 17.04 g/mol.
+              <div class="chain" role="group" aria-label="Conversion chain"><span class="chain-start">56.0 <span class="cancel">g N<sub>2</sub></span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step B">B</span><span class="frac"><span>1 <span class="cancel">mol N<sub>2</sub></span></span><span>28.02 <span class="cancel">g N<sub>2</sub></span></span></span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step C">C</span><span class="frac"><span>2 <span class="cancel">mol NH<sub>3</sub></span></span><span>1 <span class="cancel">mol N<sub>2</sub></span></span></span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step E">E</span><span class="frac"><span>17.04 <span class="">g NH<sub>3</sub></span></span><span>1 <span class="cancel">mol NH<sub>3</sub></span></span></span></span><span class="chain-op" aria-hidden="true">=</span><span class="chain-answer">68.1 g NH<sub>3</sub></span></div>
+              <p>Multiply the tops, divide by the bottoms: 56.0 × 1 × 2 × 17.04 ÷ (28.02 × 1 × 1) = <strong>68.1 g <span data-f="NH3">NH3</span></strong>.</p></li>
+          </ol>
+        </div>
+      </article>
+
+      <h3 class="u3-sub-h">More worked examples (one for each part)</h3>
+      <div class="grid-2">
+        <article class="panel panel-pad u3-worked u3-mini">
+          <p class="eyebrow">Part 1 · mole → mole</p>
+          <h3><span class="equation" data-eq="2 NaClO3 -> 2 NaCl + 3 O2">2 NaClO3 → 2 NaCl + 3 O2</span>: how many moles of O₂ come from 4.50 mol NaClO₃?</h3>
+          <div class="steps" data-steps>
+            <ol>
+              <li><span class="step-title">Path:</span> Moles A → Moles B. Only the mole ratio (C) is needed.</li>
+              <li><span class="step-title">Ratio: wanted over given.</span> 3 mol <span data-f="O2">O2</span> / 2 mol <span data-f="NaClO3">NaClO3</span>.
+                <div class="chain" role="group" aria-label="Conversion chain"><span class="chain-start">4.50 <span class="cancel">mol NaClO<sub>3</sub></span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step C">C</span><span class="frac"><span>3 <span class="">mol O<sub>2</sub></span></span><span>2 <span class="cancel">mol NaClO<sub>3</sub></span></span></span></span><span class="chain-op" aria-hidden="true">=</span><span class="chain-answer">6.75 mol O<sub>2</sub></span></div></li>
+            </ol>
+          </div>
+        </article>
+        <article class="panel panel-pad u3-worked u3-mini">
+          <p class="eyebrow">Part 2 · mass → mole</p>
+          <h3><span class="equation" data-eq="2 C4H10 + 13 O2 -> 8 CO2 + 10 H2O">2 C4H10 + 13 O2 → 8 CO2 + 10 H2O</span>: how many moles of CO₂ come from 29.1 g of butane, C₄H₁₀?</h3>
+          <div class="steps" data-steps>
+            <ol>
+              <li><span class="step-title">Path:</span> Grams A → Moles A (B) → Moles B (C).</li>
+              <li><span class="step-title">Molar mass of C₄H₁₀:</span> 4 × 12.01 + 10 × 1.01 = 58.14 g/mol.</li>
+              <li><span class="step-title">Chain:</span>
+                <div class="chain" role="group" aria-label="Conversion chain"><span class="chain-start">29.1 <span class="cancel">g C<sub>4</sub>H<sub>10</sub></span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step B">B</span><span class="frac"><span>1 <span class="cancel">mol C<sub>4</sub>H<sub>10</sub></span></span><span>58.14 <span class="cancel">g C<sub>4</sub>H<sub>10</sub></span></span></span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step C">C</span><span class="frac"><span>8 <span class="">mol CO<sub>2</sub></span></span><span>2 <span class="cancel">mol C<sub>4</sub>H<sub>10</sub></span></span></span></span><span class="chain-op" aria-hidden="true">=</span><span class="chain-answer">2.00 mol CO<sub>2</sub></span></div></li>
+            </ol>
+          </div>
+        </article>
+        <article class="panel panel-pad u3-worked u3-mini">
+          <p class="eyebrow">Part 2 · mole → mass</p>
+          <h3>Same equation: how many grams of H₂O form from 3.50 mol O₂?</h3>
+          <div class="steps" data-steps>
+            <ol>
+              <li><span class="step-title">Path:</span> Moles A → Moles B (C) → Grams B (E).</li>
+              <li><span class="step-title">Molar mass of H₂O:</span> 2 × 1.01 + 16.00 = 18.02 g/mol.</li>
+              <li><span class="step-title">Chain:</span>
+                <div class="chain" role="group" aria-label="Conversion chain"><span class="chain-start">3.50 <span class="cancel">mol O<sub>2</sub></span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step C">C</span><span class="frac"><span>10 <span class="cancel">mol H<sub>2</sub>O</span></span><span>13 <span class="cancel">mol O<sub>2</sub></span></span></span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step E">E</span><span class="frac"><span>18.02 <span class="">g H<sub>2</sub>O</span></span><span>1 <span class="cancel">mol H<sub>2</sub>O</span></span></span></span><span class="chain-op" aria-hidden="true">=</span><span class="chain-answer">48.5 g H<sub>2</sub>O</span></div></li>
+            </ol>
+          </div>
+        </article>
+        <article class="panel panel-pad u3-worked u3-mini">
+          <p class="eyebrow">Part 4 · mixed (particles)</p>
+          <h3><span class="equation" data-eq="4 Na + O2 -> 2 Na2O">4 Na + O2 → 2 Na2O</span>: how many grams of Na₂O form from 1.50 × 10²⁴ atoms of Na?</h3>
+          <div class="steps" data-steps>
+            <ol>
+              <li><span class="step-title">Path:</span> Particles A → Moles A (A) → Moles B (C) → Grams B (E). Na is an element, so its particles are atoms.</li>
+              <li><span class="step-title">Molar mass of Na₂O:</span> 2 × 22.99 + 16.00 = 61.98 g/mol.</li>
+              <li><span class="step-title">Chain:</span>
+                <div class="chain" role="group" aria-label="Conversion chain"><span class="chain-start">1.50 × 10<sup>24</sup> <span class="cancel">atoms Na</span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step A">A</span><span class="frac"><span>1 <span class="cancel">mol Na</span></span><span>6.02 × 10<sup>23</sup> <span class="cancel">atoms Na</span></span></span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step C">C</span><span class="frac"><span>2 <span class="cancel">mol Na<sub>2</sub>O</span></span><span>4 <span class="cancel">mol Na</span></span></span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step E">E</span><span class="frac"><span>61.98 <span class="">g Na<sub>2</sub>O</span></span><span>1 <span class="cancel">mol Na<sub>2</sub>O</span></span></span></span><span class="chain-op" aria-hidden="true">=</span><span class="chain-answer">77.2 g Na<sub>2</sub>O</span></div></li>
+            </ol>
+          </div>
+        </article>
+      </div>
+
+      <div class="panel tool" id="tool-map">
+        <div class="tool-head"><h3>Try it: Interactive Mole Map</h3><span class="muted small">Pick a trip and watch the path light up</span></div>
+        <div class="tool-row">
+          <div class="tool-field u3-grow"><label for="mm-eq">Balanced equation</label><select id="mm-eq"></select></div>
+        </div>
+        <div class="tool-row" id="mm-own-wrap" hidden>
+          <div class="tool-field u3-grow"><label for="mm-own">Your equation (we balance it if needed)</label><input id="mm-own" type="text" placeholder="Fe2O3 + C -> Fe + CO2" autocomplete="off" spellcheck="false" autocapitalize="off"></div>
+          <button class="btn btn-primary" type="button" id="mm-own-go">Use it</button>
+        </div>
+        <p class="tool-error" id="mm-error" hidden></p>
+        <div class="u3-trip">
+          <div class="tool-row">
+            <span class="u3-trip-tag">Given (A)</span>
+            <div class="tool-field"><label for="mm-amt">Amount</label><input id="mm-amt" type="text" inputmode="decimal" value="56.0" autocomplete="off" class="u3-num-in"></div>
+            <div class="tool-field"><label for="mm-gunit">Unit</label><select id="mm-gunit"><option value="g" selected>grams</option><option value="mol">moles</option><option value="particles">particles</option></select></div>
+            <div class="tool-field"><label for="mm-given">of</label><select id="mm-given"></select></div>
+          </div>
+          <div class="tool-row">
+            <span class="u3-trip-tag u3-trip-tag-b">Wanted (B)</span>
+            <div class="tool-field"><label for="mm-wunit">Find</label><select id="mm-wunit"><option value="g" selected>grams</option><option value="mol">moles</option><option value="particles">particles</option></select></div>
+            <div class="tool-field"><label for="mm-want">of</label><select id="mm-want"></select></div>
+          </div>
+        </div>
+        <p class="tool-error" id="mm-input-error" hidden></p>
+        <div class="tool-row u3-btns">
+          <button class="btn btn-primary" type="button" id="mm-start">Start the trip</button>
+          <button class="btn btn-ghost" type="button" id="mm-quiz" aria-pressed="false">Quiz me: off</button>
+        </div>
+        <div class="u3-map u3-map-live" id="mm-map">
+          <p class="u3-map-label u3-map-label-a">Chemical A <span>(given)</span> · <strong data-slot="fA">A</strong></p>
+          <div class="u3-map-grid">
+            <div class="u3-node" data-node="pA"><span class="u3-node-k">Particles</span><span class="u3-node-f" data-slot="fA">A</span><span class="u3-node-w" data-slot="wA"></span></div>
+            <div class="u3-link" data-link="A"><span class="u3-badge">A</span><span class="u3-dir" aria-hidden="true"></span><span class="u3-link-what">6.02 × 10<sup>23</sup></span></div>
+            <div class="u3-node u3-node-mol" data-node="mA"><span class="u3-node-k">Moles</span><span class="u3-node-f" data-slot="fA">A</span></div>
+            <div class="u3-link" data-link="B"><span class="u3-badge">B</span><span class="u3-dir" aria-hidden="true"></span><span class="u3-link-what" data-slot="lB">molar mass</span></div>
+            <div class="u3-node" data-node="gA"><span class="u3-node-k">Grams</span><span class="u3-node-f" data-slot="fA">A</span></div>
+            <div class="u3-vlink" data-link="C"><span class="u3-badge">C</span><span class="u3-dir" aria-hidden="true"></span><span class="u3-link-what" data-slot="lC">mole ratio</span></div>
+            <div class="u3-node" data-node="pB"><span class="u3-node-k">Particles</span><span class="u3-node-f" data-slot="fB">B</span><span class="u3-node-w" data-slot="wB"></span></div>
+            <div class="u3-link" data-link="D"><span class="u3-badge">D</span><span class="u3-dir" aria-hidden="true"></span><span class="u3-link-what">6.02 × 10<sup>23</sup></span></div>
+            <div class="u3-node u3-node-mol" data-node="mB"><span class="u3-node-k">Moles</span><span class="u3-node-f" data-slot="fB">B</span></div>
+            <div class="u3-link" data-link="E"><span class="u3-badge">E</span><span class="u3-dir" aria-hidden="true"></span><span class="u3-link-what" data-slot="lE">molar mass</span></div>
+            <div class="u3-node" data-node="gB"><span class="u3-node-k">Grams</span><span class="u3-node-f" data-slot="fB">B</span></div>
+          </div>
+          <p class="u3-map-label u3-map-label-b">Chemical B <span>(wanted)</span> · <strong data-slot="fB">B</strong></p>
+        </div>
+        <div class="u3-map-chain" id="mm-chain"></div>
+        <ol class="u3-trip-steps" id="mm-steps" aria-live="polite"></ol>
+        <div class="u3-quiz" id="mm-quizbox"></div>
+        <div class="step-controls">
+          <button class="btn btn-primary" type="button" id="mm-next">Next step</button>
+          <button class="btn btn-ghost" type="button" id="mm-all">Show all steps</button>
+          <button class="btn btn-ghost" type="button" id="mm-reset">Start over</button>
+        </div>
+        <p class="msg" id="mm-msg" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- ============ 5. LIMITING REACTANT ============ -->
+    <section class="sg-section u3-skill" id="limiting" aria-labelledby="limiting-title">
+      <h2 id="limiting-title"><span class="u3-skill-n">Skill 5</span> Limiting reactant</h2>
+      <p class="section-intro">In real life you rarely have the perfect amounts of each reactant. One runs out first, and the reaction stops.</p>
+
+      <div class="grid-2">
+        <div class="panel panel-pad">
+          <h3>Two words to know</h3>
+          <dl class="u3-defs">
+            <dt><span class="u3-tag">Limiting reactant</span></dt>
+            <dd>The reactant that is <strong>used up first</strong>. It decides (limits) the most product you can make.</dd>
+            <dt><span class="u3-tag u3-tag-x">Excess reactant</span></dt>
+            <dd>The reactant that is <strong>left over</strong> when the reaction stops.</dd>
+          </dl>
+          <p class="small">Think of sandwiches: each one needs 2 slices of bread and 1 slice of cheese. With 10 slices of bread and 3 slices of cheese you can make only 3 sandwiches. Cheese is limiting; 4 slices of bread are left over (excess).</p>
+        </div>
+        <div class="panel panel-pad">
+          <h3>Mr. D's method: two mass → mass problems</h3>
+          <ol class="u3-numbered">
+            <li>Work a mass → mass problem from <strong>reactant 1</strong> to the product.</li>
+            <li>Work a mass → mass problem from <strong>reactant 2</strong> to the <strong>same</strong> product.</li>
+            <li>The reactant that makes the <strong>SMALLER</strong> amount of product is the <strong>limiting reactant</strong>. That smaller amount is the <strong>theoretical yield</strong>. The other reactant is in excess.</li>
+            <li>Excess left over = grams you started with − grams used (one more mass → mass problem: limiting → excess).</li>
+          </ol>
+        </div>
+      </div>
+      <p class="tip warn"><strong>Watch out:</strong> the reactant with fewer <em>grams</em> is not always the limiting one. You must do the math, because the coefficients and molar masses matter.</p>
+
+      <article class="panel panel-pad u3-worked">
+        <p class="eyebrow">Worked example · grams</p>
+        <h3><span class="equation" data-eq="3 Zn + 2 AlCl3 -> 3 ZnCl2 + 2 Al">3 Zn + 2 AlCl3 → 3 ZnCl2 + 2 Al</span>: 10.0 g Zn reacts with 50.0 g AlCl₃. How many grams of Al can form? Which reactant is in excess, and how much is left over?</h3>
+        <div class="steps" data-steps>
+          <ol>
+            <li><span class="step-title">Check the equation.</span> Zn 3 = 3, Al 2 = 2, Cl 6 = 6. ✓ Product we want: Al. Molar masses: Zn 65.38, <span data-f="AlCl3">AlCl3</span> 26.98 + 3 × 35.45 = 133.33, Al 26.98 g/mol.</li>
+            <li><span class="step-title">Problem 1: start with Zn.</span>
+              <div class="chain" role="group" aria-label="Conversion chain"><span class="chain-start">10.0 <span class="cancel">g Zn</span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step B">B</span><span class="frac"><span>1 <span class="cancel">mol Zn</span></span><span>65.38 <span class="cancel">g Zn</span></span></span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step C">C</span><span class="frac"><span>2 <span class="cancel">mol Al</span></span><span>3 <span class="cancel">mol Zn</span></span></span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step E">E</span><span class="frac"><span>26.98 <span class="">g Al</span></span><span>1 <span class="cancel">mol Al</span></span></span></span><span class="chain-op" aria-hidden="true">=</span><span class="chain-answer">2.75 g Al</span></div></li>
+            <li><span class="step-title">Problem 2: start with AlCl₃.</span>
+              <div class="chain" role="group" aria-label="Conversion chain"><span class="chain-start">50.0 <span class="cancel">g AlCl<sub>3</sub></span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step B">B</span><span class="frac"><span>1 <span class="cancel">mol AlCl<sub>3</sub></span></span><span>133.33 <span class="cancel">g AlCl<sub>3</sub></span></span></span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step C">C</span><span class="frac"><span>2 <span class="cancel">mol Al</span></span><span>2 <span class="cancel">mol AlCl<sub>3</sub></span></span></span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step E">E</span><span class="frac"><span>26.98 <span class="">g Al</span></span><span>1 <span class="cancel">mol Al</span></span></span></span><span class="chain-op" aria-hidden="true">=</span><span class="chain-answer">10.1 g Al</span></div></li>
+            <li><span class="step-title">Compare. The smaller amount wins.</span> 2.75 g Al &lt; 10.1 g Al. So <strong>Zn is the limiting reactant</strong>, and the theoretical yield is <strong>2.75 g Al</strong>. <span data-f="AlCl3">AlCl3</span> is in excess. Ignore the 10.1 g: you run out of Zn before you could make that much.</li>
+            <li><span class="step-title">How much AlCl₃ is left over?</span> Find how much <span data-f="AlCl3">AlCl3</span> the 10.0 g of Zn uses up (limiting → excess):
+              <div class="chain" role="group" aria-label="Conversion chain"><span class="chain-start">10.0 <span class="cancel">g Zn</span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step B">B</span><span class="frac"><span>1 <span class="cancel">mol Zn</span></span><span>65.38 <span class="cancel">g Zn</span></span></span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step C">C</span><span class="frac"><span>2 <span class="cancel">mol AlCl<sub>3</sub></span></span><span>3 <span class="cancel">mol Zn</span></span></span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step E">E</span><span class="frac"><span>133.33 <span class="">g AlCl<sub>3</sub></span></span><span>1 <span class="cancel">mol AlCl<sub>3</sub></span></span></span></span><span class="chain-op" aria-hidden="true">=</span><span class="chain-answer">13.6 g AlCl<sub>3</sub></span></div>
+              <p class="formula-box">50.0 g − 13.6 g = 36.4 g <span data-f="AlCl3">AlCl3</span> left over</p></li>
+          </ol>
+        </div>
+      </article>
+
+      <article class="panel panel-pad u3-worked">
+        <p class="eyebrow">Worked example · particle picture</p>
+        <h3><span class="equation" data-eq="N2 + 3 H2 -> 2 NH3">N2 + 3H2 → 2NH3</span>: a box holds 3 N₂ and 6 H₂ molecules. What is left after the reaction runs to completion?</h3>
+        <div class="u3-pic-pair">
+          <figure><figcaption>Before</figcaption><div class="u3-pic" data-mols="N2:3,H2:6" data-label="Before: 3 N2 molecules and 6 H2 molecules"><p class="small">3 N₂ and 6 H₂ molecules</p></div></figure>
+          <span class="u3-pic-arrow" aria-hidden="true">→</span>
+          <figure><figcaption>After</figcaption><div class="u3-pic" data-mols="NH3:4,N2:1:left" data-label="After: 4 NH3 molecules and 1 leftover N2 molecule"><p class="small">4 NH₃ molecules and 1 N₂ molecule left over</p></div></figure>
+        </div>
+        <ul class="u3-legend" aria-label="Key"><li><span class="u3-dot" data-el="N"></span>N = nitrogen</li><li><span class="u3-dot" data-el="H"></span>H = hydrogen</li></ul>
+        <div class="steps" data-steps>
+          <ol>
+            <li><span class="step-title">Count the molecules.</span> 3 <span data-f="N2">N2</span> and 6 <span data-f="H2">H2</span>.</li>
+            <li><span class="step-title">Use the coefficients.</span> Each <span data-f="N2">N2</span> needs 3 <span data-f="H2">H2</span>. The 3 <span data-f="N2">N2</span> would need 9 <span data-f="H2">H2</span>, but there are only 6.</li>
+            <li><span class="step-title">Run it to completion.</span> 6 <span data-f="H2">H2</span> react with 2 <span data-f="N2">N2</span> and make 4 <span data-f="NH3">NH3</span>. Then the <span data-f="H2">H2</span> is gone.</li>
+            <li><span class="step-title">Name them.</span> <span data-f="H2">H2</span> is the <strong>limiting reactant</strong> (used up). <span data-f="N2">N2</span> is the <strong>excess reactant</strong>: 1 molecule is left over. Check the atoms: 6 N and 12 H before, 6 N and 12 H after. ✓</li>
+          </ol>
+        </div>
+      </article>
+
+      <div class="panel tool" id="tool-lr-box">
+        <div class="tool-head"><h3>Try it: Limiting reactant lab, part 1 — particle box</h3><span class="muted small">Set the molecules, then react</span></div>
+        <div class="chip-row u3-rxn-chips" id="lb-rxns" role="group" aria-label="Choose a reaction"></div>
+        <p class="u3-eq-show" id="lb-eq"></p>
+        <div class="tool-row" id="lb-steppers"></div>
+        <div class="tool-row u3-btns">
+          <button class="btn btn-primary" type="button" id="lb-go">React!</button>
+          <button class="btn btn-ghost" type="button" id="lb-reset">Reset</button>
+        </div>
+        <div class="u3-pic-pair u3-lb-boxes">
+          <figure><figcaption>Before</figcaption><div id="lb-before"></div></figure>
+          <span class="u3-pic-arrow" aria-hidden="true">→</span>
+          <figure><figcaption>After</figcaption><div id="lb-after"></div></figure>
+        </div>
+        <div id="lb-legend"></div>
+        <p class="small muted">Faded molecules in the Before box are the ones that reacted. Ringed molecules in the After box are left over (excess).</p>
+        <div class="tool-out" id="lb-out" aria-live="polite"></div>
+      </div>
+
+      <div class="panel tool" id="tool-lr-grams">
+        <div class="tool-head"><h3>Try it: Limiting reactant lab, part 2 — grams</h3><span class="muted small">Mr. D's two mass → mass problems, side by side</span></div>
+        <div class="tool-row">
+          <div class="tool-field u3-grow"><label for="lg-eq">Balanced equation (two reactants)</label><select id="lg-eq"></select></div>
+        </div>
+        <div class="tool-row" id="lg-own-wrap" hidden>
+          <div class="tool-field u3-grow"><label for="lg-own">Your equation (two reactants; we balance it if needed)</label><input id="lg-own" type="text" placeholder="Fe + S -> FeS" autocomplete="off" spellcheck="false" autocapitalize="off"></div>
+          <button class="btn btn-primary" type="button" id="lg-own-go">Use it</button>
+        </div>
+        <p class="tool-error" id="lg-error" hidden></p>
+        <div class="tool-row">
+          <div class="tool-field"><label for="lg-g1" id="lg-l1">Grams of reactant 1</label><input id="lg-g1" type="text" inputmode="decimal" value="25.0" autocomplete="off" class="u3-num-in"></div>
+          <div class="tool-field"><label for="lg-g2" id="lg-l2">Grams of reactant 2</label><input id="lg-g2" type="text" inputmode="decimal" value="5.00" autocomplete="off" class="u3-num-in"></div>
+          <div class="tool-field"><label for="lg-prod">Product</label><select id="lg-prod"></select></div>
+          <button class="btn btn-primary" type="button" id="lg-go">Find the limiting reactant</button>
+        </div>
+        <div class="tool-out" id="lg-out" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ============ 6. PERCENT YIELD ============ -->
+    <section class="sg-section u3-skill" id="yield" aria-labelledby="yield-title">
+      <h2 id="yield-title"><span class="u3-skill-n">Skill 6</span> Percent yield</h2>
+      <p class="section-intro">Stoichiometry tells you the most product you could make. In the lab you almost always get less.</p>
+
+      <div class="grid-2">
+        <div class="panel panel-pad">
+          <h3>Three yields</h3>
+          <dl class="u3-defs">
+            <dt>Theoretical yield</dt>
+            <dd>The <strong>maximum</strong> amount of product, <strong>calculated</strong> with stoichiometry (on paper). With two reactants, it comes from the limiting reactant.</dd>
+            <dt>Actual yield</dt>
+            <dd>The amount you <strong>really get</strong> in the lab (measured). The problem gives it to you.</dd>
+            <dt>Percent yield</dt>
+            <dd>How close the actual yield came to the theoretical yield.</dd>
+          </dl>
+        </div>
+        <div class="panel panel-pad">
+          <h3>The equation</h3>
+          <p class="formula-box">% yield = <span class="frac"><span>actual yield</span><span>theoretical yield</span></span> × 100</p>
+          <p>Backwards, to find the actual yield:</p>
+          <p class="formula-box">actual = <span class="frac"><span>% yield</span><span>100</span></span> × theoretical</p>
+          <p class="small muted">Actual is usually less than theoretical: some product spills, sticks to the glassware, or the reaction doesn't finish. A percent yield <strong>over 100%</strong> means an error (for example, the product was still wet).</p>
+        </div>
+      </div>
+
+      <article class="panel panel-pad u3-worked">
+        <p class="eyebrow">Worked example</p>
+        <h3><span class="equation" data-eq="C3H8 + 5 O2 -> 3 CO2 + 4 H2O">C3H8 + 5O2 → 3CO2 + 4H2O</span>: 5.00 g of propane burns and 6.13 g of water is collected. What is the percent yield?</h3>
+        <div class="steps" data-steps>
+          <ol>
+            <li><span class="step-title">Sort the numbers.</span> 5.00 g <span data-f="C3H8">C3H8</span> is the amount given (use it for the theoretical yield). 6.13 g <span data-f="H2O">H2O</span> is the actual yield.</li>
+            <li><span class="step-title">Find the theoretical yield (mass → mass).</span> <span data-f="C3H8">C3H8</span> = 3 × 12.01 + 8 × 1.01 = 44.11 g/mol.
+              <div class="chain" role="group" aria-label="Conversion chain"><span class="chain-start">5.00 <span class="cancel">g C<sub>3</sub>H<sub>8</sub></span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step B">B</span><span class="frac"><span>1 <span class="cancel">mol C<sub>3</sub>H<sub>8</sub></span></span><span>44.11 <span class="cancel">g C<sub>3</sub>H<sub>8</sub></span></span></span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step C">C</span><span class="frac"><span>4 <span class="cancel">mol H<sub>2</sub>O</span></span><span>1 <span class="cancel">mol C<sub>3</sub>H<sub>8</sub></span></span></span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step E">E</span><span class="frac"><span>18.02 <span class="">g H<sub>2</sub>O</span></span><span>1 <span class="cancel">mol H<sub>2</sub>O</span></span></span></span><span class="chain-op" aria-hidden="true">=</span><span class="chain-answer">8.17 g H<sub>2</sub>O</span></div></li>
+            <li><span class="step-title">Plug into the equation.</span>
+              <p class="formula-box">% yield = <span class="frac"><span>6.13 g</span><span>8.17 g</span></span> × 100 = 75.0%</p></li>
+            <li><span class="step-title">Does it make sense?</span> Yes: it's less than 100%.</li>
+          </ol>
+        </div>
+      </article>
+
+      <article class="panel panel-pad u3-worked">
+        <p class="eyebrow">Worked example · backwards</p>
+        <h3>A reaction has a theoretical yield of 40.0 g and a percent yield of 83.0%. What is the actual yield?</h3>
+        <div class="steps" data-steps>
+          <ol>
+            <li><span class="step-title">Write the backwards equation.</span> actual = (% yield ÷ 100) × theoretical.</li>
+            <li><span class="step-title">Plug in.</span> actual = (83.0 ÷ 100) × 40.0 g = 0.830 × 40.0 g = <strong>33.2 g</strong>.</li>
+          </ol>
+        </div>
+      </article>
+
+      <div class="panel tool" id="tool-yield">
+        <div class="tool-head"><h3>Try it: Percent yield checker</h3><span class="muted small">Choose what you know</span></div>
+        <div class="chip-row u3-modes" id="py-modes" role="group" aria-label="What do you know?">
+          <button type="button" class="chip u3-chip" data-mode="both" aria-pressed="true">Actual + theoretical</button>
+          <button type="button" class="chip u3-chip" data-mode="stoich" aria-pressed="false">Find theoretical first</button>
+          <button type="button" class="chip u3-chip" data-mode="back" aria-pressed="false">Find the actual yield</button>
+        </div>
+        <div id="py-both">
+          <div class="tool-row">
+            <div class="tool-field"><label for="py-act">Actual yield (g)</label><input id="py-act" type="text" inputmode="decimal" value="6.13" autocomplete="off" class="u3-num-in"></div>
+            <div class="tool-field"><label for="py-theo">Theoretical yield (g)</label><input id="py-theo" type="text" inputmode="decimal" value="8.17" autocomplete="off" class="u3-num-in"></div>
+            <button class="btn btn-primary" type="button" id="py-both-go">Find % yield</button>
+          </div>
+        </div>
+        <div id="py-stoich" hidden>
+          <div class="tool-row">
+            <div class="tool-field u3-grow"><label for="py-eq">Balanced equation</label><select id="py-eq"></select></div>
+          </div>
+          <div class="tool-row" id="py-own-wrap" hidden>
+            <div class="tool-field u3-grow"><label for="py-own">Your equation (we balance it if needed)</label><input id="py-own" type="text" placeholder="Mg + O2 -> MgO" autocomplete="off" spellcheck="false" autocapitalize="off"></div>
+            <button class="btn btn-primary" type="button" id="py-own-go">Use it</button>
+          </div>
+          <p class="tool-error" id="py-error" hidden></p>
+          <div class="tool-row">
+            <div class="tool-field"><label for="py-gg">Grams of reactant</label><input id="py-gg" type="text" inputmode="decimal" value="10.0" autocomplete="off" class="u3-num-in"></div>
+            <div class="tool-field"><label for="py-given">Reactant</label><select id="py-given"></select></div>
+            <div class="tool-field"><label for="py-prod">Product</label><select id="py-prod"></select></div>
+            <div class="tool-field"><label for="py-act2">Actual yield (g)</label><input id="py-act2" type="text" inputmode="decimal" value="10.0" autocomplete="off" class="u3-num-in"></div>
+            <button class="btn btn-primary" type="button" id="py-stoich-go">Find % yield</button>
+          </div>
+        </div>
+        <div id="py-back" hidden>
+          <div class="tool-row">
+            <div class="tool-field"><label for="py-theo3">Theoretical yield (g)</label><input id="py-theo3" type="text" inputmode="decimal" value="40.0" autocomplete="off" class="u3-num-in"></div>
+            <div class="tool-field"><label for="py-pct">Percent yield (%)</label><input id="py-pct" type="text" inputmode="decimal" value="83.0" autocomplete="off" class="u3-num-in"></div>
+            <button class="btn btn-primary" type="button" id="py-back-go">Find actual yield</button>
+          </div>
+        </div>
+        <div class="tool-out" id="py-out" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ============ PRACTICE ============ -->
+    <section class="sg-section" id="practice" aria-labelledby="practice-title">
+      <h2 id="practice-title">Practice</h2>
+      <p class="section-intro">Exam-style problems. Show your work on paper with units, then check. Answers within 2% count, so small rounding differences are fine.</p>
+      <div class="problem-list">
+
+        <article class="panel panel-pad problem">
+          <h3>Balance and identify</h3>
+          <p>Balance the equation. Then name the type of reaction.</p>
+          <div class="u3-blanks" data-eq="Al + Br2 -> AlBr3"></div>
+          <form class="check" data-choice="synthesis" data-hint="Two reactants join into one product.">
+            <label>Type of reaction</label>
+            <select><option value="">Choose…</option><option value="synthesis">Synthesis</option><option value="decomposition">Decomposition</option><option value="single">Single replacement</option><option value="double">Double replacement</option><option value="combustion">Combustion</option></select>
+          </form>
+          <details class="reveal"><summary>See the worked answer</summary><div class="reveal-body">
+            <p>Al is balanced at first (1 = 1). Br: 2 on the left, 3 on the right. The lowest common multiple is 6: 3 <span data-f="Br2">Br2</span> and 2 <span data-f="AlBr3">AlBr3</span>. Now Al: 1 vs 2, so 2 Al.</p>
+            <p class="u3-eq-line" data-eq="2 Al + 3 Br2 -> 2 AlBr3">2Al + 3Br2 → 2AlBr3</p>
+            <p>Two substances join into one: <strong>synthesis</strong>.</p>
+          </div></details>
+        </article>
+
+        <article class="panel panel-pad problem">
+          <h3>Balance and identify</h3>
+          <p>Balance the equation. Then name the type of reaction.</p>
+          <div class="u3-blanks" data-eq="Pb(NO3)2 + KI -> PbI2 + KNO3"></div>
+          <form class="check" data-choice="double" data-hint="Two ionic compounds swap partners.">
+            <label>Type of reaction</label>
+            <select><option value="">Choose…</option><option value="synthesis">Synthesis</option><option value="decomposition">Decomposition</option><option value="single">Single replacement</option><option value="double">Double replacement</option><option value="combustion">Combustion</option></select>
+          </form>
+          <details class="reveal"><summary>See the worked answer</summary><div class="reveal-body">
+            <p>Pb: 1 = 1. Treat <span data-f="NO3">NO3</span> as one unit: 2 on the left, 1 on the right, so 2 <span data-f="KNO3">KNO3</span>. Now K: 1 vs 2, so 2 KI. I: 2 = 2. ✓</p>
+            <p class="u3-eq-line" data-eq="Pb(NO3)2 + 2 KI -> PbI2 + 2 KNO3">Pb(NO3)2 + 2KI → PbI2 + 2KNO3</p>
+            <p>The two compounds swap partners: <strong>double replacement</strong>.</p>
+          </div></details>
+        </article>
+
+        <article class="panel panel-pad problem">
+          <h3>Balance and identify</h3>
+          <p>Balance the equation. Then name the type of reaction.</p>
+          <div class="u3-blanks" data-eq="C2H6 + O2 -> CO2 + H2O"></div>
+          <form class="check" data-choice="combustion" data-hint="A hydrocarbon reacts with O₂ and makes CO₂ and H₂O.">
+            <label>Type of reaction</label>
+            <select><option value="">Choose…</option><option value="synthesis">Synthesis</option><option value="decomposition">Decomposition</option><option value="single">Single replacement</option><option value="double">Double replacement</option><option value="combustion">Combustion</option></select>
+          </form>
+          <details class="reveal"><summary>See the worked answer</summary><div class="reveal-body">
+            <p>C first: 2 <span data-f="CO2">CO2</span>. H next to last: 6 H, so 3 <span data-f="H2O">H2O</span>. O last: 2 × 2 + 3 = 7 O on the right, which needs 3.5 <span data-f="O2">O2</span>. No fractions allowed, so double everything:</p>
+            <p class="u3-eq-line" data-eq="2 C2H6 + 7 O2 -> 4 CO2 + 6 H2O">2C2H6 + 7O2 → 4CO2 + 6H2O</p>
+            <p>Check: C 4 = 4, H 12 = 12, O 14 = 14. ✓ A hydrocarbon burning in oxygen: <strong>combustion</strong>.</p>
+          </div></details>
+        </article>
+
+        <article class="panel panel-pad problem mcq" data-correct="2">
+          <h3>Mole ratio</h3>
+          <p>In <span class="equation" data-eq="2 C2H6 + 7 O2 -> 4 CO2 + 6 H2O">2C2H6 + 7O2 → 4CO2 + 6H2O</span>, which mole ratio changes moles of O₂ into moles of CO₂?</p>
+          <ul class="mcq-opts">
+            <li><button class="mcq-opt" data-why="This one is upside down. The given (O₂) goes on the bottom so it cancels.">7 mol O₂ / 4 mol CO₂</button></li>
+            <li><button class="mcq-opt" data-why="Wanted (CO₂) on top, given (O₂) on the bottom, using the coefficients 4 and 7.">4 mol CO₂ / 7 mol O₂</button></li>
+            <li><button class="mcq-opt" data-why="This ratio starts from C₂H₆, not O₂.">4 mol CO₂ / 2 mol C₂H₆</button></li>
+            <li><button class="mcq-opt" data-why="Mole ratios use coefficients (moles), not molar masses (grams).">44.01 g CO₂ / 32.00 g O₂</button></li>
+          </ul>
+        </article>
+
+        <article class="panel panel-pad problem mcq" data-correct="1">
+          <h3>Mole ratio</h3>
+          <p>For <span class="equation" data-eq="4 Fe + 3 O2 -> 2 Fe2O3">4Fe + 3O2 → 2Fe2O3</span>, which statement is true?</p>
+          <ul class="mcq-opts">
+            <li><button class="mcq-opt" data-why="The coefficients of Fe (4) and Fe₂O₃ (2) give this mole ratio.">4 mol Fe = 2 mol Fe₂O₃</button></li>
+            <li><button class="mcq-opt" data-why="Coefficients are moles, not grams.">4 g Fe = 2 g Fe₂O₃</button></li>
+            <li><button class="mcq-opt" data-why="The coefficient of Fe₂O₃ is 2, not 4.">3 mol O₂ = 4 mol Fe₂O₃</button></li>
+            <li><button class="mcq-opt" data-why="Read the coefficients: 4 Fe make 2 Fe₂O₃, so it is not 1 to 1.">1 mol Fe = 1 mol Fe₂O₃</button></li>
+          </ul>
+        </article>
+
+        <article class="panel panel-pad problem">
+          <h3>Mole → mole</h3>
+          <p><span class="equation" data-eq="2 KClO3 -> 2 KCl + 3 O2">2KClO3 → 2KCl + 3O2</span>. How many moles of O₂ are made when 5.20 mol of KClO₃ decompose?</p>
+          <form class="check" data-answer="7.80" data-hint="Use the mole ratio 3 mol O₂ / 2 mol KClO₃." data-show="7.80 mol O2">
+            <label>Moles of O₂</label>
+            <input type="text" inputmode="decimal"> <span class="unit-label">mol</span>
+          </form>
+          <details class="reveal"><summary>See the worked answer</summary><div class="reveal-body">
+            <div class="chain" role="group" aria-label="Conversion chain"><span class="chain-start">5.20 <span class="cancel">mol KClO<sub>3</sub></span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step C">C</span><span class="frac"><span>3 <span class="">mol O<sub>2</sub></span></span><span>2 <span class="cancel">mol KClO<sub>3</sub></span></span></span></span><span class="chain-op" aria-hidden="true">=</span><span class="chain-answer">7.80 mol O<sub>2</sub></span></div>
+          </div></details>
+        </article>
+
+        <article class="panel panel-pad problem">
+          <h3>Mass → mass</h3>
+          <p><span class="equation" data-eq="2 KClO3 -> 2 KCl + 3 O2">2KClO3 → 2KCl + 3O2</span>. If 75.0 g of potassium chlorate, KClO₃, decompose, how many grams of oxygen gas should theoretically be produced?</p>
+          <form class="check" data-answer="29.4" data-hint="Grams KClO₃ → moles KClO₃ (÷ 122.55) → moles O₂ (× 3/2) → grams O₂ (× 32.00)." data-show="29.4 g O2">
+            <label>Grams of O₂</label>
+            <input type="text" inputmode="decimal"> <span class="unit-label">g</span>
+          </form>
+          <details class="reveal"><summary>See the worked answer</summary><div class="reveal-body">
+            <p>Molar masses: <span data-f="KClO3">KClO3</span> = 39.10 + 35.45 + 3 × 16.00 = 122.55 g/mol; <span data-f="O2">O2</span> = 32.00 g/mol.</p>
+            <div class="chain" role="group" aria-label="Conversion chain"><span class="chain-start">75.0 <span class="cancel">g KClO<sub>3</sub></span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step B">B</span><span class="frac"><span>1 <span class="cancel">mol KClO<sub>3</sub></span></span><span>122.55 <span class="cancel">g KClO<sub>3</sub></span></span></span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step C">C</span><span class="frac"><span>3 <span class="cancel">mol O<sub>2</sub></span></span><span>2 <span class="cancel">mol KClO<sub>3</sub></span></span></span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step E">E</span><span class="frac"><span>32.00 <span class="">g O<sub>2</sub></span></span><span>1 <span class="cancel">mol O<sub>2</sub></span></span></span></span><span class="chain-op" aria-hidden="true">=</span><span class="chain-answer">29.4 g O<sub>2</sub></span></div>
+          </div></details>
+        </article>
+
+        <article class="panel panel-pad problem">
+          <h3>Balance, then mass → mass</h3>
+          <p>Balance the equation first:</p>
+          <div class="u3-blanks" data-eq="Al(NO3)3 + NaOH -> Al(OH)3 + NaNO3"></div>
+          <p>If 50.0 g of sodium hydroxide react, how many grams of aluminum hydroxide should theoretically be produced?</p>
+          <form class="check" data-answer="32.5" data-hint="The balanced ratio is 1 mol Al(OH)₃ for every 3 mol NaOH. NaOH = 40.00 g/mol, Al(OH)₃ = 78.01 g/mol." data-show="32.5 g Al(OH)3">
+            <label>Grams of Al(OH)₃</label>
+            <input type="text" inputmode="decimal"> <span class="unit-label">g</span>
+          </form>
+          <details class="reveal"><summary>See the worked answer</summary><div class="reveal-body">
+            <p class="u3-eq-line" data-eq="Al(NO3)3 + 3 NaOH -> Al(OH)3 + 3 NaNO3">Al(NO3)3 + 3NaOH → Al(OH)3 + 3NaNO3</p>
+            <p>Molar masses: <span data-f="NaOH">NaOH</span> = 22.99 + 16.00 + 1.01 = 40.00 g/mol; <span data-f="Al(OH)3">Al(OH)3</span> = 26.98 + 3 × (16.00 + 1.01) = 78.01 g/mol.</p>
+            <div class="chain" role="group" aria-label="Conversion chain"><span class="chain-start">50.0 <span class="cancel">g NaOH</span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step B">B</span><span class="frac"><span>1 <span class="cancel">mol NaOH</span></span><span>40.00 <span class="cancel">g NaOH</span></span></span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step C">C</span><span class="frac"><span>1 <span class="cancel">mol Al(OH)<sub>3</sub></span></span><span>3 <span class="cancel">mol NaOH</span></span></span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step E">E</span><span class="frac"><span>78.01 <span class="">g Al(OH)<sub>3</sub></span></span><span>1 <span class="cancel">mol Al(OH)<sub>3</sub></span></span></span></span><span class="chain-op" aria-hidden="true">=</span><span class="chain-answer">32.5 g Al(OH)<sub>3</sub></span></div>
+          </div></details>
+        </article>
+
+        <article class="panel panel-pad problem">
+          <h3>Mass → mass</h3>
+          <p><span class="equation" data-eq="4 NH3 + 5 O2 -> 4 NO + 6 H2O">4NH3 + 5O2 → 4NO + 6H2O</span>. If 50.0 g of ammonia, NH₃, react, how many grams of water form?</p>
+          <form class="check" data-answer="79.3" data-hint="The mole ratio is 6 mol H₂O / 4 mol NH₃." data-show="79.3 g H2O">
+            <label>Grams of H₂O</label>
+            <input type="text" inputmode="decimal"> <span class="unit-label">g</span>
+          </form>
+          <details class="reveal"><summary>See the worked answer</summary><div class="reveal-body">
+            <div class="chain" role="group" aria-label="Conversion chain"><span class="chain-start">50.0 <span class="cancel">g NH<sub>3</sub></span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step B">B</span><span class="frac"><span>1 <span class="cancel">mol NH<sub>3</sub></span></span><span>17.04 <span class="cancel">g NH<sub>3</sub></span></span></span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step C">C</span><span class="frac"><span>6 <span class="cancel">mol H<sub>2</sub>O</span></span><span>4 <span class="cancel">mol NH<sub>3</sub></span></span></span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step E">E</span><span class="frac"><span>18.02 <span class="">g H<sub>2</sub>O</span></span><span>1 <span class="cancel">mol H<sub>2</sub>O</span></span></span></span><span class="chain-op" aria-hidden="true">=</span><span class="chain-answer">79.3 g H<sub>2</sub>O</span></div>
+          </div></details>
+        </article>
+
+        <article class="panel panel-pad problem">
+          <h3>Mixed: grams → particles</h3>
+          <p><span class="equation" data-eq="2 H2 + O2 -> 2 H2O">2H2 + O2 → 2H2O</span>. How many molecules of water can 25.0 g of O₂ make?</p>
+          <form class="check" data-answer="9.41e23" data-hint="Grams O₂ → moles O₂ (B) → moles H₂O (C) → molecules H₂O (D). Type it like 9.41 x 10^23." data-show="9.41 x 10^23 molecules H2O">
+            <label>Molecules of H₂O</label>
+            <input type="text" inputmode="decimal"> <span class="unit-label">molecules</span>
+          </form>
+          <details class="reveal"><summary>See the worked answer</summary><div class="reveal-body">
+            <div class="chain" role="group" aria-label="Conversion chain"><span class="chain-start">25.0 <span class="cancel">g O<sub>2</sub></span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step B">B</span><span class="frac"><span>1 <span class="cancel">mol O<sub>2</sub></span></span><span>32.00 <span class="cancel">g O<sub>2</sub></span></span></span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step C">C</span><span class="frac"><span>2 <span class="cancel">mol H<sub>2</sub>O</span></span><span>1 <span class="cancel">mol O<sub>2</sub></span></span></span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step D">D</span><span class="frac"><span>6.02 × 10<sup>23</sup> <span class="">molecules H<sub>2</sub>O</span></span><span>1 <span class="cancel">mol H<sub>2</sub>O</span></span></span></span><span class="chain-op" aria-hidden="true">=</span><span class="chain-answer">9.41 × 10<sup>23</sup> molecules H<sub>2</sub>O</span></div>
+          </div></details>
+        </article>
+
+        <article class="panel panel-pad problem">
+          <h3>Limiting reactant (grams)</h3>
+          <p><span class="equation" data-eq="2 Al + 3 Cl2 -> 2 AlCl3">2Al + 3Cl2 → 2AlCl3</span>. 20.0 g of aluminum reacts with 50.0 g of chlorine gas.</p>
+          <form class="check" data-choice="Cl2" data-hint="Work two mass → mass problems to AlCl₃. The smaller answer tells you the limiting reactant.">
+            <label>a) Which is the limiting reactant?</label>
+            <select><option value="">Choose…</option><option value="Al">Al</option><option value="Cl2">Cl₂</option></select>
+          </form>
+          <form class="check" data-answer="62.7" data-hint="The theoretical yield is the SMALLER of your two answers." data-show="62.7 g AlCl3">
+            <label>b) Theoretical yield of AlCl₃</label>
+            <input type="text" inputmode="decimal"> <span class="unit-label">g</span>
+          </form>
+          <form class="check" data-answer="7.32" data-hint="Find the grams of Al used by 50.0 g Cl₂ (mass → mass), then subtract from 20.0 g." data-show="7.32 g Al (7.3 g if you rounded first)">
+            <label>c) Grams of the excess reactant left over</label>
+            <input type="text" inputmode="decimal"> <span class="unit-label">g</span>
+          </form>
+          <details class="reveal"><summary>See the worked answer</summary><div class="reveal-body">
+            <p><strong>Problem 1 (Al):</strong></p>
+            <div class="chain" role="group" aria-label="Conversion chain"><span class="chain-start">20.0 <span class="cancel">g Al</span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step B">B</span><span class="frac"><span>1 <span class="cancel">mol Al</span></span><span>26.98 <span class="cancel">g Al</span></span></span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step C">C</span><span class="frac"><span>2 <span class="cancel">mol AlCl<sub>3</sub></span></span><span>2 <span class="cancel">mol Al</span></span></span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step E">E</span><span class="frac"><span>133.33 <span class="">g AlCl<sub>3</sub></span></span><span>1 <span class="cancel">mol AlCl<sub>3</sub></span></span></span></span><span class="chain-op" aria-hidden="true">=</span><span class="chain-answer">98.8 g AlCl<sub>3</sub></span></div>
+            <p><strong>Problem 2 (Cl₂):</strong></p>
+            <div class="chain" role="group" aria-label="Conversion chain"><span class="chain-start">50.0 <span class="cancel">g Cl<sub>2</sub></span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step B">B</span><span class="frac"><span>1 <span class="cancel">mol Cl<sub>2</sub></span></span><span>70.90 <span class="cancel">g Cl<sub>2</sub></span></span></span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step C">C</span><span class="frac"><span>2 <span class="cancel">mol AlCl<sub>3</sub></span></span><span>3 <span class="cancel">mol Cl<sub>2</sub></span></span></span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step E">E</span><span class="frac"><span>133.33 <span class="">g AlCl<sub>3</sub></span></span><span>1 <span class="cancel">mol AlCl<sub>3</sub></span></span></span></span><span class="chain-op" aria-hidden="true">=</span><span class="chain-answer">62.7 g AlCl<sub>3</sub></span></div>
+            <p>62.7 g &lt; 98.8 g, so <strong><span data-f="Cl2">Cl2</span> is limiting</strong> and the theoretical yield is <strong>62.7 g <span data-f="AlCl3">AlCl3</span></strong>. Al is in excess.</p>
+            <p><strong>Left over:</strong> Al used by 50.0 g <span data-f="Cl2">Cl2</span>:</p>
+            <div class="chain" role="group" aria-label="Conversion chain"><span class="chain-start">50.0 <span class="cancel">g Cl<sub>2</sub></span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step B">B</span><span class="frac"><span>1 <span class="cancel">mol Cl<sub>2</sub></span></span><span>70.90 <span class="cancel">g Cl<sub>2</sub></span></span></span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step C">C</span><span class="frac"><span>2 <span class="cancel">mol Al</span></span><span>3 <span class="cancel">mol Cl<sub>2</sub></span></span></span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step E">E</span><span class="frac"><span>26.98 <span class="">g Al</span></span><span>1 <span class="cancel">mol Al</span></span></span></span><span class="chain-op" aria-hidden="true">=</span><span class="chain-answer">12.7 g Al</span></div>
+            <p>20.0 g − 12.68 g = <strong>7.32 g Al</strong> left over.</p>
+          </div></details>
+        </article>
+
+        <article class="panel panel-pad problem">
+          <h3>Limiting reactant (particle picture)</h3>
+          <p>The box shows a mixture of carbon monoxide (CO) and oxygen gas (O₂) in a closed container. They react: <span class="equation" data-eq="2 CO + O2 -> 2 CO2">2CO + O2 → 2CO2</span>.</p>
+          <div class="u3-pic u3-pic-single" data-mols="CO:6,O2:4" data-key data-label="A closed box with 6 CO molecules and 4 O2 molecules"><p class="small">The box holds 6 CO molecules and 4 O₂ molecules.</p></div>
+          <p class="small muted">Text version: 6 CO molecules and 4 O₂ molecules.</p>
+          <div class="mcq u3-inline-mcq" data-correct="1">
+            <p><strong>a) Which is the limiting reactant?</strong></p>
+            <ul class="mcq-opts">
+              <li><button class="mcq-opt" data-why="6 CO need only 3 O₂, and there are 4 O₂. CO runs out first.">CO</button></li>
+              <li><button class="mcq-opt" data-why="4 O₂ could react with 8 CO, but there are only 6 CO. So O₂ is left over (excess).">O₂</button></li>
+            </ul>
+          </div>
+          <form class="check" data-answer="1" data-tol="0" data-hint="6 CO use 3 O₂. How many O₂ are not used?" data-show="1 O2 molecule">
+            <label>b) How many O₂ molecules are left over?</label>
+            <input type="text" inputmode="numeric">
+          </form>
+          <form class="check" data-answer="6" data-tol="0" data-hint="The ratio of CO to CO₂ is 2 : 2." data-show="6 CO2 molecules">
+            <label>c) How many CO₂ molecules form?</label>
+            <input type="text" inputmode="numeric">
+          </form>
+          <details class="reveal"><summary>See the worked answer</summary><div class="reveal-body">
+            <div class="u3-pic u3-pic-single" data-mols="CO2:6,O2:1:left" data-label="After: 6 CO2 molecules and 1 leftover O2 molecule"><p class="small">After: 6 CO₂ molecules and 1 O₂ molecule.</p></div>
+            <p>Every 2 CO use 1 O₂. 6 CO use 3 O₂ and make 6 CO₂. There were 4 O₂, so 1 O₂ is left over. <strong>CO is limiting</strong> (used up, no CO in the box after). <strong>O₂ is in excess</strong> (1 left). Check the atoms: 6 C and 14 O before, 6 C and 14 O after. ✓</p>
+          </div></details>
+        </article>
+
+        <article class="panel panel-pad problem">
+          <h3>Percent yield</h3>
+          <p>Heating calcium carbonate: <span class="equation" data-eq="CaCO3 -> CaO + CO2">CaCO3 → CaO + CO2</span>. A student heats 50.0 g of CaCO₃ and collects 24.1 g of CaO. What is the percent yield?</p>
+          <form class="check" data-answer="86.0" data-hint="First find the theoretical yield of CaO with a mass → mass problem. Then actual ÷ theoretical × 100." data-show="86.0%">
+            <label>Percent yield</label>
+            <input type="text" inputmode="decimal"> <span class="unit-label">%</span>
+          </form>
+          <details class="reveal"><summary>See the worked answer</summary><div class="reveal-body">
+            <p>Theoretical yield (<span data-f="CaCO3">CaCO3</span> = 100.09 g/mol, CaO = 56.08 g/mol):</p>
+            <div class="chain" role="group" aria-label="Conversion chain"><span class="chain-start">50.0 <span class="cancel">g CaCO<sub>3</sub></span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step B">B</span><span class="frac"><span>1 <span class="cancel">mol CaCO<sub>3</sub></span></span><span>100.09 <span class="cancel">g CaCO<sub>3</sub></span></span></span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step C">C</span><span class="frac"><span>1 <span class="cancel">mol CaO</span></span><span>1 <span class="cancel">mol CaCO<sub>3</sub></span></span></span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step E">E</span><span class="frac"><span>56.08 <span class="">g CaO</span></span><span>1 <span class="cancel">mol CaO</span></span></span></span><span class="chain-op" aria-hidden="true">=</span><span class="chain-answer">28.0 g CaO</span></div>
+            <p class="formula-box">% yield = <span class="frac"><span>24.1 g</span><span>28.0 g</span></span> × 100 = 86.0%</p>
+          </div></details>
+        </article>
+
+        <article class="panel panel-pad problem">
+          <h3>Percent yield (backwards)</h3>
+          <p><span class="equation" data-eq="2 Na + Cl2 -> 2 NaCl">2Na + Cl2 → 2NaCl</span>. 30.0 g of sodium reacts with plenty of chlorine. The percent yield is 82.0%. How many grams of NaCl were actually made?</p>
+          <form class="check" data-answer="62.5" data-hint="Find the theoretical yield first (mass → mass), then actual = 0.820 × theoretical." data-show="62.5 g NaCl">
+            <label>Actual yield of NaCl</label>
+            <input type="text" inputmode="decimal"> <span class="unit-label">g</span>
+          </form>
+          <details class="reveal"><summary>See the worked answer</summary><div class="reveal-body">
+            <p>"Plenty of chlorine" means Cl₂ is in excess, so Na decides the yield.</p>
+            <div class="chain" role="group" aria-label="Conversion chain"><span class="chain-start">30.0 <span class="cancel">g Na</span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step B">B</span><span class="frac"><span>1 <span class="cancel">mol Na</span></span><span>22.99 <span class="cancel">g Na</span></span></span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step C">C</span><span class="frac"><span>2 <span class="cancel">mol NaCl</span></span><span>2 <span class="cancel">mol Na</span></span></span></span><span class="chain-op" aria-hidden="true">×</span><span class="chain-factor"><span class="chain-letter" title="Mole Map step E">E</span><span class="frac"><span>58.44 <span class="">g NaCl</span></span><span>1 <span class="cancel">mol NaCl</span></span></span></span><span class="chain-op" aria-hidden="true">=</span><span class="chain-answer">76.3 g NaCl</span></div>
+            <p class="small muted">Keep the extra digits (76.26 g) for the next step, and round at the end.</p>
+            <p class="formula-box">actual = <span class="frac"><span>82.0</span><span>100</span></span> × 76.26 g = 62.5 g NaCl</p>
+          </div></details>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ MISTAKES ============ -->
+    <section class="sg-section" id="mistakes" aria-labelledby="mistakes-title">
+      <h2 id="mistakes-title">Common mistakes</h2>
+      <ul class="mistakes">
+        <li>Changing a subscript to balance an equation (writing <span data-f="H2O2">H2O2</span> instead of <span data-f="2 H2O">2 H2O</span>). <span class="fix">Fix: only change the coefficients in front. A new subscript makes a new substance.</span></li>
+        <li>Forgetting to multiply the coefficient by the subscript (saying 3 <span data-f="O2">O2</span> has 3 O atoms). <span class="fix">Fix: coefficient × subscript. 3 <span data-f="O2">O2</span> has 3 × 2 = 6 O atoms.</span></li>
+        <li>Writing the mole ratio upside down. <span class="fix">Fix: wanted on top, given on the bottom. The given unit must cancel.</span></li>
+        <li>Skipping moles: going straight from grams of A to grams of B. <span class="fix">Fix: you can only cross from A to B at moles. Grams A → moles A → moles B → grams B.</span></li>
+        <li>Using the excess reactant's answer as the theoretical yield. <span class="fix">Fix: in a limiting reactant problem, the SMALLER amount of product is the answer.</span></li>
+        <li>A percent yield over 100%. <span class="fix">Fix: that means an error. Check that actual is on top and theoretical is on the bottom.</span></li>
+        <li>Rounding in the middle of a problem. <span class="fix">Fix: keep all the digits in your calculator and round to 3 significant figures at the end.</span></li>
+        <li>Using an unbalanced equation for a mole ratio. <span class="fix">Fix: always balance first. The coefficients are the mole ratio.</span></li>
+      </ul>
+    </section>
+
+    <!-- ============ CHECKLIST ============ -->
+    <section class="sg-section" id="targets" aria-labelledby="targets-title">
+      <h2 id="targets-title">Am I ready?</h2>
+      <p class="target-meter" data-for="unit-3"></p>
+      <ul class="targets" data-store="unit-3">
+        <li><label><input type="checkbox" data-key="count"><span>I can count the atoms in a formula with coefficients, subscripts and parentheses.</span></label></li>
+        <li><label><input type="checkbox" data-key="conservation"><span>I can explain the law of conservation of mass and why equations must be balanced.</span></label></li>
+        <li><label><input type="checkbox" data-key="balance"><span>I can balance a chemical equation by changing coefficients, never subscripts.</span></label></li>
+        <li><label><input type="checkbox" data-key="pictures"><span>I can draw particle pictures for a balanced equation.</span></label></li>
+        <li><label><input type="checkbox" data-key="ratios"><span>I can write mole ratios from a balanced equation.</span></label></li>
+        <li><label><input type="checkbox" data-key="molemap"><span>I can use the Mole Map to plan a stoichiometry problem.</span></label></li>
+        <li><label><input type="checkbox" data-key="stoich"><span>I can solve mole → mole, mole ↔ mass and mass → mass problems with dimensional analysis.</span></label></li>
+        <li><label><input type="checkbox" data-key="particles"><span>I can solve stoichiometry problems with particles (atoms, molecules, formula units).</span></label></li>
+        <li><label><input type="checkbox" data-key="limiting"><span>I can find the limiting and excess reactant, from grams or from a particle picture.</span></label></li>
+        <li><label><input type="checkbox" data-key="excess"><span>I can calculate how much excess reactant is left over.</span></label></li>
+        <li><label><input type="checkbox" data-key="yield"><span>I can calculate theoretical yield and percent yield, and solve backwards for actual yield.</span></label></li>
+      </ul>
+      <h3>More practice</h3>
+      <ul class="link-cards">
+        <li><a class="link-card" href="https://games.mrdchemistry.com/games/balance-quest/"><span class="kind">Game</span><strong>Balance Quest</strong><span>Balance equations against the clock.</span></a></li>
+        <li><a class="link-card" href="https://games.mrdchemistry.com/games/mole-rush/"><span class="kind">Game</span><strong>Mole Rush</strong><span>Fast mole conversions: grams, moles, particles.</span></a></li>
+        <li><a class="link-card" href="https://mrdchemistry.com/pathways/limiting-reactants/"><span class="kind">Pathway</span><strong>Limiting Reactants</strong><span>Notes, simulation and quiz.</span></a></li>
+      </ul>
+      <p class="small muted u3-note">The Limiting Reactants pathway uses a "sets" shortcut. Your packet uses two mass → mass problems. Both methods give the same answer, so use the one that makes sense to you.</p>
+    </section>
+
+    <nav class="unit-nav" aria-label="Other units">
+      <a class="link-card prev" href="../unit-2-the-mole/"><span class="kind">← Previous</span><strong>Unit 2: The Mole</strong></a>
+      <a class="link-card next" href="../unit-4-the-atom/"><span class="kind">Next →</span><strong>Unit 4: The Atom</strong></a>
+    </nav>
+  </main>
+
+  <footer class="site-foot"><div class="wrap"><p>© 2026 Mr. D Chemistry · No accounts, no ads, no tracking</p></div></footer>
+</body>
+</html>
