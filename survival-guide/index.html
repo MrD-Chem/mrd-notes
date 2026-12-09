@@ -11,9 +11,11 @@
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../assets/site.css?v=20261208">
   <link rel="stylesheet" href="../assets/site-bar.css?v=20261115b">
-  <link rel="stylesheet" href="assets/guide.css?v=20261209c">
-  <script src="assets/chem.js?v=20261209c" defer></script>
-  <script src="assets/guide.js?v=20261209c" defer></script>
+  <link rel="stylesheet" href="assets/guide.css?v=20261210">
+  <script src="assets/chem.js?v=20261210" defer></script>
+  <script src="assets/guide.js?v=20261210" defer></script>
+  <script src="assets/search-index.js?v=20261210" defer></script>
+  <script src="assets/search.js?v=20261210b" defer></script>
 </head>
 <body class="has-site-bar" data-page="hub">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -40,6 +42,27 @@
       <p class="eyebrow">Chemistry · Semester 1 Final Exam</p>
       <h1 id="title">Semester 1 Survival Guide</h1>
       <p class="lead">Everything we covered this semester, in one place. Each unit has the key notes, step-by-step examples you reveal one step at a time, tools to try, and practice that tells you if you're right.</p>
+    </section>
+
+    <section class="sg-search panel" role="search" aria-label="Search the Survival Guide">
+      <label class="sg-search-label" for="sg-search">Search all six units</label>
+      <div class="sg-search-box">
+        <svg class="sg-search-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+        <input id="sg-search" type="search" placeholder="Try “molar mass”, “limiting reactant” or “Roman numeral”" autocomplete="off" spellcheck="false" aria-describedby="sg-search-status" aria-controls="sg-results">
+        <button type="button" class="sg-search-clear" id="sg-search-clear" aria-label="Clear search" hidden>✕</button>
+      </div>
+      <p class="sg-search-chips"><span class="muted small">Popular:</span>
+        <button type="button" class="chip" data-search="molar mass">Molar mass</button>
+        <button type="button" class="chip" data-search="grams to moles">Grams → moles</button>
+        <button type="button" class="chip" data-search="balancing">Balancing</button>
+        <button type="button" class="chip" data-search="mole map">Mole Map</button>
+        <button type="button" class="chip" data-search="limiting reactant">Limiting reactant</button>
+        <button type="button" class="chip" data-search="percent yield">Percent yield</button>
+        <button type="button" class="chip" data-search="density">Density</button>
+        <button type="button" class="chip" data-search="isotope">Isotopes</button>
+      </p>
+      <p class="sg-search-status small muted" id="sg-search-status" aria-live="polite"></p>
+      <ol class="sg-results" id="sg-results" hidden></ol>
     </section>
 
     <section class="sg-section" aria-labelledby="focus-title">

@@ -61,3 +61,10 @@ Title format: `Unit N: Name — Survival Guide — Mr. D Chemistry`. `<body data
 - Engine tests: `cat assets/chem.js tests/chem-tests.js > /tmp/t.js && osascript -l JavaScript /tmp/t.js`.
 - Verify every numeric answer you write with Chem (molarMass / stoich / balance) — an independent checker will recompute them.
 - The lead agent previews pages in a real browser at the end; you don't need to.
+
+## Search (hub page)
+The hub's search box reads `assets/search-index.js`, generated from the unit pages. **After editing any unit page, rebuild it** (from the mrd-notes folder):
+
+    python3 -I survival-guide/tools/build-search-index.py
+
+Every `<h2>`/`<h3>` becomes a result. `guide.js` gives each `<h3>` an id at load time with the same rule as the script (`t-` + slug), so results link straight to the heading. If you rename a heading, rebuild the index.

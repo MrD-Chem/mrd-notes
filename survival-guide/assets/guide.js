@@ -316,8 +316,58 @@
     return html;
   }
 
+  /* ---------- heading ids for search links ----------
+     Same rule as tools/build-search-index.py: every <h3> in <main> without an id gets "t-" + slug(text),
+     numbered -2, -3 … when repeated. Runs before unit.js adds anything, so ids match the index. */
+  var SUBMAP = { '₀': '0', '₁': '1', '₂': '2', '₃': '3', '₄': '4', '₅': '5', '₆': '6', '₇': '7', '₈': '8', '₉': '9',
+    '⁰': '0', '¹': '1', '²': '2', '³': '3', '⁴': '4', '⁵': '5', '⁶': '6', '⁷': '7', '⁸': '8', '⁹': '9', '⁺': '+', '⁻': '-' };
+  var BLOCK = /^(P|DIV|LI|OL|UL|H1|H2|H3|H4|SUMMARY|TD|TH|TR|DT|DD|BR|SECTION|ARTICLE|DETAILS|SMALL|FIGCAPTION|TABLE|FIGURE)$/;
+  function textOf(el) {
+    var out = '';
+    el.childNodes.forEach(function (c) {
+      if (c.nodeType === 3) out += c.nodeValue;
+      else if (c.nodeType === 1 && !/^(SCRIPT|STYLE|SVG|TEMPLATE)$/i.test(c.tagName)) {
+        var t = textOf(c);
+        out += BLOCK.test(c.tagName) ? ' ' + t + ' ' : t;
+      }
+    });
+    return out;
+  }
+  function slug(text) {
+    var s = String(text).replace(/[₀-₉⁰¹²³⁴-⁹⁺⁻]/g, function (c) { return SUBMAP[c] || c; }).toLowerCase();
+    s = s.replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+    return s.slice(0, 48).replace(/^-+|-+$/g, '') || 'section';
+  }
+  var headingsDone = false;
+  function headingIds() {
+    if (headingsDone) return;
+    headingsDone = true;
+    var main = document.querySelector('main');
+    if (!main) return;
+    var used = {};
+    main.querySelectorAll('[id]').forEach(function (el) { used[el.id] = 1; });
+    main.querySelectorAll('h3').forEach(function (h) {
+      if (h.id) return;
+      var title = textOf(h).replace(/\s+/g, ' ').trim();
+      if (!title) return;
+      var base = 't-' + slug(title), id = base, k = 2;
+      while (used[id]) { id = base + '-' + k; k++; }
+      used[id] = 1;
+      h.id = id;
+    });
+    var hash = decodeURIComponent((location.hash || '').slice(1));
+    var target = hash && document.getElementById(hash);
+    if (target) {
+      var d = target.closest('details');
+      if (d) d.open = true;
+      window.setTimeout(function () { target.scrollIntoView({ block: 'start' }); }, 60);
+      target.classList.add('is-search-hit');
+    }
+  }
+
   function enhance(root) {
     root = root || document;
+    headingIds();
     initFormulas(root);
     initSteps(root);
     initChecks(root);
