@@ -590,3 +590,15 @@ details.flip > div { padding: 0 16px 16px; }
 .is-search-hit { animation: search-hit 2.4s ease; border-radius: 6px; }
 @keyframes search-hit { 0%, 40% { background: rgba(253, 230, 138, 0.25); box-shadow: 0 0 0 6px rgba(253, 230, 138, 0.25); } 100% { background: transparent; box-shadow: none; } }
 @media (prefers-reduced-motion: reduce) { .is-search-hit { animation: none; outline: 3px solid var(--focus); outline-offset: 4px; } }
+
+/* ---------- Equation cheat sheet (hub) ---------- */
+.sheet-grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr)); }
+.sheet-grid > * { min-width: 0; }
+.sheet-grid .formula-box { font-size: clamp(1rem, 0.9rem + 0.5vw, 1.2rem); padding: 14px 12px; }
+/* An equation with a fraction stays on one line; if a phone is too narrow it scrolls inside its box. */
+.formula-box:has(.frac) { white-space: nowrap; overflow-x: auto; overflow-y: hidden; }
+@media (max-width: 480px) {
+  .sheet-grid .panel-pad { padding-left: 14px; padding-right: 14px; }
+  .sheet-grid .formula-box { font-size: 0.92rem; padding: 12px 6px; }
+  .sheet-grid .formula-box .frac > span { padding: 0 3px; }
+}
