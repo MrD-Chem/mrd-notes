@@ -1,0 +1,93 @@
+/*
+  Review Guide — paper copy (review-guide/paper/). Loads after review.css.
+  On screen it looks like printed sheets: white pages, black text, one part per sheet.
+  When printed, review.css's @media print rules do the work; this file only removes the sheet look.
+*/
+
+body.rg-paper {
+  --text: #111; --muted: #333; --line: #aaa; --line-strong: #444; --glass: transparent; --glass-strong: #fff;
+  --bg: #fff; --on-accent: #fff; --u: #111; --u-soft: #eee; --amber: #111; --amber-soft: #fff;
+  --good: #111; --bad: #111; --sky-soft: #ddd; --focus: #2563eb;
+  background: #d9d6cf;
+  background-image: none;
+  color: #111;
+  font-size: 17px;
+}
+body.rg-paper::before, body.rg-paper::after { display: none; }
+.rg-paper .rg, .rg-paper .rg-part, .rg-paper .rg-part[data-p], .rg-paper .rg-cheat { --pc: #111; --pc-soft: #eee; }
+
+/* Toolbar above the first sheet (screen only) */
+.paper-bar {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px;
+  max-width: 8.5in; margin: 0 auto; padding: 16px 8px 0;
+}
+.paper-bar p { margin: 0; flex: 1 1 260px; color: #333; font-weight: 600; }
+.rg-paper .btn-ghost { color: #111; border-color: #444; background: #fff; }
+.rg-paper .btn-primary { background: #111; border-color: #111; color: #fff; }
+
+/* Sheets */
+.rg-paper main.rg { max-width: none; padding: 16px 8px 40px; }
+.rg-paper .rg-cover, .rg-paper .rg-part, .rg-paper .rg-cheat {
+  box-sizing: border-box;
+  max-width: 8.5in;
+  min-height: 11in;
+  margin: 0 auto 24px;
+  padding: 0.6in;
+  border: 0;
+  border-radius: 2px;
+  background: #fff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+}
+@media (max-width: 700px) {
+  .rg-paper .rg-cover, .rg-paper .rg-part, .rg-paper .rg-cheat { min-height: 0; padding: 18px 14px; }
+}
+
+/* Black-and-white look, matching print */
+.rg-paper h1, .rg-paper h2, .rg-paper h3, .rg-paper h4 { color: #111; }
+.rg-paper .eyebrow { color: #444; }
+.rg-paper-sub { margin: -8px 0 18px; font-size: 1.1rem; font-weight: 700; color: #333; }
+.rg-paper .rg-name { font-size: 1.25rem; }
+.rg-paper .wline, .rg-paper .blank { border-bottom: 1.5px solid #111; color: #111; }
+.rg-paper .rg-q { border: 1.5px solid #111; background: none; }
+.rg-paper .qn { background: #111; color: #fff; }
+.rg-paper .rg-table th, .rg-paper .rg-table td { border-color: #111; }
+.rg-paper .rg-table thead th { background: #eee; }
+.rg-paper .box, .rg-paper .lbox, .rg-paper .bub, .rg-paper .face { border-color: #111; }
+.rg-paper .lbox { color: #111; }
+.rg-paper .rg .word-bank li, .rg-paper .word-bank li, .rg-paper .rg-mini-chart span, .rg-paper .big-letter,
+.rg-paper .toc-n, .rg-paper .rg-part-num { background: #fff; border-color: #111; color: #111; }
+.rg-paper .rg-bank { border-color: #111; }
+.rg-paper .frame, .rg-paper .ps-say, .rg-paper .tip, .rg-paper .rg-story, .rg-paper .rg-figure, .rg-paper .rg-howto, .rg-paper .rg-contents { background: none; }
+.rg-paper .ps-say, .rg-paper .rg-story { border-left-color: #111; }
+.rg-paper .tip { border: 1.5px solid #111; color: #111; }
+.rg-paper .tip strong:first-child { color: #111; }
+.rg-paper .rg-hint, .rg-paper .rg-figure figcaption, .rg-paper .rg-table small { color: #333; }
+.rg-paper .rg-howto, .rg-paper .rg-contents { border: 1.5px solid #111; }
+.rg-paper .rg-howto li { border-color: #888; }
+.rg-howto-note { margin: 12px 0 0; font-weight: 600; }
+
+/* Contents: a plain printed list, not buttons */
+.rg-paper .rg-toc a { min-height: 0; padding: 4px 0; border: 0; border-bottom: 1px dotted #888; border-radius: 0; color: #111; }
+
+/* Drawings in black and white (hot = solid line, cold = dashed line) */
+.rg-paper .rg-svg { color: #111; }
+.rg-paper .s-hot, .rg-paper .s-cold { stroke: #111; }
+.rg-paper .f-hot, .rg-paper .f-cold { fill: #111; }
+.rg-paper .s-grid { stroke: #999; }
+.rg-paper .s-box, .rg-paper .s-num, .rg-paper .s-labelbg { fill: #fff; }
+.rg-paper .s-fill, .rg-paper .s-dot { fill: #ddd; }
+.rg-paper .s-bar-1 { fill: #fff; } .rg-paper .s-bar-2 { fill: #ddd; } .rg-paper .s-bar-3 { fill: #aaa; }
+.rg-paper .s-bar-4 { fill: #777; } .rg-paper .s-bar-5 { fill: #444; }
+
+/* Help line at the bottom of each part */
+.rg-help { margin: 20px 0 0; padding-top: 8px; border-top: 1px solid #888; font-size: 0.95rem; color: #333; }
+
+a:focus-visible, button:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+
+@media print {
+  body.rg-paper { background: #fff; font-size: 12.5pt; }
+  .paper-bar { display: none !important; }
+  .rg-paper main.rg { padding: 0; }
+  .rg-paper .rg-cover, .rg-paper .rg-part, .rg-paper .rg-cheat { max-width: none; min-height: 0; margin: 0; padding: 0; box-shadow: none; }
+  .rg-paper .rg-cheat { font-size: 10.5pt; }
+}

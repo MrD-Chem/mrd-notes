@@ -1,0 +1,81 @@
+/* Part 6: Patterns & CER — styles for this part only. Classes start with .p6- */
+
+#key-ideas > * + *, #how-to > * + *, #try-it > * + * { margin-top: 16px; }
+
+/* Drawings and bar graphs */
+.p6-svg { display: block; width: 100%; height: auto; }
+.p6-svg text { fill: var(--text); font-family: var(--sans); font-size: 17px; }
+.p6-axis { stroke: #d1d5db; stroke-width: 2; }
+.p6-grid line { stroke: rgba(255, 255, 255, 0.1); stroke-width: 1; }
+.p6-svg .p6-ticks text { text-anchor: end; fill: var(--muted); font-size: 16px; }
+.p6-svg .p6-val, .p6-svg .p6-val text { text-anchor: middle; font-weight: 800; font-size: 18px; }
+.p6-svg .p6-xl text { text-anchor: middle; font-size: 16px; }
+.p6-svg .p6-axt { text-anchor: middle; font-weight: 700; fill: var(--muted); font-size: 16px; }
+/* A different colour for each bar (Mr. D's bar graph checklist) */
+.p6-b0 { fill: var(--teal); }
+.p6-b1 { fill: var(--amber); }
+.p6-b2 { fill: var(--violet); }
+.p6-b3 { fill: var(--pink); }
+.p6-b4 { fill: var(--sky); }
+.p6-empty { fill: none; stroke: var(--muted); stroke-width: 2; stroke-dasharray: 6 6; }
+.p6-guess.is-good { fill: var(--good); }
+.p6-guess.is-bad { fill: var(--bad-soft); stroke: var(--bad); stroke-width: 3; }
+.p6-answer { fill: none; stroke: var(--good); stroke-width: 3; stroke-dasharray: 8 6; }
+.p6-svg .p6-ans-t { fill: var(--good); }
+
+/* Trend cards */
+.p6-trends { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr)); margin: 0; padding: 0; list-style: none; }
+.p6-trends > li { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 14px; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--glass); text-align: center; }
+.p6-trends svg { max-width: 160px; }
+.p6-trends strong { font-size: 1.15rem; color: var(--u); }
+.p6-trends span { color: var(--muted); }
+
+.p6-data { min-width: 0; }
+.p6-data caption { caption-side: top; text-align: left; padding: 0 0 6px; font-weight: 800; }
+.p6-data td, .p6-data th { white-space: nowrap; }
+.p6-list { margin: 0; padding-left: 1.3em; }
+.p6-list li + li { margin-top: 8px; }
+
+.p6-good, .p6-weak { margin: 0; padding: 12px 14px; border-radius: var(--radius-sm); border-left: 4px solid; }
+.p6-good { border-color: var(--good); background: var(--good-soft); }
+.p6-weak { border-color: var(--bad); background: var(--bad-soft); }
+
+.p6-story { margin: 10px 0; font-weight: 600; max-width: 46rem; }
+.p6-story-card { border-left: 4px solid var(--u); }
+.p6-ask { margin: 16px 0 6px; font-weight: 700; }
+.p6-graph { margin: 8px 0; padding: 12px; border: 1px solid var(--line); border-radius: var(--radius-sm); background: rgba(0, 0, 0, 0.25); }
+.p6-graph svg { max-width: 640px; margin: 0 auto; }
+.p6-out { min-height: 1.5em; margin: 6px 0; font-weight: 600; }
+.chip.is-good { border-color: var(--good); background: var(--good-soft); }
+.chip.is-bad { border-color: var(--bad); background: var(--bad-soft); }
+#p6-find-num { width: 160px; max-width: 100%; }
+
+/* CER builder pick buttons */
+.p6-pick-list { display: grid; gap: 8px; }
+.p6-pick {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 14px 10px 44px;
+  position: relative;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  background: var(--glass);
+  color: var(--text);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.p6-pick::before { content: "○"; position: absolute; left: 16px; top: 10px; color: var(--muted); }
+.p6-pick:hover { border-color: var(--u); }
+.p6-pick:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.p6-pick[aria-pressed="true"]::before { content: "●"; color: var(--u); }
+.p6-pick[aria-pressed="true"].is-good { border-color: var(--good); background: var(--good-soft); }
+.p6-pick[aria-pressed="true"].is-bad { border-color: var(--bad); background: var(--bad-soft); }
+
+.p6-cer-result { margin-top: 12px; padding: 16px; border: 1px solid var(--u); border-radius: var(--radius-sm); background: var(--u-soft); }
+.p6-cer-result h4 { margin: 0 0 8px; }
+.p6-cer-text p { margin: 0 0 8px; line-height: 1.6; }
+.p6-checks { margin: 10px 0; padding: 0; list-style: none; }
+.p6-checks li { margin: 4px 0; font-weight: 600; }
+.p6-checks .is-good { color: var(--good); }
+.p6-checks .is-bad { color: var(--bad); }

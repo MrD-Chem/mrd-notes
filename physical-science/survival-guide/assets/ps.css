@@ -1,0 +1,80 @@
+/*
+  Mr. D Chemistry — Physical Science Survival Guide styles.
+  Load order: ../../../assets/site.css, ../../../assets/site-bar.css, ../../../survival-guide/assets/guide.css,
+  then this file, then the part's own part.css.
+  Reuses every class from guide.css (panel, steps, check, mcq, sort, flip, targets, tip, link-cards …).
+  Adds easy-reading helpers for English learners: .ps-say, .frame, .blank, .word-bank, .vocab-grid, .picture-card.
+*/
+
+body.ps { font-size: 1.08rem; }
+body.ps .sg-hero .eyebrow::before { content: "🔬 "; }
+body.ps p, body.ps li { line-height: 1.6; }
+
+/* One-line "big idea" in large text at the top of a section */
+.ps-say {
+  margin: 0 0 16px;
+  padding: 14px 18px;
+  border-left: 5px solid var(--u);
+  border-radius: var(--radius-sm);
+  background: var(--u-soft);
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 1.45;
+  max-width: 46rem;
+}
+
+/* Sentence frames: "If ___, then ___." */
+.frame {
+  margin: 10px 0;
+  padding: 12px 16px;
+  border: 2px dashed var(--line-strong);
+  border-radius: var(--radius-sm);
+  background: var(--glass);
+  font-size: 1.1rem;
+  line-height: 1.9;
+}
+.frame .label { display: block; font-size: 0.8rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: var(--u); }
+.blank {
+  display: inline-block;
+  min-width: 6em;
+  border-bottom: 2px solid var(--muted);
+  color: var(--u);
+  font-weight: 700;
+  text-align: center;
+  line-height: 1.3;
+}
+
+/* Word bank chips */
+.word-bank { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; padding: 0; list-style: none; }
+.word-bank li {
+  padding: 6px 14px;
+  border: 1px solid var(--u);
+  border-radius: 999px;
+  background: var(--u-soft);
+  font-weight: 700;
+}
+
+/* Vocabulary cards: word + small picture + easy meaning */
+.vocab-grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); margin: 0; padding: 0; list-style: none; }
+.vocab-grid > li { padding: 14px 16px; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--glass); }
+.vocab-grid .word { display: block; font-size: 1.15rem; font-weight: 800; color: var(--u); }
+.vocab-grid .pic { display: block; font-size: 1.8rem; line-height: 1.2; margin: 4px 0; }
+.vocab-grid svg { display: block; max-width: 100%; height: auto; margin: 6px 0; }
+.vocab-grid p { margin: 0; }
+
+/* A picture with a caption (SVG drawings) */
+.picture-card { margin: 0; padding: 16px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--glass); }
+.picture-card svg { display: block; width: 100%; height: auto; max-width: 640px; margin: 0 auto; }
+.picture-card figcaption { margin-top: 10px; color: var(--muted); font-size: 0.95rem; text-align: center; }
+
+/* Exam-format callout: "This is what the question looks like" */
+.exam-format { border: 1px solid var(--amber); border-radius: var(--radius-sm); padding: 14px 16px; background: var(--amber-soft); }
+.exam-format > .label { display: block; margin-bottom: 6px; font-size: 0.8rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: var(--amber); }
+
+/* Review-guide link strip shown on each part page */
+.ps-packet-note { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 0 0 24px; padding: 12px 16px; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--glass); }
+.ps-packet-note p { margin: 0; flex: 1 1 260px; }
+
+@media print {
+  .frame, .exam-format, .ps-say { break-inside: avoid; }
+}

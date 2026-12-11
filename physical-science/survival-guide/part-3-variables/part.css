@@ -1,0 +1,67 @@
+/* Part 3: Variables & Fair Tests — styles for this part only. Classes start with .p3- */
+
+#key-ideas > * + *, #how-to > * + *, #try-it > * + * { margin-top: 16px; }
+
+/* Colour words for each part of a test */
+.p3-iv { color: var(--amber); }
+.p3-dv { color: var(--sky); }
+.p3-c { color: var(--good); }
+.p3-ctrl { color: var(--pink); }
+mark.p3-mark-iv, mark.p3-mark-dv { padding: 0 4px; border-radius: 4px; color: var(--text); font-weight: 700; }
+mark.p3-mark-iv { background: var(--amber-soft); box-shadow: inset 0 -2px 0 var(--amber); }
+mark.p3-mark-dv { background: var(--sky-soft); box-shadow: inset 0 -2px 0 var(--sky); }
+
+.p3-tricks { margin: 0; padding-left: 1.1em; font-size: 1.1rem; }
+.p3-tricks li + li { margin-top: 6px; }
+.p3-vartable th[scope="row"] { font-size: 1rem; font-weight: 800; letter-spacing: 0; text-transform: none; white-space: nowrap; }
+
+/* Circled word in the "changes / measures" frame */
+.p3-circled { display: inline-block; padding: 0 8px; border: 2px solid var(--u); border-radius: 999px; color: var(--u); font-weight: 800; line-height: 1.4; }
+
+.p3-story { margin: 10px 0; font-weight: 600; max-width: 46rem; }
+.p3-story-card { border-left: 4px solid var(--u); }
+
+/* Drawings */
+.p3-svg { display: block; width: 100%; height: auto; }
+.p3-small { max-width: 320px; margin: 8px auto; }
+.p3-svg text { fill: var(--text); font-family: var(--sans); font-size: 18px; }
+.p3-svg .p3-mid, .p3-svg .p3-letter, .p3-svg .p3-water, .p3-svg .p3-tag { text-anchor: middle; }
+.p3-svg .p3-letter { font-size: 24px; font-weight: 800; fill: #2a1a0e; }
+.p3-svg .p3-water { font-size: 18px; font-weight: 700; }
+.p3-svg .p3-sm { font-size: 15px; fill: var(--muted); }
+.p3-svg .p3-tag { font-size: 16px; font-weight: 800; fill: var(--pink); }
+.p3-svg .p3-on-dark { fill: #e4e7ec; }
+.p3-svg .p3-bad-mark { font-size: 40px; font-weight: 800; fill: var(--bad); text-anchor: middle; }
+.p3-window { fill: rgba(125, 211, 252, 0.12); stroke: var(--sky); stroke-width: 2; }
+.p3-pane { stroke: var(--sky); stroke-width: 2; }
+.p3-sun { fill: var(--amber); }
+.p3-pot rect, .p3-pot path { fill: #c2703d; stroke: #8a4a24; stroke-width: 2; }
+.p3-plant line { stroke: var(--good); stroke-width: 4; stroke-linecap: round; }
+.p3-plant path { fill: var(--good); }
+.p3-darkbox { fill: #05060a; stroke: #4b5563; stroke-width: 2; }
+.p3-cup { fill: none; stroke: #d1d5db; stroke-width: 3; stroke-linejoin: round; }
+.p3-cupwater { fill: rgba(125, 211, 252, 0.3); }
+.p3-svg .p3-cupwater + .p3-cup + .p3-letter { fill: var(--text); }
+.p3-ruler { stroke: var(--muted); stroke-width: 3; stroke-dasharray: 2 10; }
+.p3-drop { stroke: var(--muted); stroke-width: 2; stroke-dasharray: 5 5; }
+.p3-ball { fill: var(--pink); }
+.p3-wood { fill: #7c4a24; }
+.p3-carpet { fill: #4c1d95; }
+.p3-svg .p3-wood + text, .p3-svg .p3-carpet + text { fill: #f7f6f3; }
+
+/* Fair Test Fixer: tap targets inside the picture */
+.p3-fix-pic { margin: 8px 0; padding: 12px; border: 1px solid var(--line); border-radius: var(--radius-sm); background: rgba(0, 0, 0, 0.25); }
+.p3-hit { fill: transparent; stroke: transparent; stroke-width: 3; }
+.p3-pick { cursor: pointer; }
+.p3-pick:hover .p3-hit { stroke: var(--line-strong); }
+.p3-pick.is-good .p3-hit { fill: var(--good-soft); stroke: var(--good); }
+.chip.is-good { border-color: var(--good); background: var(--good-soft); }
+.chip.is-bad { border-color: var(--bad); background: var(--bad-soft); }
+
+/* Tool output */
+.p3-out { min-height: 1.5em; margin: 8px 0; font-weight: 600; }
+.p3-out .msg { margin: 6px 0 0; }
+.p3-sentence { margin: 0; padding: 12px 16px; border-left: 4px solid var(--u); border-radius: var(--radius-sm); background: var(--u-soft); font-size: 1.2rem; line-height: 1.8; }
+#p3-pred .tool-field { flex: 1 1 200px; min-width: 0; }
+#p3-pred select { width: 100%; }
+#p3-sorter-list .sort-item { flex-basis: 180px; }

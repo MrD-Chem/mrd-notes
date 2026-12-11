@@ -1,0 +1,110 @@
+/* Part 5: Data & Graphs. All styles stay local to this page. */
+.p5-subhead { margin-top: 28px; }
+.p5-block { margin: 20px 0; }
+.p5-stack { display: grid; gap: 24px; }
+.p5-tools { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 205px), 1fr)); gap: 12px; }
+.p5-tool-card { padding: 18px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--glass); }
+.p5-tool-card h4 { margin: 10px 0; font-size: 1.1rem; }
+.p5-tool-card p:last-child { margin-bottom: 0; }
+.p5-mini { display: block; width: 180px; max-width: 100%; height: auto; margin: 0 auto 12px; }
+.p5-mini path, .p5-mini ellipse, .p5-mini circle, .p5-mini rect { fill: none; stroke: var(--sky); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.p5-mini text { fill: var(--text); font: 17px var(--sans); }
+.p5-mini .p5-water { fill: #38bdf8; fill-opacity: .4; stroke: #7dd3fc; }
+.p5-mini .p5-heat { stroke: #fb7185; stroke-width: 7; }
+.p5-mini .p5-heat-fill { fill: #fb7185; stroke: none; }
+.p5-cylinder { display: block; width: 220px; max-width: 100%; height: auto; margin: 0 auto; }
+.p5-cylinder text { fill: #f7f6f3; font: 18px var(--sans); }
+.p5-glass { fill: #142432; fill-opacity: .65; stroke: #9db9ce; stroke-width: 2.5; stroke-linejoin: round; }
+.p5-water { fill: #168ac3; fill-opacity: .6; stroke: none; }
+.p5-meniscus { fill: none; stroke: #9de5ff; stroke-width: 3; }
+.p5-mark { fill: none; stroke: #e1eaf0; stroke-width: 1.5; }
+.p5-read-dot { fill: #fff; }
+.p5-eye-line { fill: none; stroke: #fde68a; stroke-width: 1.5; stroke-dasharray: 4 4; }
+.p5-eye { fill: none; stroke: #fde68a; stroke-width: 2; }
+.p5-math { padding: 16px; border-radius: var(--radius-sm); background: var(--u-soft); color: var(--sky); font-size: 1.12rem; font-weight: 700; }
+.p5-table { table-layout: fixed; }
+.p5-table caption { text-align: left; color: var(--text); padding: 10px 0; font-weight: 700; }
+.p5-table th { text-transform: none; letter-spacing: 0; font-size: .95rem; }
+.p5-table th, .p5-table td { overflow-wrap: anywhere; }
+.p5-table tbody td { font-variant-numeric: tabular-nums; }
+.p5-check-cards { list-style: none; counter-reset: graph-check; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 12px; margin: 16px 0 24px; padding: 0; }
+.p5-check-cards li { counter-increment: graph-check; padding: 16px; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--glass); }
+.p5-check-cards p { margin-bottom: 0; }
+.p5-check-cards p::before { content: counter(graph-check) ". "; color: var(--sky); font-weight: 800; }
+.p5-worked, .p5-reader-layout { display: grid; grid-template-columns: minmax(180px, .7fr) minmax(0, 1.4fr); align-items: center; gap: 24px; }
+.p5-reader-layout label { display: block; margin-bottom: 6px; font-weight: 700; }
+.p5-reader-layout input { width: 100%; max-width: 220px; margin-bottom: 10px; }
+.p5-badge { padding: 4px 10px; border: 1px solid var(--sky); border-radius: 999px; color: var(--sky); font: 700 .8rem var(--mono); }
+.p5-actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0; }
+.p5-cup-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; margin: 20px 0; }
+.p5-cup { margin: 0; border: 1px solid var(--line); border-radius: var(--radius-sm); background: #0c1622; padding: 8px 0; }
+.p5-cup figcaption { text-align: center; font-weight: 800; color: var(--sky); }
+.p5-fill-table th:first-child { width: 22%; }
+.p5-fill-table .check { margin-top: 0; }
+.p5-builder-layout { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); align-items: start; gap: 24px; }
+.p5-fields { display: grid; gap: 8px; margin: 20px 0; }
+.p5-fields label { font-weight: 700; margin-top: 6px; }
+.p5-fields input, .p5-fields select { width: 100%; min-width: 0; }
+.p5-graph-panel { padding: 16px 8px; border: 1px solid var(--line-strong); border-radius: var(--radius); background: #0c1622; }
+.p5-graph-heading { margin: 0 8px 12px; text-align: center; font-weight: 800; color: var(--sky); overflow-wrap: anywhere; }
+.p5-graph { display: block; width: 100%; height: auto; overflow: visible; }
+.p5-graph text { fill: #f7f6f3; font: 19px var(--sans); }
+.p5-axis { fill: none; stroke: #d9e5ef; stroke-width: 2; }
+.p5-gridline { fill: none; stroke: #425568; stroke-width: 1; }
+.p5-graph .p5-bar { stroke: #f7f6f3; stroke-width: 1; }
+.p5-graph .p5-drag-hit { fill: transparent; cursor: ns-resize; touch-action: none; }
+.p5-graph .p5-grip { fill: none; stroke: #07101a; stroke-width: 3; pointer-events: none; }
+.p5-graph-panel > .small { margin: 12px 10px 0; }
+.p5-key { display: flex; flex-wrap: wrap; gap: 8px 16px; list-style: none; margin: 12px 8px; padding: 0; font-size: .95rem; }
+.p5-key li { display: inline-flex; align-items: center; gap: 8px; }
+.p5-swatch { display: inline-block; width: 18px; height: 18px; border: 1px solid #e1eaf0; border-radius: 3px; flex: none; }
+.p5-fill-blue, .p5-mini .p5-fill-blue { fill: #7dd3fc; background: #7dd3fc; stroke: none; }
+.p5-fill-gold, .p5-mini .p5-fill-gold { fill: #fbbf24; background: #fbbf24; stroke: none; }
+.p5-fill-pink, .p5-mini .p5-fill-pink { fill: #f472b6; background: #f472b6; stroke: none; }
+.p5-fill-green { fill: #34d399; background: #34d399; }
+.p5-fill-violet { fill: #a78bfa; background: #a78bfa; }
+.p5-fill-gray { fill: #b1bdcb; background: #b1bdcb; }
+.p5-bar-controls { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 12px; }
+.p5-bar-control { min-width: 0; margin: 0; padding: 14px; border: 1px solid var(--line-strong); border-radius: var(--radius-sm); background: var(--glass); }
+.p5-bar-control legend { padding: 0 6px; font-weight: 800; color: var(--sky); }
+.p5-bar-control label { display: block; margin: 8px 0 4px; }
+.p5-bar-control input[type="range"] { display: block; width: 100%; padding: 0; margin: 0; min-height: 44px; accent-color: var(--sky); cursor: pointer; }
+.p5-bar-control select { width: 100%; }
+.p5-height-readout { display: flex; gap: 10px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+.p5-height-readout output { font-weight: 800; font-variant-numeric: tabular-nums; }
+.p5-bar-status { margin: 8px 0 0; font-size: .95rem; color: var(--muted); }
+.p5-bar-status.is-correct { color: var(--good); }
+.p5-key-toggle { display: flex; gap: 10px; align-items: center; min-height: 52px; margin: 20px 0; cursor: pointer; }
+.tool .p5-key-toggle input { flex: none; width: 24px; min-height: 24px; height: 24px; accent-color: var(--sky); }
+.p5-live-checks { list-style: none; counter-reset: live; padding: 0; margin: 12px 0 20px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.p5-live-checks li { counter-increment: live; padding: 12px; border: 1px solid var(--line-strong); border-radius: var(--radius-sm); }
+.p5-live-checks li::before { content: counter(live) ". "; font-weight: 800; }
+.p5-live-checks li.p5-done { border-color: var(--good); background: var(--good-soft); }
+.p5-check-state { display: block; margin-top: 6px; color: var(--muted); font-size: .95rem; }
+.p5-done .p5-check-state { color: var(--good); }
+.p5-progress { color: var(--sky); font-weight: 800; min-height: 1.6em; }
+.p5-practice-graph { max-width: 500px; margin: 20px auto; padding: 8px; border-radius: var(--radius-sm); background: #0c1622; }
+#p5-r-msg { min-height: 3.2em; }
+#p5-builder h4 { margin-bottom: 12px; }
+.p5-bar-controls, .p5-builder-layout, .p5-reader-layout, .p5-worked { min-width: 0; }
+@media (max-width: 760px) {
+  .p5-builder-layout { grid-template-columns: minmax(0, 1fr); }
+  .p5-cup-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .p5-cup:last-child { grid-column: 1 / -1; width: 50%; justify-self: center; }
+}
+@media (max-width: 520px) {
+  .p5-worked, .p5-reader-layout, .p5-live-checks { grid-template-columns: minmax(0, 1fr); }
+  .p5-table th, .p5-table td { padding: 10px 6px; }
+  .p5-cup .p5-cylinder { width: 100%; }
+  .p5-cup-grid { gap: 6px; }
+  .p5-graph-panel { padding-inline: 0; }
+  .p5-stack > .tool { padding: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .p5-stack *, .p5-check-cards * { animation: none; transition: none; scroll-behavior: auto; }
+}
+@media print {
+  .p5-tools, .p5-check-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .p5-cylinder, .p5-mini, .p5-graph { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .p5-cup, .p5-tool-card, .p5-check-cards li { break-inside: avoid; }
+}

@@ -44,3 +44,41 @@
 .notes-more { margin: 28px 0 0; color: var(--muted); }
 
 @media (prefers-reduced-motion: reduce) { .feature { transition: none; } .feature:hover { transform: none; } }
+
+/* Subject tabs (Chemistry · Physical Science), styled like the games page tabs. Each tab is its own page. */
+.subject-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 28px; }
+.subject-tabs .tab {
+  --accent: var(--violet);
+  flex: 1 1 140px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 8px 22px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: var(--glass);
+  color: var(--text);
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+.subject-tabs .tab[data-accent="amber"] { --accent: var(--amber); }
+.subject-tabs .tab:hover { background: var(--glass-strong); border-color: rgba(255, 255, 255, 0.35); color: var(--text); }
+.subject-tabs .tab:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+.subject-tabs .tab[aria-current="page"] { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+@media (min-width: 600px) { .subject-tabs .tab { flex: 0 0 auto; min-width: 200px; } }
+@media (prefers-reduced-motion: reduce) { .subject-tabs .tab { transition: none; } }
+
+/* Physical Science feature cards use amber */
+.feature.feature-ps {
+  background:
+    radial-gradient(90% 80% at 100% 0%, rgba(251, 191, 36, 0.2), transparent 70%),
+    radial-gradient(80% 70% at 0% 100%, rgba(45, 212, 191, 0.12), transparent 70%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.015));
+}
+.feature.feature-ps:hover { border-color: var(--amber); }
+.feature.feature-ps .feature-tag { border-color: var(--teal); background: var(--teal-soft); }
+.feature-stack { display: grid; gap: 16px; max-width: 760px; }

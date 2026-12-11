@@ -1,0 +1,110 @@
+/* Part 4: phase ladder, water sample, and picture cards. */
+body.ps[data-page="ps-part-4"] { --p4-warm: #ffab9e; --p4-cool: #8bd8ff; }
+.p4-stack { display: grid; gap: 20px; }
+.p4-heading { margin-top: 28px; }
+.p4-heading p { max-width: 48rem; }
+.p4-particles { display: block; width: 100%; max-width: 290px; height: auto; margin: 0 auto; }
+.p4-vessel { fill: #101c29; stroke: #51677e; stroke-width: 2; }
+.p4-dot { fill: #a5e6ff; stroke: #dff6ff; stroke-width: 1; }
+.p4-motion { fill: none; stroke: #8bd8ff; stroke-width: 1.5; stroke-linecap: round; }
+.p4-warm { color: var(--p4-warm); }
+.p4-cool { color: var(--p4-cool); }
+.p4-heat-key { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 24px 0; }
+.p4-heat-key p { margin: 0; padding: 16px; border: 1px solid currentColor; border-radius: 12px; background: #171a21; }
+.p4-heat-key span { display: block; margin-top: 6px; color: var(--text); }
+.p4-change-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.p4-change-card { display: flex; flex-direction: column; gap: 8px; padding: 18px; border: 1px solid var(--line-strong); border-radius: 16px; background: var(--glass); }
+.p4-change-card h4 { margin: 0 0 8px; font-size: 1.15rem; }
+.p4-change-card p { margin: 0 0 8px; }
+.p4-change-card p:last-child { margin: 0; font-size: 0.95rem; font-weight: 700; }
+.p4-scene { display: block; font-size: 3rem; line-height: 1.4; }
+.p4-route { font-weight: 700; }
+.p4-model { margin-top: 24px; }
+/* A fixed-height SVG keeps every numbered control 44px at every width.
+   State labels remain HTML text, so the SVG never shrinks their type. */
+.p4-ladder { position: relative; height: 360px; width: 100%; max-width: 760px; margin: 0 auto; }
+.p4-ladder .p4-ladder-lines { position: absolute; inset: 0; width: 100%; height: 360px; max-width: none; margin: 0; overflow: visible; }
+.p4-path { fill: none; stroke-width: 2; }
+.p4-red { stroke: var(--p4-warm); }
+.p4-blue { stroke: var(--p4-cool); }
+.p4-ladder-states { position: absolute; top: 146px; left: 0; right: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6%; }
+.p4-ladder-states > div { display: flex; flex-direction: column; justify-content: center; text-align: center; min-height: 68px; background: #122233; border: 1px solid #61829d; border-radius: 12px; }
+.p4-ladder-states strong { font-size: 1.08rem; }
+.p4-ladder-states span { font-size: 0.9rem; color: var(--muted); }
+.p4-arrow { position: absolute; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; transform: translate(-50%, -50%); border: 2px solid currentColor; border-radius: 50%; background: #141a23; font: inherit; font-weight: 800; }
+button.p4-arrow { cursor: pointer; }
+button.p4-arrow:hover { background: #354151; }
+button.p4-arrow[aria-pressed="true"] { outline: 3px solid var(--text); outline-offset: 3px; background: #354151; }
+button.p4-arrow:focus-visible { outline: 3px solid var(--focus); outline-offset: 5px; }
+.p4-arrow-1 { left: 30.8%; top: 100px; }
+.p4-arrow-2 { left: 69.2%; top: 100px; }
+.p4-arrow-3 { left: 50%; top: 30px; }
+.p4-arrow-4 { left: 30.8%; top: 260px; }
+.p4-arrow-5 { left: 69.2%; top: 260px; }
+.p4-arrow-6 { left: 50%; top: 330px; }
+.p4-model-key { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 30px; margin: 16px 0 24px; padding-left: 26px; }
+.p4-memory { padding-left: 22px; margin: 0; }
+.p4-memory li + li { margin-top: 10px; }
+#key-ideas .exam-format { margin-top: 20px; }
+.p4-badge { color: var(--u); font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; }
+.p4-explorer { background: linear-gradient(130deg, #131b26, #17131c); }
+.p4-explorer-grid { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 24px; align-items: start; }
+.p4-legend { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; font-weight: 700; font-size: 0.9rem; }
+.p4-sample { padding: 18px; border: 1px solid var(--line-strong); border-radius: 16px; background: #0e1520; }
+.p4-sample h4 { margin: 0 0 8px; font-size: 1.5rem; }
+.p4-sample > p { margin-bottom: 8px; }
+#p4-motion-text { text-align: center; font-size: 0.95rem; margin-top: 8px; }
+.p4-thermo-row { display: flex; align-items: center; gap: 16px; }
+.p4-thermometer { width: 44px; height: 110px; flex: 0 0 44px; }
+.p4-thermo-case { fill: #162437; stroke: #afbdcb; stroke-width: 2; }
+.p4-thermo-fill { fill: var(--p4-cool); }
+.p4-thermometer[data-direction="in"] .p4-thermo-fill { fill: var(--p4-warm); }
+.p4-thermo-row p { margin: 5px 0 0; }
+.p4-controls { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0 12px; }
+.p4-heat-button { background: #19222e; border: 1px solid currentColor; }
+.p4-heat-button:hover { background: #2c3747; color: var(--text); }
+.p4-toggle { display: flex; align-items: center; gap: 12px; min-height: 44px; padding: 10px 0; cursor: pointer; }
+.p4-toggle input { width: 22px; height: 22px; flex: 0 0 22px; accent-color: var(--u); }
+.p4-result { margin-top: 12px; padding: 16px; min-height: 90px; background: #101923; border: 1px solid var(--line-strong); border-left: 4px solid var(--p4-cool); border-radius: 12px; }
+.p4-result[data-direction="in"] { border-left-color: var(--p4-warm); }
+.p4-result strong { display: block; font-size: 1.2rem; color: var(--text); }
+.p4-story { margin: 12px 0 16px; padding: 20px; text-align: center; background: #142130; border: 1px solid #51677e; border-radius: 16px; }
+.p4-story p { margin: 8px 0 0; }
+#p4-card-story { font-size: 1.2rem; font-weight: 700; }
+.p4-name-options { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.p4-name-options button { text-align: center; }
+#p4-name-out { min-height: 3.2em; margin-top: 12px; }
+.p4-model-answers { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 16px; }
+.p4-model-answers form.check { margin: 0; padding: 14px; border: 1px solid var(--line); border-radius: 12px; align-content: start; }
+.p4-model-answers label { flex-basis: 100%; }
+.p4-model-answers select { min-width: 0; max-width: 100%; width: 100%; min-height: 44px; }
+.p4-model-answers select.is-good { border-color: var(--good); }
+.p4-model-answers select.is-bad { border-color: var(--bad); }
+.p4-table-head { display: flex; justify-content: space-between; gap: 12px; font-size: 0.9rem; font-weight: 700; color: var(--muted); padding: 10px 14px; border-bottom: 1px solid var(--line-strong); }
+.p4-temperature-table { margin-top: 8px; }
+.p4-temperature-table .sort-item { flex-basis: 260px; }
+@media (max-width: 760px) {
+  .p4-change-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .p4-explorer-grid { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .p4-sample { max-width: 440px; width: 100%; margin: 0 auto; }
+  .p4-model-answers { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 480px) {
+  .p4-change-grid, .p4-heat-key, .p4-model-key { grid-template-columns: minmax(0, 1fr); }
+  .p4-change-card { flex-direction: row; gap: 14px; }
+  .p4-change-card > div { min-width: 0; }
+  .p4-change-card .p4-scene { flex: 0 0 48px; font-size: 2.5rem; }
+  .p4-name-options { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .p4-name-options button { padding: 10px 6px; font-size: 0.95rem; }
+  .p4-controls > button { flex: 1 1 130px; }
+  .p4-ladder-states { gap: 3%; }
+  .p4-ladder-states strong { font-size: 1rem; }
+  .p4-ladder-states span { font-size: 0.82rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  body[data-page="ps-part-4"] *, body[data-page="ps-part-4"] *::before, body[data-page="ps-part-4"] *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+@media print {
+  .p4-explorer-grid, .p4-model-answers { grid-template-columns: 1fr; }
+  .p4-change-card, .p4-ladder, .p4-story { break-inside: avoid; }
+}
