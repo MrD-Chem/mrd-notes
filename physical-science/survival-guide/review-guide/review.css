@@ -210,6 +210,110 @@ p.key-ans { margin: 6px 0; }
   .cheat-list { columns: 1; }
 }
 
+/* ================================================================ ONLINE (interactive) COPY ================================================================ */
+/* Only body.rg-ia (the online copy) has these controls. Paper copy and answer key never contain them. */
+[hidden] { display: none !important; }
+
+.rg-ia .rg-toolbar { padding: 12px 14px; border: 1px solid var(--line-strong); border-radius: var(--radius); background: var(--glass); }
+.rg-result { flex: 1 1 100%; margin: 0; min-height: 1.4em; font-weight: 700; }
+.rg-save-note { flex: 1 1 100%; font-size: 0.92rem; }
+.rg-checkbar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin: 28px 0 0; padding: 12px 16px; border: 2px solid var(--pc); border-radius: var(--radius-sm); background: var(--pc-soft); }
+
+/* Typed answers: look like the printed blanks, but you can write in them */
+.rg-ia .blank-in, .rg-ia .wline-in, .rg-ia .lbox-in {
+  font: inherit; font-weight: 700; color: var(--pc); background: transparent;
+  border: 0; border-bottom: 2px solid var(--muted); border-radius: 0; outline: 0;
+  padding: 0.1em 4px; margin: 0; min-width: 0;
+}
+.rg-ia .blank-in { width: 8.5em; vertical-align: baseline; }
+.rg-ia .blank-in.short { width: 4.5em; }
+.rg-ia .blank-in.wide { width: 13em; }
+.rg-ia .rg-label-list .blank-in { width: 10em; }
+.rg-ia .rg-readings .blank-in { width: 4em; }
+.rg-ia .wline-in { display: block; width: 100%; margin: 2px 0 8px; padding: 0.55em 4px 2px; line-height: 1.3; resize: none; overflow: hidden; }
+.rg-ia .wline-short { margin: 6px 0 0; }
+.rg-ia .wline-lang { margin: 0; padding-top: 0.3em; }
+.rg-ia .rg-name p { align-items: flex-end; }
+.rg-ia .rg-name label { font-weight: 800; }
+.rg-ia .rg-name .wline-in { flex: 1; margin: 0; padding-top: 0.2em; font-size: 1.1rem; }
+.rg-ia .rg-graph-lines .wline-in, .rg-ia .rg-fill .wline-in { flex: 1 1 220px; margin: 0; padding-top: 0.2em; }
+.rg-ia .rg-fill td .wline-in { padding-top: 0.2em; }
+.rg-ia .lbox { padding: 0; }
+.rg-ia .lbox-in { width: 100%; height: 100%; padding: 0; border: 0; text-align: center; text-transform: uppercase; font-size: 1.15rem; font-weight: 900; color: var(--pc); }
+.rg-ia .blank-in:focus-visible, .rg-ia .wline-in:focus-visible, .rg-ia .lbox-in:focus-visible,
+.rg-ia .chip:focus-visible, .rg-ia .pick-in:focus-visible, .rg-ia .bub-in:focus-visible, .rg-ia .face-in:focus-visible,
+.rg-ia .box-in:focus-visible, .rg-ia .bar-col:focus-visible {
+  outline: 3px solid var(--focus); outline-offset: 2px; border-bottom-color: var(--focus);
+}
+.rg-ia .lbox:focus-within { outline: 3px solid var(--focus); outline-offset: 2px; }
+.rg-ia .blank-in.is-over, .rg-ia .wline-in.is-over, .rg-ia .lbox-in.is-over { background: var(--pc-soft); border-bottom-color: var(--pc); }
+.rg-ia .blank-in::placeholder { color: transparent; }
+
+/* Right, wrong, shown */
+.rg-ia .is-right.blank-in, .rg-ia .is-right.wline-in, .rg-ia .is-right.lbox-in { border-bottom-color: var(--good); color: var(--good); }
+.rg-ia .is-wrong.blank-in, .rg-ia .is-wrong.wline-in, .rg-ia .is-wrong.lbox-in { border-bottom-color: var(--amber); background: var(--amber-soft); }
+.rg-ia .is-shown.blank-in, .rg-ia .is-shown.wline-in, .rg-ia .is-shown.lbox-in { border-bottom-color: var(--sky); color: var(--sky); background: var(--sky-soft); }
+.rg-ia .lbox:has(.is-wrong) { border-color: var(--amber); }
+.rg-ia .lbox:has(.is-right) { border-color: var(--good); }
+.mark { font-weight: 900; white-space: nowrap; }
+.mark-ok { color: var(--good); }
+.mark-bad { color: var(--amber); }
+.grp-mark { display: block; margin-top: 4px; }
+.pick.is-right, .bub.is-right { border-color: var(--good); }
+.pick.is-wrong, .bub.is-wrong { border-color: var(--amber); }
+tr.is-right > * { background: rgba(52, 211, 153, 0.10); }
+tr.is-wrong > * { background: var(--amber-soft); }
+ul.is-wrong { outline: 2px solid var(--amber); outline-offset: 4px; border-radius: 6px; }
+ul.is-right { outline: 2px solid var(--good); outline-offset: 4px; border-radius: 6px; }
+.model-ans { margin: 4px 0 8px; padding: 6px 10px; border-left: 4px solid var(--sky); border-radius: 4px; background: var(--sky-soft); font-size: 0.96rem; }
+.model-ans.is-right { border-left-color: var(--good); background: rgba(52, 211, 153, 0.12); }
+.model-ans.is-wrong { border-left-color: var(--amber); background: var(--amber-soft); }
+
+/* Buttons that look like the printed choices */
+.rg-ia button.pick, .rg-ia button.bub, .rg-ia button.face, .rg-ia button.chip { font: inherit; color: inherit; cursor: pointer; }
+.rg-ia button.pick { background: transparent; border: 2px solid var(--line-strong); }
+.rg-ia button.pick:hover, .rg-ia button.bub:hover, .rg-ia button.face:hover { border-color: var(--pc); }
+.rg-ia button.pick.on { border-color: var(--pc); background: var(--pc-soft); }
+.rg-ia button.bub { background: transparent; }
+.rg-ia button.bub.on { background: var(--pc); border-color: var(--pc); color: var(--on-accent); }
+.rg-ia .rg-opts li { cursor: pointer; }
+.rg-ia button.face { background: transparent; padding: 0; }
+.rg-ia button.face.on { border-color: var(--pc); background: var(--pc-soft); }
+.rg-ia .rg-pots .pick { font-size: 1.05rem; }
+
+/* Check boxes */
+.rg-ia .box-in {
+  -webkit-appearance: none; appearance: none; position: relative; display: inline-block; flex: none;
+  width: 1.4em; height: 1.4em; margin: 0 0.5em 0 0; border: 2px solid currentColor; border-radius: 3px;
+  background: transparent; vertical-align: -0.3em; cursor: pointer; color: inherit;
+}
+.rg-ia .box-in:checked::after { content: "✓"; position: absolute; left: 0.1em; top: -0.35em; color: var(--pc); font-size: 1.4em; font-weight: 900; line-height: 1; }
+.rg-ia .rg-oi .box-in { margin: 0; }
+.rg-ia .rg-checks li, .rg-ia .rg-can .can-text { cursor: default; }
+
+/* Word bank chips: drag them, or tap one and then tap a blank */
+.rg-ia .rg-bank .word-bank li { padding: 0; border: 0; background: none; }
+.rg-ia .chip {
+  display: inline-block; padding: 4px 12px; border: 2px solid var(--pc); border-radius: 999px; background: var(--pc-soft);
+  font-weight: 700; line-height: 1.3; cursor: grab; touch-action: manipulation; user-select: none;
+}
+.rg-ia .chip:hover { background: var(--pc); color: var(--on-accent); }
+.rg-ia .chip.is-picked { background: var(--pc); color: var(--on-accent); box-shadow: 0 0 0 3px var(--focus); }
+.rg-ia .chip.is-dragging { opacity: 0.5; }
+.rg-ia .rg-mini-chart .chip { padding: 2px 10px; font-weight: 600; }
+.rg-ia .rg-bank-title::after { content: " (drag a word into a blank, or tap it, then tap a blank)"; font-weight: 500; font-size: 0.9em; color: var(--muted); }
+.rg-ia .rg-mini-chart::before { content: "Drag a letter into a box, or type it:"; flex: 1 1 100%; font-weight: 700; }
+.rg-ia .rg-bank:has(.chip:only-child) .rg-bank-title::after { content: ""; }
+
+/* Interactive bar graph */
+.rg-grid-ia { cursor: pointer; touch-action: manipulation; }
+.rg-grid-ia .bar-col { outline: none; }
+.rg-grid-ia .bar-hit { fill: transparent; stroke: none; }
+.rg-grid-ia .bar-col:hover .bar-hit { fill: var(--sky-soft); }
+.rg-grid-ia .bar-col:focus-visible .bar-hit { fill: var(--sky-soft); stroke: var(--focus); stroke-width: 3; }
+.rg-grid-ia .s-bar { pointer-events: none; }
+.rg-scale { margin: 6px 0; font-size: 1.1rem; }
+
 /* ================================================================ PRINT ================================================================ */
 @page { size: letter; margin: 0.6in; }
 
@@ -274,4 +378,21 @@ p.key-ans { margin: 6px 0; }
   .cheat-box h3 { font-size: 11.5pt; margin-bottom: 2pt; }
   .cheat-box p { margin: 0 0 3pt; }
   .cheat-box .rg-ladder { max-width: 4.2in; }
+
+  /* Online copy printed with the student's answers typed in */
+  .rg-ia .blank-in, .rg-ia .wline-in, .rg-ia .lbox-in { color: #000 !important; background: none !important; border-bottom: 1.5px solid #000 !important; font-weight: 700; }
+  .rg-ia .lbox-in { border-bottom: 0 !important; }
+  .rg-ia .wline-in { overflow: visible; }
+  .rg-ia .name-line, .rg-ia .rg-name .wline-in { border-bottom: 1.5px solid #000 !important; }
+  .rg-checkbar, .rg-result, .rg-save-note, .mark, .model-ans, .grp-mark, .rg-scale .hint { display: none !important; }
+  .rg-ia .rg-bank-title::after, .rg-ia .rg-mini-chart::before { content: ""; }
+  .rg-ia .chip { border: 1.5px solid #000; background: none; color: #000; box-shadow: none; }
+  .rg-ia .box-in { border-color: #000; }
+  .rg-ia .box-in:checked::after { color: #000; }
+  .rg-ia button.pick, .rg-ia button.bub, .rg-ia button.face { border-color: #999; color: #000; background: none; }
+  .rg-ia button.pick.on, .rg-ia button.face.on { border: 2px solid #000; background: none; }
+  .rg-ia button.bub.on { background: #000; color: #fff; border-color: #000; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .rg-ia tr.is-right > *, .rg-ia tr.is-wrong > * { background: none; }
+  .rg-ia ul.is-right, .rg-ia ul.is-wrong { outline: 0; }
+  .rg-scale { margin: 4pt 0; }
 }
